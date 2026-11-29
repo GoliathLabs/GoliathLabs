@@ -3,15 +3,15 @@
 #### 👷 Check out what I'm currently working on
 
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
+- [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) -  (today)
+- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) - Helm Charts for wg-access-server (today)
 - [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (1 day ago)
 - [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (2 days ago)
 - [freifunkMUC/emqx-docker](https://github.com/freifunkMUC/emqx-docker) - Container image of EMQX 5.8.9 (Apache-2.0) with current Debian security updates (3 days ago)
 - [freifunkMUC/gluon-signing-issueops](https://github.com/freifunkMUC/gluon-signing-issueops) - Automated Gluon Firmware Manifest signing via GitHub issues - clone and see README for setup (4 days ago)
 - [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) -  (4 days ago)
-- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) - Helm Charts for wg-access-server (4 days ago)
 - [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive. (4 days ago)
 - [freifunkMUC/cs-firewall-bouncer-docker](https://github.com/freifunkMUC/cs-firewall-bouncer-docker) - CrowdSec firewall bouncer (nftables) as a distroless container image (6 days ago)
-- [freifunkMUC/proxyguard-docker](https://github.com/freifunkMUC/proxyguard-docker) - Container images for ProxyGuard (https://codeberg.org/eduVPN/proxyguard) (6 days ago)
 
 #### 🌱 My latest projects
 
@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Add Renovate configuration](https://github.com/freifunkMUC/gluon-packages/pull/32) on [freifunkMUC/gluon-packages](https://github.com/freifunkMUC/gluon-packages) (today)
+- [dnsdist/pdns-recursor: optional separate DNS64 endpoint](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1278) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [Remove Dependabot configuration for updates](https://github.com/freifunkMUC/unified_respondd/pull/114) on [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) (today)
+- [ff_base: remove the unused lxd snap](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1276) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [docker-containers: remove the legacy compose state](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1267) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [rustic: prune --keep-marked (rustic 0.12 has no --keep-delete)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1266) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [matomo: pin hardening and mail settings in a mounted common config](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1265) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [openwisp: postgis 15-3.4 -> 15-3.7 (trivy criticals)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1264) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [telegraf, influxdb: use InfluxData /debian apt repo (/ubuntu inconsistent)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1263) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [Add Dependabot config with grouped Docker and Actions updates](https://github.com/Nico640/docker-unms/pull/148) on [Nico640/docker-unms](https://github.com/Nico640/docker-unms) (1 day ago)
-- [README: point the workflow badge at docker-tag.yml](https://github.com/Nico640/docker-unms/pull/147) on [Nico640/docker-unms](https://github.com/Nico640/docker-unms) (1 day ago)
-- [Update UISP to 3.1.74 and PHP to 8.3.37](https://github.com/Nico640/docker-unms/pull/146) on [Nico640/docker-unms](https://github.com/Nico640/docker-unms) (1 day ago)
-- [trivy: also enable on hosts with the NetBox tag docker](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1262) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [openwisp: org admins can add any OpenWISP member to their organizations](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1261) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 
 #### 📓 Gists I wrote
 
