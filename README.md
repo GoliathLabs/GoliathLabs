@@ -3,19 +3,20 @@
 #### 👷 Check out what I'm currently working on
 
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
-- [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (today)
-- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (1 day ago)
-- [freifunkMUC/emqx-docker](https://github.com/freifunkMUC/emqx-docker) - Container image of EMQX 5.8.9 (Apache-2.0) with current Debian security updates (2 days ago)
-- [freifunkMUC/gluon-signing-issueops](https://github.com/freifunkMUC/gluon-signing-issueops) - Automated Gluon Firmware Manifest signing via GitHub issues - clone and see README for setup (3 days ago)
-- [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) -  (3 days ago)
-- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) - Helm Charts for wg-access-server (3 days ago)
-- [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive. (3 days ago)
-- [freifunkMUC/cs-firewall-bouncer-docker](https://github.com/freifunkMUC/cs-firewall-bouncer-docker) - CrowdSec firewall bouncer (nftables) as a distroless container image (5 days ago)
-- [freifunkMUC/proxyguard-docker](https://github.com/freifunkMUC/proxyguard-docker) - Container images for ProxyGuard (https://codeberg.org/eduVPN/proxyguard) (5 days ago)
+- [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (1 day ago)
+- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (2 days ago)
+- [freifunkMUC/emqx-docker](https://github.com/freifunkMUC/emqx-docker) - Container image of EMQX 5.8.9 (Apache-2.0) with current Debian security updates (3 days ago)
+- [freifunkMUC/gluon-signing-issueops](https://github.com/freifunkMUC/gluon-signing-issueops) - Automated Gluon Firmware Manifest signing via GitHub issues - clone and see README for setup (4 days ago)
+- [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) -  (4 days ago)
+- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) - Helm Charts for wg-access-server (4 days ago)
+- [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive. (4 days ago)
+- [freifunkMUC/cs-firewall-bouncer-docker](https://github.com/freifunkMUC/cs-firewall-bouncer-docker) - CrowdSec firewall bouncer (nftables) as a distroless container image (6 days ago)
+- [freifunkMUC/proxyguard-docker](https://github.com/freifunkMUC/proxyguard-docker) - Container images for ProxyGuard (https://codeberg.org/eduVPN/proxyguard) (6 days ago)
 
 #### 🌱 My latest projects
 
 - [GoliathLabs/petlibro-plwf116-esphome](https://github.com/GoliathLabs/petlibro-plwf116-esphome) - ESPHome for the Petlibro PLWF116 cordless water fountain (RTL8721DM / AmebaD)
+- [GoliathLabs/docker-unms](https://github.com/GoliathLabs/docker-unms) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi).
 - [GoliathLabs/packetyeeter](https://github.com/GoliathLabs/packetyeeter) - PacketYeeter: eBPF-based DDoS protection and traffic filtering for Linux (XDP + TC)
 - [GoliathLabs/inventree-mbom](https://github.com/GoliathLabs/inventree-mbom) - Manufacturing BOM for InvenTree – labor/machine cost tracking, process templates, pricing integration
 - [GoliathLabs/libretiny](https://github.com/GoliathLabs/libretiny) - PlatformIO development platform for IoT modules
@@ -25,16 +26,15 @@
 - [GoliathLabs/PasswordPusher](https://github.com/GoliathLabs/PasswordPusher) - 🔐   Securely share sensitive information with automatic expiration & deletion after a set number of views or duration.  Track who, what and when with full audit logs.
 - [GoliathLabs/snmp-to-influx-python](https://github.com/GoliathLabs/snmp-to-influx-python) - 
 - [GoliathLabs/Flask-MQTT](https://github.com/GoliathLabs/Flask-MQTT) - Flask Extension for the MQTT protocol
-- [GoliathLabs/roundcube-plugin-identity-from-directory](https://github.com/GoliathLabs/roundcube-plugin-identity-from-directory) - Roundcube plugin to populate and maintain user identities automatically on each login, based on corresponding LDAP or Active Directory user data.
 
 #### 🔭 Latest releases I've contributed to
 
-- [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3), 1 day ago) - Freifunk München specific Gluon configuration
-- [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.1.2](https://github.com/giovantenne/lastsignal/releases/tag/v1.1.2), 3 days ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
-- [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) ([v0.6.7](https://github.com/freifunkMUC/wgkex/releases/tag/v0.6.7), 3 days ago) - Project for easy key exchange between Wireguard Clients and Servers
-- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.3.1](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.3.1), 3 days ago) - Helm Charts for wg-access-server
+- [Nico640/docker-unms](https://github.com/Nico640/docker-unms) ([3.1.73](https://github.com/Nico640/docker-unms/releases/tag/3.1.73), 1 day ago) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi).
+- [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3), 2 days ago) - Freifunk München specific Gluon configuration
+- [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.1.2](https://github.com/giovantenne/lastsignal/releases/tag/v1.1.2), 4 days ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
+- [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) ([v0.6.7](https://github.com/freifunkMUC/wgkex/releases/tag/v0.6.7), 4 days ago) - Project for easy key exchange between Wireguard Clients and Servers
+- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.3.1](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.3.1), 4 days ago) - Helm Charts for wg-access-server
 - [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) ([v0.3.1](https://github.com/freifunkMUC/mastodon-paywall/releases/tag/v0.3.1), 2 weeks ago) - 
-- [Nico640/docker-unms](https://github.com/Nico640/docker-unms) ([3.1.70](https://github.com/Nico640/docker-unms/releases/tag/3.1.70), 3 weeks ago) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi).
 - [awlx/packetyeeter](https://github.com/awlx/packetyeeter) ([v0.2.0](https://github.com/awlx/packetyeeter/releases/tag/v0.2.0), 1 month ago) - PacketYeeter: eBPF-based DDoS protection and traffic filtering for Linux (XDP + TC)
 - [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) ([v0.2.0](https://github.com/freifunkMUC/unified_respondd/releases/tag/v0.2.0), 2 months ago) - 
 - [freifunk-gluon/gluon](https://github.com/freifunk-gluon/gluon) ([v2025.1.3](https://github.com/freifunk-gluon/gluon/releases/tag/v2025.1.3), 3 months ago) - a modular framework for creating OpenWrt-based firmwares for wireless mesh nodes
@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
-- [openwisp: org admins can add any OpenWISP member to their organizations](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1261) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [federated-map: freifunk-map-modern sha-f2d5a9b](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1260) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [Send one User-Agent on all outbound requests](https://github.com/freifunkMUC/freifunk-map-modern/pull/31) on [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) (today)
-- [unifi-os-server: realip sync sets XDG_RUNTIME_DIR itself](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1259) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [unifi: real client IP in UniFi OS, rate-limit logins](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1258) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [haproxy: allow oma-anrufen-7k3q.netlify.app to embed meet.ffmuc.net](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1257) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [unifi: point nginx, haproxy and Nebula at unifi-os](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1256) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [unifi-os-server: drop qemu-guest-agent, ff_base manages it](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1254) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [unifi-os-server: state for UniFi OS Server on unifi-os](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1253) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [wazuh-agent: rootcheck ignores buildx buildkit cache volumes](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1252) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [rustic: prune --keep-marked (rustic 0.12 has no --keep-delete)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1266) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [matomo: pin hardening and mail settings in a mounted common config](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1265) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [openwisp: postgis 15-3.4 -> 15-3.7 (trivy criticals)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1264) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [telegraf, influxdb: use InfluxData /debian apt repo (/ubuntu inconsistent)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1263) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [Add Dependabot config with grouped Docker and Actions updates](https://github.com/Nico640/docker-unms/pull/148) on [Nico640/docker-unms](https://github.com/Nico640/docker-unms) (1 day ago)
+- [README: point the workflow badge at docker-tag.yml](https://github.com/Nico640/docker-unms/pull/147) on [Nico640/docker-unms](https://github.com/Nico640/docker-unms) (1 day ago)
+- [Update UISP to 3.1.74 and PHP to 8.3.37](https://github.com/Nico640/docker-unms/pull/146) on [Nico640/docker-unms](https://github.com/Nico640/docker-unms) (1 day ago)
+- [trivy: also enable on hosts with the NetBox tag docker](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1262) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [openwisp: org admins can add any OpenWISP member to their organizations](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1261) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [federated-map: freifunk-map-modern sha-f2d5a9b](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1260) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 
 #### 📓 Gists I wrote
 
@@ -64,7 +64,7 @@
 
 - [nphil/kibble](https://github.com/nphil/kibble) - Local control for Petkit YumShare Dual cat feeders — on-device agent + Home Assistant integration (1 week ago)
 - [aligundogdu/matrixmigrate](https://github.com/aligundogdu/matrixmigrate) - A CLI tool for migrating from Mattermost to Matrix Synapse with multi-step, resumable migration support. (2 weeks ago)
-- [akvorado/akvorado](https://github.com/akvorado/akvorado) - Flow collector, enricher and visualizer (2 weeks ago)
+- [akvorado/akvorado](https://github.com/akvorado/akvorado) - Flow collector, enricher and visualizer (3 weeks ago)
 - [BigBoot/AutoKuma](https://github.com/BigBoot/AutoKuma) - AutoKuma is a utility that automates the creation of Uptime Kuma monitors based on Docker container labels. With AutoKuma, you can eliminate the need for manual monitor creation in the Uptime Kuma UI. (1 month ago)
 - [glanceapp/glance](https://github.com/glanceapp/glance) - A self-hosted dashboard that puts all your feeds in one place (1 month ago)
 - [microsoft/playwright](https://github.com/microsoft/playwright) - Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.  (1 month ago)
