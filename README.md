@@ -42,6 +42,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [docker-containers: remove the legacy compose state](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1267) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [rustic: prune --keep-marked (rustic 0.12 has no --keep-delete)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1266) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [matomo: pin hardening and mail settings in a mounted common config](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1265) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [openwisp: postgis 15-3.4 -> 15-3.7 (trivy criticals)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1264) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
@@ -51,7 +52,6 @@
 - [Update UISP to 3.1.74 and PHP to 8.3.37](https://github.com/Nico640/docker-unms/pull/146) on [Nico640/docker-unms](https://github.com/Nico640/docker-unms) (1 day ago)
 - [trivy: also enable on hosts with the NetBox tag docker](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1262) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [openwisp: org admins can add any OpenWISP member to their organizations](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1261) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [federated-map: freifunk-map-modern sha-f2d5a9b](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1260) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 
 #### 📓 Gists I wrote
 
