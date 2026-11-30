@@ -3,6 +3,7 @@
 #### 👷 Check out what I'm currently working on
 
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
+- [freifunkMUC/openldap-docker](https://github.com/freifunkMUC/openldap-docker) - Container image of OpenLDAP (slapd) as Debian ships it, without startup scripts (today)
 - [freifunkMUC/dev-container-lab](https://github.com/freifunkMUC/dev-container-lab) - Test environment that simulates a full Freifunk deployment (Gateways, Access Points, ...) using Linux containers (1 day ago)
 - [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) -  (1 day ago)
 - [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) - Helm Charts for wg-access-server (1 day ago)
@@ -11,7 +12,6 @@
 - [freifunkMUC/emqx-docker](https://github.com/freifunkMUC/emqx-docker) - Container image of EMQX 5.8.9 (Apache-2.0) with current Debian security updates (4 days ago)
 - [freifunkMUC/gluon-signing-issueops](https://github.com/freifunkMUC/gluon-signing-issueops) - Automated Gluon Firmware Manifest signing via GitHub issues - clone and see README for setup (5 days ago)
 - [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) -  (5 days ago)
-- [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive. (5 days ago)
 
 #### 🌱 My latest projects
 
@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
+- [stacks/zammad: connect as role zammad, keep superuser password separate](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1303) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [mail01: error-pages catch-all returns 404 instead of 200](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1301) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [matomo: drop the LoginOIDC host mount](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1300) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [fail2ban: sshd jail on the nextgen gateways (iptables banaction)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1299) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [iptables: guardians accept SSH from anywhere (break-glass), rate-limited](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1298) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [matomo: install RebelOIDC 5.2.1 next to LoginOIDC](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1297) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [cryptpad: 2026.10.1, websocket tunnel timeout 1h](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1296) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [wgkex: VerneMQ service (profile vernemq) with Lua ACL](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1287) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [traefik: local image tag v3.8.0, Renovate bumps it with the Dockerfile](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1286) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [Traefik ACME keyType EC256, mail01 curve list with X25519 and ML-KEM, certbot wildcard ECDSA](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1284) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [Add Renovate configuration](https://github.com/freifunkMUC/gluon-packages/pull/32) on [freifunkMUC/gluon-packages](https://github.com/freifunkMUC/gluon-packages) (1 day ago)
-- [dnsdist/pdns-recursor: optional separate DNS64 endpoint](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1278) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [Remove Dependabot configuration for updates](https://github.com/freifunkMUC/unified_respondd/pull/114) on [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) (1 day ago)
-- [ff_base: remove the unused lxd snap](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1276) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [docker-containers: remove the legacy compose state](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1267) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [rustic: prune --keep-marked (rustic 0.12 has no --keep-delete)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1266) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [matomo: pin hardening and mail settings in a mounted common config](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1265) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [openwisp: postgis 15-3.4 -> 15-3.7 (trivy criticals)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1264) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 
 #### 📓 Gists I wrote
 
