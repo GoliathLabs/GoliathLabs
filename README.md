@@ -2,16 +2,16 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [freifunkMUC/dev-container-lab](https://github.com/freifunkMUC/dev-container-lab) - Test environment that simulates a full Freifunk deployment (Gateways, Access Points, ...) using Linux containers (today)
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
-- [freifunkMUC/openldap-docker](https://github.com/freifunkMUC/openldap-docker) - Container image of OpenLDAP (slapd) as Debian ships it, without startup scripts (today)
-- [freifunkMUC/dev-container-lab](https://github.com/freifunkMUC/dev-container-lab) - Test environment that simulates a full Freifunk deployment (Gateways, Access Points, ...) using Linux containers (1 day ago)
-- [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) -  (1 day ago)
-- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) - Helm Charts for wg-access-server (1 day ago)
-- [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (2 days ago)
-- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (3 days ago)
-- [freifunkMUC/emqx-docker](https://github.com/freifunkMUC/emqx-docker) - Container image of EMQX 5.8.9 (Apache-2.0) with current Debian security updates (4 days ago)
-- [freifunkMUC/gluon-signing-issueops](https://github.com/freifunkMUC/gluon-signing-issueops) - Automated Gluon Firmware Manifest signing via GitHub issues - clone and see README for setup (5 days ago)
-- [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) -  (5 days ago)
+- [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) -  (today)
+- [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) -  (today)
+- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) - Helm Charts for wg-access-server (today)
+- [freifunkMUC/openldap-docker](https://github.com/freifunkMUC/openldap-docker) - Container image of OpenLDAP (slapd) as Debian ships it, without startup scripts (1 day ago)
+- [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (3 days ago)
+- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (4 days ago)
+- [freifunkMUC/emqx-docker](https://github.com/freifunkMUC/emqx-docker) - Container image of EMQX 5.8.9 (Apache-2.0) with current Debian security updates (5 days ago)
+- [freifunkMUC/gluon-signing-issueops](https://github.com/freifunkMUC/gluon-signing-issueops) - Automated Gluon Firmware Manifest signing via GitHub issues - clone and see README for setup (6 days ago)
 
 #### 🌱 My latest projects
 
@@ -29,11 +29,11 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.1.3](https://github.com/giovantenne/lastsignal/releases/tag/v1.1.3), today) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
-- [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) ([v0.6.8](https://github.com/freifunkMUC/wgkex/releases/tag/v0.6.8), 1 day ago) - Project for easy key exchange between Wireguard Clients and Servers
-- [Nico640/docker-unms](https://github.com/Nico640/docker-unms) ([3.1.73](https://github.com/Nico640/docker-unms/releases/tag/3.1.73), 2 days ago) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi).
-- [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3), 3 days ago) - Freifunk München specific Gluon configuration
-- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.3.1](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.3.1), 5 days ago) - Helm Charts for wg-access-server
+- [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.1.3](https://github.com/giovantenne/lastsignal/releases/tag/v1.1.3), 1 day ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
+- [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) ([v0.6.8](https://github.com/freifunkMUC/wgkex/releases/tag/v0.6.8), 2 days ago) - Project for easy key exchange between Wireguard Clients and Servers
+- [Nico640/docker-unms](https://github.com/Nico640/docker-unms) ([3.1.73](https://github.com/Nico640/docker-unms/releases/tag/3.1.73), 3 days ago) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi).
+- [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3), 4 days ago) - Freifunk München specific Gluon configuration
+- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.3.1](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.3.1), 6 days ago) - Helm Charts for wg-access-server
 - [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) ([v0.3.1](https://github.com/freifunkMUC/mastodon-paywall/releases/tag/v0.3.1), 2 weeks ago) - 
 - [awlx/packetyeeter](https://github.com/awlx/packetyeeter) ([v0.2.0](https://github.com/awlx/packetyeeter/releases/tag/v0.2.0), 1 month ago) - PacketYeeter: eBPF-based DDoS protection and traffic filtering for Linux (XDP + TC)
 - [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) ([v0.2.0](https://github.com/freifunkMUC/unified_respondd/releases/tag/v0.2.0), 2 months ago) - 
@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
-- [stacks/zammad: connect as role zammad, keep superuser password separate](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1303) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [mail01: error-pages catch-all returns 404 instead of 200](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1301) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [matomo: drop the LoginOIDC host mount](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1300) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [fail2ban: sshd jail on the nextgen gateways (iptables banaction)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1299) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [iptables: guardians accept SSH from anywhere (break-glass), rate-limited](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1298) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [matomo: install RebelOIDC 5.2.1 next to LoginOIDC](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1297) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [cryptpad: 2026.10.1, websocket tunnel timeout 1h](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1296) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [wgkex: VerneMQ service (profile vernemq) with Lua ACL](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1287) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [traefik: local image tag v3.8.0, Renovate bumps it with the Dockerfile](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1286) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [Traefik ACME keyType EC256, mail01 curve list with X25519 and ML-KEM, certbot wildcard ECDSA](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1284) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [trivy: Java DB optional per host (trivy:java_db)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1314) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [wgkex: cut over MQTT from EMQX to VerneMQ (phase B)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1312) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [multipop: VerneMQ cluster instead of EMQX](https://github.com/freifunkMUC/dev-container-lab/pull/11) on [freifunkMUC/dev-container-lab](https://github.com/freifunkMUC/dev-container-lab) (today)
+- [wgkex: VerneMQ cookie from file, not argv](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1305) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [Read the Erlang cookie from ~/.erlang.cookie instead of argv](https://github.com/freifunkMUC/vernemq-docker/pull/1) on [freifunkMUC/vernemq-docker](https://github.com/freifunkMUC/vernemq-docker) (1 day ago)
+- [ssh: allow several public keys per user in ssh_user_keys](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1304) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [stacks/zammad: connect as role zammad, keep superuser password separate](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1303) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [mail01: error-pages catch-all returns 404 instead of 200](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1301) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [matomo: drop the LoginOIDC host mount](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1300) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [fail2ban: sshd jail on the nextgen gateways (iptables banaction)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1299) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 
 #### 📓 Gists I wrote
 
@@ -62,8 +62,8 @@
 
 #### ⭐ Recent Stars
 
-- [nphil/kibble](https://github.com/nphil/kibble) - Local control for Petkit YumShare Dual cat feeders — on-device agent + Home Assistant integration (1 week ago)
-- [aligundogdu/matrixmigrate](https://github.com/aligundogdu/matrixmigrate) - A CLI tool for migrating from Mattermost to Matrix Synapse with multi-step, resumable migration support. (2 weeks ago)
+- [nphil/kibble](https://github.com/nphil/kibble) - Local control for Petkit YumShare Dual cat feeders — on-device agent + Home Assistant integration (2 weeks ago)
+- [aligundogdu/matrixmigrate](https://github.com/aligundogdu/matrixmigrate) - A CLI tool for migrating from Mattermost to Matrix Synapse with multi-step, resumable migration support. (3 weeks ago)
 - [akvorado/akvorado](https://github.com/akvorado/akvorado) - Flow collector, enricher and visualizer (3 weeks ago)
 - [BigBoot/AutoKuma](https://github.com/BigBoot/AutoKuma) - AutoKuma is a utility that automates the creation of Uptime Kuma monitors based on Docker container labels. With AutoKuma, you can eliminate the need for manual monitor creation in the Uptime Kuma UI. (1 month ago)
 - [glanceapp/glance](https://github.com/glanceapp/glance) - A self-hosted dashboard that puts all your feeds in one place (1 month ago)
