@@ -3,14 +3,14 @@
 #### 👷 Check out what I'm currently working on
 
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
-- [freifunkMUC/dev-container-lab](https://github.com/freifunkMUC/dev-container-lab) - Test environment that simulates a full Freifunk deployment (Gateways, Access Points, ...) using Linux containers (1 day ago)
-- [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) -  (1 day ago)
-- [freifunkMUC/openldap-docker](https://github.com/freifunkMUC/openldap-docker) - Container image of OpenLDAP (slapd) as Debian ships it, without startup scripts (1 day ago)
-- [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) -  (1 day ago)
-- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) - Helm Charts for wg-access-server (1 day ago)
-- [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (4 days ago)
-- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (5 days ago)
-- [freifunkMUC/emqx-docker](https://github.com/freifunkMUC/emqx-docker) - Container image of EMQX 5.8.9 (Apache-2.0) with current Debian security updates (6 days ago)
+- [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) -  (today)
+- [freifunkMUC/dev-container-lab](https://github.com/freifunkMUC/dev-container-lab) - Test environment that simulates a full Freifunk deployment (Gateways, Access Points, ...) using Linux containers (2 days ago)
+- [freifunkMUC/openldap-docker](https://github.com/freifunkMUC/openldap-docker) - Container image of OpenLDAP (slapd) as Debian ships it, without startup scripts (2 days ago)
+- [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) -  (2 days ago)
+- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) - Helm Charts for wg-access-server (2 days ago)
+- [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (5 days ago)
+- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (6 days ago)
+- [freifunkMUC/emqx-docker](https://github.com/freifunkMUC/emqx-docker) - Container image of EMQX 5.8.9 (Apache-2.0) with current Debian security updates (1 week ago)
 - [freifunkMUC/gluon-signing-issueops](https://github.com/freifunkMUC/gluon-signing-issueops) - Automated Gluon Firmware Manifest signing via GitHub issues - clone and see README for setup (1 week ago)
 
 #### 🌱 My latest projects
@@ -29,12 +29,12 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.1.3](https://github.com/giovantenne/lastsignal/releases/tag/v1.1.3), 2 days ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
-- [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) ([v0.6.8](https://github.com/freifunkMUC/wgkex/releases/tag/v0.6.8), 3 days ago) - Project for easy key exchange between Wireguard Clients and Servers
-- [Nico640/docker-unms](https://github.com/Nico640/docker-unms) ([3.1.73](https://github.com/Nico640/docker-unms/releases/tag/3.1.73), 4 days ago) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi).
-- [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3), 5 days ago) - Freifunk München specific Gluon configuration
+- [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.1.3](https://github.com/giovantenne/lastsignal/releases/tag/v1.1.3), 3 days ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
+- [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) ([v0.6.8](https://github.com/freifunkMUC/wgkex/releases/tag/v0.6.8), 4 days ago) - Project for easy key exchange between Wireguard Clients and Servers
+- [Nico640/docker-unms](https://github.com/Nico640/docker-unms) ([3.1.73](https://github.com/Nico640/docker-unms/releases/tag/3.1.73), 5 days ago) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi).
+- [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3), 6 days ago) - Freifunk München specific Gluon configuration
 - [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.3.1](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.3.1), 1 week ago) - Helm Charts for wg-access-server
-- [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) ([v0.3.1](https://github.com/freifunkMUC/mastodon-paywall/releases/tag/v0.3.1), 2 weeks ago) - 
+- [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) ([v0.3.1](https://github.com/freifunkMUC/mastodon-paywall/releases/tag/v0.3.1), 3 weeks ago) - 
 - [awlx/packetyeeter](https://github.com/awlx/packetyeeter) ([v0.2.0](https://github.com/awlx/packetyeeter/releases/tag/v0.2.0), 1 month ago) - PacketYeeter: eBPF-based DDoS protection and traffic filtering for Linux (XDP + TC)
 - [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) ([v0.2.0](https://github.com/freifunkMUC/unified_respondd/releases/tag/v0.2.0), 2 months ago) - 
 - [freifunk-gluon/gluon](https://github.com/freifunk-gluon/gluon) ([v2025.1.3](https://github.com/freifunk-gluon/gluon/releases/tag/v2025.1.3), 3 months ago) - a modular framework for creating OpenWrt-based firmwares for wireless mesh nodes
@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
-- [graylog: drop unused OPENSEARCH_INITIAL_ADMIN_PASSWORD](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1328) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [matomo: pin utf8mb4 default collation to utf8mb4_general_ci](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1327) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [ci: fix the release check in Daily rebuild (vv prefix)](https://github.com/freifunkMUC/wg-access-server/pull/1423) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (1 day ago)
-- [dnsdist: count the DoH HTTP/1.1 Host header in the sni metric label](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1324) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [top: manage iptables on the gw* gateways](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1323) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [zammad: skip the file tarball so the nightly DB dump runs again](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1322) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [renovate: hold openwisp influxdb at 1.x and postgis at 15](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1319) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [duplicity: remove the leftover cache in /root/.cache/duplicity](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1317) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [wgkex: drop EMQX remnants (Nebula ports, cookies, Renovate rule)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1315) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [trivy: Java DB optional per host (trivy:java_db)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1314) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [hedgedoc: 1.12.3 on the upstream image, drop the Node swap](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1391) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [zammad: 7.3.1 (security fixes)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1390) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [ssh: keep existing group memberships of managed users](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1389) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [ci: attest build provenance and SBOM for release images and files](https://github.com/awlx/packetyeeter/pull/148) on [awlx/packetyeeter](https://github.com/awlx/packetyeeter) (1 day ago)
+- [jitsi: maintenance notice from pillar](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1385) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [dns-auth: generic PTR and A records for member prefixes](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1384) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [renovate: track dnsdist, pdns-recursor and HAProxy apt pins, git-refs for rev pins](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1383) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [excalidraw-backend: switch to freifunkMUC fork image, raise memory limit](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1369) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [Slim runtime image: multi-stage build, prod deps only, non-root, current dependencies](https://github.com/jitsi/excalidraw-backend/pull/34) on [jitsi/excalidraw-backend](https://github.com/jitsi/excalidraw-backend) (1 day ago)
+- [Slim runtime image, current dependencies, ghcr publish](https://github.com/freifunkMUC/excalidraw-backend/pull/1) on [freifunkMUC/excalidraw-backend](https://github.com/freifunkMUC/excalidraw-backend) (1 day ago)
 
 #### 📓 Gists I wrote
 
