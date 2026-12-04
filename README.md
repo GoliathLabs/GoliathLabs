@@ -42,6 +42,8 @@
 
 #### 🔨 My recent Pull Requests
 
+- [build: move to onnxruntime_go 1.38.0 and ONNX Runtime 1.31](https://github.com/awlx/packetyeeter/pull/150) on [awlx/packetyeeter](https://github.com/awlx/packetyeeter) (today)
+- [build: bump grpc to 1.85.0 and drop the stale Dependabot hold](https://github.com/awlx/packetyeeter/pull/149) on [awlx/packetyeeter](https://github.com/awlx/packetyeeter) (today)
 - [dnsdist: optional suffix dynblock against random-subdomain floods](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1420) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [broker: sign with cryptography instead of ecdsa](https://github.com/freifunkMUC/wgkex/pull/351) on [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) (today)
 - [build: run on Debian 13 with rules_python 2.5.2, track Bazel modules in Dependabot](https://github.com/freifunkMUC/wgkex/pull/350) on [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) (today)
@@ -50,8 +52,6 @@
 - [stacks: drop the Java4Shell flag where the JDK is fixed](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1415) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [icinga2: gateway drain, batman, wg peer share and OSPF checks for gw04-07](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1414) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [icinga2: Parker gateway checks (daemons, NAT64, wg-nodes peers, wgkex MQTT, yanic state, BGP)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1413) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [zammad: default postgres image to 19.0-alpine like the override](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1411) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [openwisp: PostgreSQL 19 (postgis 19-3.7) on a fresh bind dir, 15 volume stays as way back](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1410) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 
 #### 📓 Gists I wrote
 
