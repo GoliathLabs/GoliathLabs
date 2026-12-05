@@ -29,8 +29,8 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.1.4](https://github.com/giovantenne/lastsignal/releases/tag/v1.1.4), today) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
 - [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) ([v0.6.9](https://github.com/freifunkMUC/wgkex/releases/tag/v0.6.9), 1 day ago) - Project for easy key exchange between Wireguard Clients and Servers
-- [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.1.3](https://github.com/giovantenne/lastsignal/releases/tag/v1.1.3), 5 days ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
 - [Nico640/docker-unms](https://github.com/Nico640/docker-unms) ([3.1.73](https://github.com/Nico640/docker-unms/releases/tag/3.1.73), 1 week ago) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi).
 - [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3), 1 week ago) - Freifunk München specific Gluon configuration
 - [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.3.1](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.3.1), 1 week ago) - Helm Charts for wg-access-server
@@ -42,6 +42,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [icinga2: notify ffmuc_trivy once per state change](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1439) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [openwisp: NET_RAW for celery_monitoring so fping can run the ping check](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1435) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [openwisp: IPv6 to the devices over docker07 vlan102, IPv6 INPUT filter for public interfaces](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1434) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [renovate: keep Keycloak's PostgreSQL below 19 until Keycloak supports it](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1433) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
@@ -51,7 +52,6 @@
 - [broker: sign with cryptography instead of ecdsa](https://github.com/freifunkMUC/wgkex/pull/351) on [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) (1 day ago)
 - [build: run on Debian 13 with rules_python 2.5.2, track Bazel modules in Dependabot](https://github.com/freifunkMUC/wgkex/pull/350) on [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) (1 day ago)
 - [graylog: Data Node takes over the OpenSearch data dir (in-place migration)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1418) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (2 days ago)
-- [icinga2: retry Mattermost notifications, apt every 24 h, check for failed notifications](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1416) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (2 days ago)
 
 #### 📓 Gists I wrote
 
