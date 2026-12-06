@@ -29,7 +29,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) ([v0.6.11](https://github.com/freifunkMUC/wgkex/releases/tag/v0.6.11), today) - Project for easy key exchange between Wireguard Clients and Servers
+- [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) ([v0.6.12](https://github.com/freifunkMUC/wgkex/releases/tag/v0.6.12), today) - Project for easy key exchange between Wireguard Clients and Servers
 - [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3-main5](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3-main5), today) - Freifunk München specific Gluon configuration
 - [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.1.4](https://github.com/giovantenne/lastsignal/releases/tag/v1.1.4), 1 day ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
 - [Nico640/docker-unms](https://github.com/Nico640/docker-unms) ([3.1.73](https://github.com/Nico640/docker-unms/releases/tag/3.1.73), 1 week ago) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi).
