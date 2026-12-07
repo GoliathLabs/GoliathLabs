@@ -3,8 +3,8 @@
 #### 👷 Check out what I'm currently working on
 
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
+- [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) - Project for easy key exchange between Wireguard Clients and Servers (today)
 - [freifunkMUC/etcd-tools](https://github.com/freifunkMUC/etcd-tools) -  (1 day ago)
-- [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) - Project for easy key exchange between Wireguard Clients and Servers (1 day ago)
 - [awlx/packetyeeter](https://github.com/awlx/packetyeeter) - PacketYeeter: eBPF-based DDoS protection and traffic filtering for Linux (XDP + TC) (3 days ago)
 - [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (4 days ago)
 - [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) -  (4 days ago)
@@ -29,9 +29,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) ([v0.6.13](https://github.com/freifunkMUC/wgkex/releases/tag/v0.6.13), today) - Project for easy key exchange between Wireguard Clients and Servers
+- [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.2.1](https://github.com/giovantenne/lastsignal/releases/tag/v1.2.1), today) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
 - [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3-main6](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3-main6), 1 day ago) - Freifunk München specific Gluon configuration
-- [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.2.0](https://github.com/giovantenne/lastsignal/releases/tag/v1.2.0), 1 day ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
-- [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) ([v0.6.12](https://github.com/freifunkMUC/wgkex/releases/tag/v0.6.12), 1 day ago) - Project for easy key exchange between Wireguard Clients and Servers
 - [Nico640/docker-unms](https://github.com/Nico640/docker-unms) ([3.1.73](https://github.com/Nico640/docker-unms/releases/tag/3.1.73), 1 week ago) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi).
 - [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.3.1](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.3.1), 1 week ago) - Helm Charts for wg-access-server
 - [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) ([v0.3.1](https://github.com/freifunkMUC/mastodon-paywall/releases/tag/v0.3.1), 3 weeks ago) - 
@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
-- [icinga2/stacks: Icinga Web 2 with Icinga DB on docker07 (internal, LDAP login)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1454) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [mailserver: local sender blocklist in rspamd (hashed map)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1453) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [icinga2/telegraf: monitor the UISP 60 GHz links (state, signal, dashboard)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1452) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [mailserver: offer the hybrid post-quantum TLS group in Postfix](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1451) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [docker: upgrade base image packages until alpine ships the busybox fix](https://github.com/freifunkMUC/wg-access-server/pull/1426) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (1 day ago)
-- [icinga2: notify ffmuc_trivy once per state change](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1439) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (2 days ago)
-- [openwisp: NET_RAW for celery_monitoring so fping can run the ping check](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1435) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (2 days ago)
-- [openwisp: IPv6 to the devices over docker07 vlan102, IPv6 INPUT filter for public interfaces](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1434) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (2 days ago)
-- [renovate: keep Keycloak's PostgreSQL below 19 until Keycloak supports it](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1433) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (2 days ago)
-- [build: move to onnxruntime_go 1.38.0 and ONNX Runtime 1.31](https://github.com/awlx/packetyeeter/pull/150) on [awlx/packetyeeter](https://github.com/awlx/packetyeeter) (3 days ago)
+- [haproxy: Owncast admin UI and API only from the admin networks](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1478) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [nginx: send SNI to the tv.ffmuc.net backend](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1477) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [wgkex: v0.6.13 on all brokers and workers](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1475) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [telegraf: no DHCP pool input on the Parker gateways](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1472) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [telegraf: exec commands as argument lists](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1471) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [turn-relay-apply: nightly salt-ssh run of jitsi.turn on the TURN relays](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1470) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [Drop references to external admin scripts from comments](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1469) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [jitsi/turn: Let's Encrypt by DNS-01 (Gcore) for the TURN relays](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1467) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [jitsi/turn: set jitsi_role before importing the address map](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1466) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [jitsi/turn: hand the config values to the template as context (works under salt-ssh)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1465) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 
 #### 📓 Gists I wrote
 
