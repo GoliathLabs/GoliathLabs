@@ -3,7 +3,7 @@
 #### 👷 Check out what I'm currently working on
 
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
-- [freifunkMUC/unifi-os-password-reset](https://github.com/freifunkMUC/unifi-os-password-reset) - Self-service password reset for local UniFi OS Server users (mail link) (1 day ago)
+- [freifunkMUC/unifi-os-password-reset](https://github.com/freifunkMUC/unifi-os-password-reset) - Self-service password reset for local UniFi OS Server users (mail link) (today)
 - [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) - Project for easy key exchange between Wireguard Clients and Servers (1 day ago)
 - [freifunkMUC/etcd-tools](https://github.com/freifunkMUC/etcd-tools) -  (2 days ago)
 - [awlx/packetyeeter](https://github.com/awlx/packetyeeter) - PacketYeeter: eBPF-based DDoS protection and traffic filtering for Linux (XDP + TC) (4 days ago)
@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
-- [Add password reset web app](https://github.com/freifunkMUC/unifi-os-password-reset/pull/1) on [freifunkMUC/unifi-os-password-reset](https://github.com/freifunkMUC/unifi-os-password-reset) (1 day ago)
-- [haproxy: Owncast admin UI and API only from the admin networks](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1478) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [nginx: send SNI to the tv.ffmuc.net backend](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1477) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [wgkex: v0.6.13 on all brokers and workers](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1475) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [telegraf: no DHCP pool input on the Parker gateways](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1472) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [telegraf: exec commands as argument lists](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1471) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [turn-relay-apply: nightly salt-ssh run of jitsi.turn on the TURN relays](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1470) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [Drop references to external admin scripts from comments](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1469) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [jitsi/turn: Let's Encrypt by DNS-01 (Gcore) for the TURN relays](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1467) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [jitsi/turn: set jitsi_role before importing the address map](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1466) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [haproxy: serve security.txt on every name of the HTTPS frontend](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1502) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [icinga2: bird and BGP session checks on every role with BGP sessions](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1500) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [bird2: parse check before the config is replaced, OSPF area brace, router id without an uplink](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1499) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [parker: reload nginx, bird and networkd only after a real change](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1498) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [icinga2: keep nagios in the _kea group so the highstate stops restarting icinga2](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1497) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [telegraf: ping capability on the Parker gateways, meet-reserve scrape only where the stack runs](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1496) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [owncast: read-only root filesystem, RTMP bound to the overlay address](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1495) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [stacks: map-backend on docker07 (yanic sink, unified-respondd, JSON via nginx)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1494) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [bird2: render nothing on hosts without NetBox interfaces and uplink_vlan](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1493) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [nginx: tv.ffmuc.net does not cache /api and /admin](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1492) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 
 #### 📓 Gists I wrote
 
