@@ -9,9 +9,9 @@
 - [awlx/packetyeeter](https://github.com/awlx/packetyeeter) - PacketYeeter: eBPF-based DDoS protection and traffic filtering for Linux (XDP + TC) (5 days ago)
 - [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (6 days ago)
 - [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) -  (6 days ago)
+- [freifunk-gluon/community-packages](https://github.com/freifunk-gluon/community-packages) - Gluon packages used by Freifunk communities - shared so that reuse and a single source exists (1 week ago)
 - [freifunkMUC/dev-container-lab](https://github.com/freifunkMUC/dev-container-lab) - Test environment that simulates a full Freifunk deployment (Gateways, Access Points, ...) using Linux containers (1 week ago)
 - [freifunkMUC/openldap-docker](https://github.com/freifunkMUC/openldap-docker) - Container image of OpenLDAP (slapd) as Debian ships it, without startup scripts (1 week ago)
-- [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) -  (1 week ago)
 
 #### 🌱 My latest projects
 
@@ -42,6 +42,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [dnsdist: raise DoQ idle timeout to 300 s](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1517) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [Add container image build and publish to ghcr.io](https://github.com/freifunkMUC/unified_respondd/pull/119) on [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) (today)
 - [ci: build and publish a container image to ghcr.io](https://github.com/freifunkMUC/yanic/pull/5) on [freifunkMUC/yanic](https://github.com/freifunkMUC/yanic) (today)
 - [openwisp: create the configuration settings record of administered organizations at login](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1504) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
@@ -51,7 +52,6 @@
 - [bird2: parse check before the config is replaced, OSPF area brace, router id without an uplink](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1499) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [parker: reload nginx, bird and networkd only after a real change](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1498) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [icinga2: keep nagios in the _kea group so the highstate stops restarting icinga2](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1497) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [telegraf: ping capability on the Parker gateways, meet-reserve scrape only where the stack runs](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1496) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 
 #### 📓 Gists I wrote
 
@@ -62,7 +62,7 @@
 
 #### ⭐ Recent Stars
 
-- [nphil/kibble](https://github.com/nphil/kibble) - Local control for Petkit YumShare Dual cat feeders — on-device agent + Home Assistant integration (3 weeks ago)
+- [nphil/kibble](https://github.com/nphil/kibble) - Kibble — local Home Assistant integration and Scrypted plugin for KibbleOS Petkit feeders & water fountains. (3 weeks ago)
 - [aligundogdu/matrixmigrate](https://github.com/aligundogdu/matrixmigrate) - A CLI tool for migrating from Mattermost to Matrix Synapse with multi-step, resumable migration support. (4 weeks ago)
 - [akvorado/akvorado](https://github.com/akvorado/akvorado) - Flow collector, enricher and visualizer (1 month ago)
 - [BigBoot/AutoKuma](https://github.com/BigBoot/AutoKuma) - AutoKuma is a utility that automates the creation of Uptime Kuma monitors based on Docker container labels. With AutoKuma, you can eliminate the need for manual monitor creation in the Uptime Kuma UI. (1 month ago)
