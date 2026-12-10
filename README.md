@@ -2,13 +2,13 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
-- [freifunkMUC/unifi-os-password-reset](https://github.com/freifunkMUC/unifi-os-password-reset) - Self-service password reset for local UniFi OS Server users (mail link) (1 day ago)
-- [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) - Project for easy key exchange between Wireguard Clients and Servers (2 days ago)
-- [freifunkMUC/etcd-tools](https://github.com/freifunkMUC/etcd-tools) -  (3 days ago)
-- [awlx/packetyeeter](https://github.com/awlx/packetyeeter) - PacketYeeter: eBPF-based DDoS protection and traffic filtering for Linux (XDP + TC) (5 days ago)
-- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (6 days ago)
-- [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) -  (6 days ago)
+- [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (1 day ago)
+- [freifunkMUC/unifi-os-password-reset](https://github.com/freifunkMUC/unifi-os-password-reset) - Self-service password reset for local UniFi OS Server users (mail link) (2 days ago)
+- [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) - Project for easy key exchange between Wireguard Clients and Servers (3 days ago)
+- [freifunkMUC/etcd-tools](https://github.com/freifunkMUC/etcd-tools) -  (4 days ago)
+- [awlx/packetyeeter](https://github.com/awlx/packetyeeter) - PacketYeeter: eBPF-based DDoS protection and traffic filtering for Linux (XDP + TC) (6 days ago)
+- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (1 week ago)
+- [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) -  (1 week ago)
 - [freifunk-gluon/community-packages](https://github.com/freifunk-gluon/community-packages) - Gluon packages used by Freifunk communities - shared so that reuse and a single source exists (1 week ago)
 - [freifunkMUC/dev-container-lab](https://github.com/freifunkMUC/dev-container-lab) - Test environment that simulates a full Freifunk deployment (Gateways, Access Points, ...) using Linux containers (1 week ago)
 - [freifunkMUC/openldap-docker](https://github.com/freifunkMUC/openldap-docker) - Container image of OpenLDAP (slapd) as Debian ships it, without startup scripts (1 week ago)
@@ -29,12 +29,12 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) ([v0.6.13](https://github.com/freifunkMUC/wgkex/releases/tag/v0.6.13), 2 days ago) - Project for easy key exchange between Wireguard Clients and Servers
-- [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.2.1](https://github.com/giovantenne/lastsignal/releases/tag/v1.2.1), 2 days ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
-- [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3-main6](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3-main6), 3 days ago) - Freifunk München specific Gluon configuration
+- [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) ([v0.6.13](https://github.com/freifunkMUC/wgkex/releases/tag/v0.6.13), 3 days ago) - Project for easy key exchange between Wireguard Clients and Servers
+- [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.2.1](https://github.com/giovantenne/lastsignal/releases/tag/v1.2.1), 3 days ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
+- [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3-main6](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3-main6), 4 days ago) - Freifunk München specific Gluon configuration
 - [Nico640/docker-unms](https://github.com/Nico640/docker-unms) ([3.1.73](https://github.com/Nico640/docker-unms/releases/tag/3.1.73), 1 week ago) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi).
 - [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.3.1](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.3.1), 2 weeks ago) - Helm Charts for wg-access-server
-- [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) ([v0.3.1](https://github.com/freifunkMUC/mastodon-paywall/releases/tag/v0.3.1), 3 weeks ago) - 
+- [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) ([v0.3.1](https://github.com/freifunkMUC/mastodon-paywall/releases/tag/v0.3.1), 4 weeks ago) - 
 - [awlx/packetyeeter](https://github.com/awlx/packetyeeter) ([v0.2.0](https://github.com/awlx/packetyeeter/releases/tag/v0.2.0), 1 month ago) - PacketYeeter: eBPF-based DDoS protection and traffic filtering for Linux (XDP + TC)
 - [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) ([v0.2.0](https://github.com/freifunkMUC/unified_respondd/releases/tag/v0.2.0), 2 months ago) - 
 - [freifunk-gluon/gluon](https://github.com/freifunk-gluon/gluon) ([v2025.1.3](https://github.com/freifunk-gluon/gluon/releases/tag/v2025.1.3), 3 months ago) - a modular framework for creating OpenWrt-based firmwares for wireless mesh nodes
@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
-- [dnsdist: raise DoQ idle timeout to 300 s](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1517) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [Add container image build and publish to ghcr.io](https://github.com/freifunkMUC/unified_respondd/pull/119) on [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) (today)
-- [ci: build and publish a container image to ghcr.io](https://github.com/freifunkMUC/yanic/pull/5) on [freifunkMUC/yanic](https://github.com/freifunkMUC/yanic) (today)
-- [openwisp: create the configuration settings record of administered organizations at login](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1504) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [iptables: drop the per-source rate limit for new SSH connections](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1503) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [haproxy: serve security.txt on every name of the HTTPS frontend](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1502) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [icinga2: bird and BGP session checks on every role with BGP sessions](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1500) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [bird2: parse check before the config is replaced, OSPF area brace, router id without an uplink](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1499) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [parker: reload nginx, bird and networkd only after a real change](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1498) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [icinga2: keep nagios in the _kea group so the highstate stops restarting icinga2](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1497) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [meet-pad: drop the version from the local image name](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1527) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [docs: gw05 and gw07 are retired](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1522) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [wgkex: drop retired gw05 and gw07 workers](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1521) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [telegraf: drop retired gw05 and gw07 ping targets](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1520) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [dnsdist: drop retired gw05 and gw07 backends](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1519) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [apt: accept Origin/Label changes of repo releases](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1518) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [dnsdist: raise DoQ idle timeout to 300 s](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1517) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [Add container image build and publish to ghcr.io](https://github.com/freifunkMUC/unified_respondd/pull/119) on [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) (1 day ago)
+- [ci: build and publish a container image to ghcr.io](https://github.com/freifunkMUC/yanic/pull/5) on [freifunkMUC/yanic](https://github.com/freifunkMUC/yanic) (1 day ago)
+- [openwisp: create the configuration settings record of administered organizations at login](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1504) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (2 days ago)
 
 #### 📓 Gists I wrote
 
@@ -63,7 +63,7 @@
 #### ⭐ Recent Stars
 
 - [nphil/kibble](https://github.com/nphil/kibble) - Kibble — local Home Assistant integration and Scrypted plugin for KibbleOS Petkit feeders & water fountains. (3 weeks ago)
-- [aligundogdu/matrixmigrate](https://github.com/aligundogdu/matrixmigrate) - A CLI tool for migrating from Mattermost to Matrix Synapse with multi-step, resumable migration support. (4 weeks ago)
+- [aligundogdu/matrixmigrate](https://github.com/aligundogdu/matrixmigrate) - A CLI tool for migrating from Mattermost to Matrix Synapse with multi-step, resumable migration support. (1 month ago)
 - [akvorado/akvorado](https://github.com/akvorado/akvorado) - Flow collector, enricher and visualizer (1 month ago)
 - [BigBoot/AutoKuma](https://github.com/BigBoot/AutoKuma) - AutoKuma is a utility that automates the creation of Uptime Kuma monitors based on Docker container labels. With AutoKuma, you can eliminate the need for manual monitor creation in the Uptime Kuma UI. (1 month ago)
 - [glanceapp/glance](https://github.com/glanceapp/glance) - A self-hosted dashboard that puts all your feeds in one place (1 month ago)
