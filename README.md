@@ -2,20 +2,21 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (1 day ago)
-- [freifunkMUC/unifi-os-password-reset](https://github.com/freifunkMUC/unifi-os-password-reset) - Self-service password reset for local UniFi OS Server users (mail link) (3 days ago)
+- [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
+- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (today)
+- [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) - Opt-in offline notifications for Freifunk node operators (today)
+- [freifunkMUC/unifi-os-password-reset](https://github.com/freifunkMUC/unifi-os-password-reset) - Self-service password reset for local UniFi OS Server users (mail link) (today)
 - [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) - Project for easy key exchange between Wireguard Clients and Servers (4 days ago)
 - [freifunkMUC/etcd-tools](https://github.com/freifunkMUC/etcd-tools) -  (5 days ago)
 - [awlx/packetyeeter](https://github.com/awlx/packetyeeter) - PacketYeeter: eBPF-based DDoS protection and traffic filtering for Linux (XDP + TC) (1 week ago)
-- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (1 week ago)
 - [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) -  (1 week ago)
 - [freifunk-gluon/community-packages](https://github.com/freifunk-gluon/community-packages) - Gluon packages used by Freifunk communities - shared so that reuse and a single source exists (1 week ago)
 - [freifunkMUC/dev-container-lab](https://github.com/freifunkMUC/dev-container-lab) - Test environment that simulates a full Freifunk deployment (Gateways, Access Points, ...) using Linux containers (1 week ago)
-- [freifunkMUC/openldap-docker](https://github.com/freifunkMUC/openldap-docker) - Container image of OpenLDAP (slapd) as Debian ships it, without startup scripts (1 week ago)
 
 #### 🌱 My latest projects
 
 - [GoliathLabs/petlibro-plwf116-esphome](https://github.com/GoliathLabs/petlibro-plwf116-esphome) - ESPHome for the Petlibro PLWF116 cordless water fountain (RTL8721DM / AmebaD)
+- [GoliathLabs/docker-mailserver](https://github.com/GoliathLabs/docker-mailserver) - Production-ready fullstack but simple mail server running inside a container.
 - [GoliathLabs/docker-unms](https://github.com/GoliathLabs/docker-unms) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi).
 - [GoliathLabs/packetyeeter](https://github.com/GoliathLabs/packetyeeter) - PacketYeeter: eBPF-based DDoS protection and traffic filtering for Linux (XDP + TC)
 - [GoliathLabs/inventree-mbom](https://github.com/GoliathLabs/inventree-mbom) - Manufacturing BOM for InvenTree – labor/machine cost tracking, process templates, pricing integration
@@ -25,11 +26,10 @@
 - [GoliathLabs/lastsignal](https://github.com/GoliathLabs/lastsignal) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
 - [GoliathLabs/PasswordPusher](https://github.com/GoliathLabs/PasswordPusher) - 🔐   Securely share sensitive information with automatic expiration & deletion after a set number of views or duration.  Track who, what and when with full audit logs.
 - [GoliathLabs/snmp-to-influx-python](https://github.com/GoliathLabs/snmp-to-influx-python) - 
-- [GoliathLabs/Flask-MQTT](https://github.com/GoliathLabs/Flask-MQTT) - Flask Extension for the MQTT protocol
 
 #### 🔭 Latest releases I've contributed to
 
-- [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.2.2](https://github.com/giovantenne/lastsignal/releases/tag/v1.2.2), 1 day ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
+- [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.3.0](https://github.com/giovantenne/lastsignal/releases/tag/v1.3.0), today) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
 - [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) ([v0.6.13](https://github.com/freifunkMUC/wgkex/releases/tag/v0.6.13), 4 days ago) - Project for easy key exchange between Wireguard Clients and Servers
 - [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3-main6](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3-main6), 5 days ago) - Freifunk München specific Gluon configuration
 - [Nico640/docker-unms](https://github.com/Nico640/docker-unms) ([3.1.73](https://github.com/Nico640/docker-unms/releases/tag/3.1.73), 1 week ago) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi).
@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
-- [nebula, nebula-meet: never offer an overlay address as underlay](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1541) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [nginx, traefik: own anycast resolvers first, Quad9 and Cloudflare as fallback](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1539) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [icinga2: gateway-batman fits two gateways and skips the batctl header line](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1538) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [icinga2: uisp-links alerts only on lost links, shows the 5 GHz backup](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1537) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [trivy: remove releases left behind by version bumps](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1536) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [oauth2-proxy: refresh sessions every 4 min, below noc's token and SSO idle lifetimes](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1532) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [meet-pad: drop the version from the local image name](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1527) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (2 days ago)
-- [docs: gw05 and gw07 are retired](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1522) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (2 days ago)
-- [wgkex: drop retired gw05 and gw07 workers](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1521) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (2 days ago)
-- [telegraf: drop retired gw05 and gw07 ping targets](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1520) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (2 days ago)
+- [stacks: node-alert, add nodes by name on the manage page](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1586) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [Add nodes by name on the manage page](https://github.com/freifunkMUC/node-alert/pull/4) on [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) (today)
+- [stacks: node-alert with opt-in firmware update notices](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1582) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [Opt-in firmware update notices](https://github.com/freifunkMUC/node-alert/pull/2) on [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) (today)
+- [stacks: unifi-os-password-reset with Bootstrap UI and hardening](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1581) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [stacks: node-alert on docker07 (knotenalarm.ffmuc.net)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1580) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [Fix errcheck finding in monitor test](https://github.com/freifunkMUC/node-alert/pull/1) on [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) (today)
+- [Bootstrap UI, logo and reset-flow hardening](https://github.com/freifunkMUC/unifi-os-password-reset/pull/6) on [freifunkMUC/unifi-os-password-reset](https://github.com/freifunkMUC/unifi-os-password-reset) (today)
+- [docs: point auto-discovery to the maintained autodiscover-email-settings fork](https://github.com/docker-mailserver/docker-mailserver/pull/4891) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (today)
+- [feat: add opt-in shared mailboxes (ENABLE_SHARED_MAILBOXES)](https://github.com/docker-mailserver/docker-mailserver/pull/4890) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (today)
 
 #### 📓 Gists I wrote
 
