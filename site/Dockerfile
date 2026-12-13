@@ -1,6 +1,6 @@
 # The site as an image: Hugo renders it, nginx serves the result as a
 # non-root user on port 8080.
-FROM ghcr.io/gohugoio/hugo:v0.171.1@sha256:1c89f0304273b880e31c912a3bdadd2654d9cd2bbcb1de1b9c53381bb1c8034a AS build
+FROM ghcr.io/gohugoio/hugo:v0.172.2@sha256:aa7978ae2fee64f9280de889c9a74ad79681e048c0ffdd0f55980375b4588275 AS build
 
 # The address the site is built for. The default is the real site; the
 # copy on GitHub Pages sets its own (.github/workflows/site.yml).
