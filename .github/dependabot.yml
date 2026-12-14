@@ -17,5 +17,5 @@ updates:
     assignees: [GoliathLabs]
     ignore:
       # nginx follows mainline (odd minor versions); a major is made by hand.
-      - dependency-name: nginxinc/nginx-unprivileged
+      - dependency-name: nginx/nginx-unprivileged
         update-types: ["version-update:semver-major"]
