@@ -2,8 +2,8 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
 - [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) - Production-ready fullstack but simple mail server running inside a container. (1 day ago)
-- [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (2 days ago)
 - [freifunkMUC/freifunk.net-API](https://github.com/freifunkMUC/freifunk.net-API) - Freifunk.net API JSON File (siehe api.freifunk.net) (3 days ago)
 - [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (3 days ago)
 - [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) -  (3 days ago)
@@ -42,6 +42,8 @@
 
 #### 🔨 My recent Pull Requests
 
+- [needrestart: do not restart uosserver automatically on unifi-os](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1694) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [icinga2: monitor UniFi OS Server on its VM](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1693) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [fix: keep headers of forwarded and received mail that can be DKIM-signed](https://github.com/docker-mailserver/docker-mailserver/pull/4909) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (1 day ago)
 - [dnsdist: detach the default eBPF filter from DNSCrypt binds](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1681) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (2 days ago)
 - [docs: remove two outdated notes](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1680) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (2 days ago)
@@ -50,8 +52,6 @@
 - [pdns-recursor: accept and listen only for the dnsdist backends](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1677) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (2 days ago)
 - [certs, nginx: ffmuc.bayern back on the website](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1676) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (2 days ago)
 - [nextcloud: read the Redis password from REDIS_HOST_PASSWORD only](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1663) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (2 days ago)
-- [stacks: move nginx-unprivileged to the maintained nginx/ image](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1662) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (2 days ago)
-- [bgpalerter: config version 3, enable new-prefix monitor, drop placeholder healthcheck](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1659) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (3 days ago)
 
 #### 📓 Gists I wrote
 
