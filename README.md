@@ -2,8 +2,8 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
 - [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) - Production-ready fullstack but simple mail server running inside a container. (1 day ago)
-- [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (1 day ago)
 - [freifunkMUC/freifunk.net-API](https://github.com/freifunkMUC/freifunk.net-API) - Freifunk.net API JSON File (siehe api.freifunk.net) (4 days ago)
 - [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (4 days ago)
 - [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) -  (4 days ago)
@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
+- [haproxy: Keycloak admin console and admin realm only from the admin networks](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1731) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [Re-add Freifunk Munich DNSCrypt resolvers](https://github.com/DNSCrypt/dnscrypt-resolvers/pull/1122) on [DNSCrypt/dnscrypt-resolvers](https://github.com/DNSCrypt/dnscrypt-resolvers) (today)
+- [Bump websocket-driver from 0.8.2 to 0.9.2](https://github.com/GoliathLabs/lastsignal/pull/30) on [GoliathLabs/lastsignal](https://github.com/GoliathLabs/lastsignal) (today)
+- [map-backend: use the published yanic image](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1730) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [nginx: answer unknown paths on the DoH names with 404 instead of 502](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1729) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [fix(respond): finish the deflate stream of forwarded packets](https://github.com/freifunkMUC/yanic/pull/6) on [freifunkMUC/yanic](https://github.com/freifunkMUC/yanic) (1 day ago)
 - [omada: forward the firmware upgrade port 8044](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1722) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [needrestart: do not restart uosserver automatically on unifi-os](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1694) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [icinga2: monitor UniFi OS Server on its VM](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1693) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [fix: keep headers of forwarded and received mail that can be DKIM-signed](https://github.com/docker-mailserver/docker-mailserver/pull/4909) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (2 days ago)
-- [dnsdist: detach the default eBPF filter from DNSCrypt binds](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1681) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (3 days ago)
-- [docs: remove two outdated notes](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1680) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (3 days ago)
-- [dns-auth: update key file from the pillar](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1679) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (3 days ago)
-- [dns-auth: BIND hardening options, named.conf.local 0640](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1678) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (3 days ago)
-- [pdns-recursor: accept and listen only for the dnsdist backends](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1677) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (3 days ago)
 
 #### 📓 Gists I wrote
 
