@@ -16,6 +16,7 @@
 #### 🌱 My latest projects
 
 - [GoliathLabs/petlibro-plwf116-esphome](https://github.com/GoliathLabs/petlibro-plwf116-esphome) - ESPHome for the Petlibro PLWF116 cordless water fountain (RTL8721DM / AmebaD)
+- [GoliathLabs/pdns](https://github.com/GoliathLabs/pdns) - PowerDNS Authoritative, PowerDNS Recursor, dnsdist
 - [GoliathLabs/esphome-levoit-humidifier](https://github.com/GoliathLabs/esphome-levoit-humidifier) - ESPHome component for local, cloud-free control of Levoit smart humidifiers (Dual 200S) - early development
 - [GoliathLabs/docker-mailserver](https://github.com/GoliathLabs/docker-mailserver) - Production-ready fullstack but simple mail server running inside a container.
 - [GoliathLabs/docker-unms](https://github.com/GoliathLabs/docker-unms) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi).
@@ -25,10 +26,10 @@
 - [GoliathLabs/ltchiptool](https://github.com/GoliathLabs/ltchiptool) - Universal, easy-to-use GUI flashing/dumping tool for BK7231, RTL8710B and RTL8720C.
 - [GoliathLabs/terraform-provider-omada](https://github.com/GoliathLabs/terraform-provider-omada) - 
 - [GoliathLabs/lastsignal](https://github.com/GoliathLabs/lastsignal) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
-- [GoliathLabs/PasswordPusher](https://github.com/GoliathLabs/PasswordPusher) - 🔐   Securely share sensitive information with automatic expiration & deletion after a set number of views or duration.  Track who, what and when with full audit logs.
 
 #### 🔭 Latest releases I've contributed to
 
+- [freifunk-gluon/gluon](https://github.com/freifunk-gluon/gluon) ([v2026.1](https://github.com/freifunk-gluon/gluon/releases/tag/v2026.1), today) - a modular framework for creating OpenWrt-based firmwares for wireless mesh nodes
 - [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.3.0](https://github.com/giovantenne/lastsignal/releases/tag/v1.3.0), 1 week ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
 - [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) ([v0.6.13](https://github.com/freifunkMUC/wgkex/releases/tag/v0.6.13), 1 week ago) - Project for easy key exchange between Wireguard Clients and Servers
 - [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3-main6](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3-main6), 1 week ago) - Freifunk München specific Gluon configuration
@@ -38,10 +39,10 @@
 - [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) ([v17.0.0](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v17.0.0), 1 month ago) - Production-ready fullstack but simple mail server running inside a container.
 - [awlx/packetyeeter](https://github.com/awlx/packetyeeter) ([v0.2.0](https://github.com/awlx/packetyeeter/releases/tag/v0.2.0), 2 months ago) - PacketYeeter: eBPF-based DDoS protection and traffic filtering for Linux (XDP + TC)
 - [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) ([v0.2.0](https://github.com/freifunkMUC/unified_respondd/releases/tag/v0.2.0), 2 months ago) - 
-- [freifunk-gluon/gluon](https://github.com/freifunk-gluon/gluon) ([v2025.1.3](https://github.com/freifunk-gluon/gluon/releases/tag/v2025.1.3), 4 months ago) - a modular framework for creating OpenWrt-based firmwares for wireless mesh nodes
 
 #### 🔨 My recent Pull Requests
 
+- [dnsdist: Send the DNSCrypt certificate response over TCP](https://github.com/PowerDNS/pdns/pull/18559) on [PowerDNS/pdns](https://github.com/PowerDNS/pdns) (today)
 - [haproxy: Keycloak admin console and admin realm only from the admin networks](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1731) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [Re-add Freifunk Munich DNSCrypt resolvers](https://github.com/DNSCrypt/dnscrypt-resolvers/pull/1122) on [DNSCrypt/dnscrypt-resolvers](https://github.com/DNSCrypt/dnscrypt-resolvers) (today)
 - [Bump websocket-driver from 0.8.2 to 0.9.2](https://github.com/GoliathLabs/lastsignal/pull/30) on [GoliathLabs/lastsignal](https://github.com/GoliathLabs/lastsignal) (today)
@@ -51,7 +52,6 @@
 - [omada: forward the firmware upgrade port 8044](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1722) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [needrestart: do not restart uosserver automatically on unifi-os](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1694) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [icinga2: monitor UniFi OS Server on its VM](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1693) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [fix: keep headers of forwarded and received mail that can be DKIM-signed](https://github.com/docker-mailserver/docker-mailserver/pull/4909) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (2 days ago)
 
 #### 📓 Gists I wrote
 
