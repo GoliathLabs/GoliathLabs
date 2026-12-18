@@ -2,12 +2,12 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [freifunkMUC/etherpad-jitsi](https://github.com/freifunkMUC/etherpad-jitsi) - Etherpad for the shared document of Jitsi Meet: notice on new pads, removal after the last edit (today)
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
 - [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) - Production-ready fullstack but simple mail server running inside a container. (1 day ago)
 - [freifunkMUC/freifunk.net-API](https://github.com/freifunkMUC/freifunk.net-API) - Freifunk.net API JSON File (siehe api.freifunk.net) (4 days ago)
 - [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (4 days ago)
 - [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) -  (4 days ago)
-- [freifunkMUC/etherpad-jitsi](https://github.com/freifunkMUC/etherpad-jitsi) - Etherpad for the shared document of Jitsi Meet: notice on new pads, removal after the last edit (5 days ago)
 - [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (6 days ago)
 - [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) - Opt-in offline notifications for Freifunk node operators (6 days ago)
 - [freifunkMUC/unifi-os-password-reset](https://github.com/freifunkMUC/unifi-os-password-reset) - Self-service password reset for local UniFi OS Server users (mail link) (1 week ago)
@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
-- [dnsdist: Send the DNSCrypt certificate response over TCP](https://github.com/PowerDNS/pdns/pull/18559) on [PowerDNS/pdns](https://github.com/PowerDNS/pdns) (today)
-- [haproxy: Keycloak admin console and admin realm only from the admin networks](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1731) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [Re-add Freifunk Munich DNSCrypt resolvers](https://github.com/DNSCrypt/dnscrypt-resolvers/pull/1122) on [DNSCrypt/dnscrypt-resolvers](https://github.com/DNSCrypt/dnscrypt-resolvers) (today)
-- [Bump websocket-driver from 0.8.2 to 0.9.2](https://github.com/GoliathLabs/lastsignal/pull/30) on [GoliathLabs/lastsignal](https://github.com/GoliathLabs/lastsignal) (today)
-- [map-backend: use the published yanic image](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1730) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [nginx: answer unknown paths on the DoH names with 404 instead of 502](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1729) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [fix(respond): finish the deflate stream of forwarded packets](https://github.com/freifunkMUC/yanic/pull/6) on [freifunkMUC/yanic](https://github.com/freifunkMUC/yanic) (1 day ago)
-- [omada: forward the firmware upgrade port 8044](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1722) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [needrestart: do not restart uosserver automatically on unifi-os](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1694) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [icinga2: monitor UniFi OS Server on its VM](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1693) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [Merge upstream v1.3.0](https://github.com/GoliathLabs/lastsignal/pull/32) on [GoliathLabs/lastsignal](https://github.com/GoliathLabs/lastsignal) (today)
+- [Upstream v2026.12.1, release 2026.12.100](https://github.com/freifunkMUC/jitsi-meet-electron/pull/141) on [freifunkMUC/jitsi-meet-electron](https://github.com/freifunkMUC/jitsi-meet-electron) (today)
+- [Bump cryptography to 51.0.1 and idna to 3.22](https://github.com/freifunkMUC/wgkex/pull/354) on [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) (today)
+- [Run the source-built image on Debian 13](https://github.com/freifunkMUC/vernemq-docker/pull/2) on [freifunkMUC/vernemq-docker](https://github.com/freifunkMUC/vernemq-docker) (today)
+- [Test and build on Python 3.15, update ruff](https://github.com/freifunkMUC/unified_respondd/pull/123) on [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) (today)
+- [build(deps): bump commander to 15.1.0](https://github.com/freifunkMUC/protoc-gen-grpc-ts-web/pull/7) on [freifunkMUC/protoc-gen-grpc-ts-web](https://github.com/freifunkMUC/protoc-gen-grpc-ts-web) (today)
+- [Merge upstream, Go 1.27.5](https://github.com/freifunkMUC/conferencemapper/pull/2) on [freifunkMUC/conferencemapper](https://github.com/freifunkMUC/conferencemapper) (today)
+- [Update Node to 26.15.0 and npm dependencies](https://github.com/freifunkMUC/autodiscover-email-settings/pull/105) on [freifunkMUC/autodiscover-email-settings](https://github.com/freifunkMUC/autodiscover-email-settings) (today)
+- [Update Go module dependencies](https://github.com/freifunkMUC/etcd-tools/pull/32) on [freifunkMUC/etcd-tools](https://github.com/freifunkMUC/etcd-tools) (today)
+- [Stricter handling of node replies, fix influx socket](https://github.com/freifunkMUC/polld/pull/7) on [freifunkMUC/polld](https://github.com/freifunkMUC/polld) (today)
 
 #### 📓 Gists I wrote
 
