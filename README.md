@@ -2,20 +2,21 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [freifunkMUC/etherpad-jitsi](https://github.com/freifunkMUC/etherpad-jitsi) - Etherpad for the shared document of Jitsi Meet: notice on new pads, removal after the last edit (today)
+- [freifunkMUC/etcd-tools](https://github.com/freifunkMUC/etcd-tools) -  (today)
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
-- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) - Production-ready fullstack but simple mail server running inside a container. (1 day ago)
-- [freifunkMUC/freifunk.net-API](https://github.com/freifunkMUC/freifunk.net-API) - Freifunk.net API JSON File (siehe api.freifunk.net) (4 days ago)
-- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (4 days ago)
-- [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) -  (4 days ago)
-- [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (6 days ago)
-- [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) - Opt-in offline notifications for Freifunk node operators (6 days ago)
-- [freifunkMUC/unifi-os-password-reset](https://github.com/freifunkMUC/unifi-os-password-reset) - Self-service password reset for local UniFi OS Server users (mail link) (1 week ago)
-- [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) - Project for easy key exchange between Wireguard Clients and Servers (1 week ago)
+- [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (today)
+- [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) -  (today)
+- [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) - Opt-in offline notifications for Freifunk node operators (today)
+- [freifunkMUC/polld](https://github.com/freifunkMUC/polld) - Adjusted and extended from Freifunk Braunschweig (https://gitli.stratum0.org/ffbs/ffbs-ansible/-/blob/master/python-dev/ffbstools/polld.py) (today)
+- [freifunkMUC/proxyguard-docker](https://github.com/freifunkMUC/proxyguard-docker) - Container images for ProxyGuard (https://codeberg.org/eduVPN/proxyguard) (today)
+- [freifunkMUC/unifi-os-password-reset](https://github.com/freifunkMUC/unifi-os-password-reset) - Self-service password reset for local UniFi OS Server users (mail link) (today)
+- [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) -  (today)
+- [freifunkMUC/yanic-deb](https://github.com/freifunkMUC/yanic-deb) - Builds a simple deb package for yanic (https://github.com/FreifunkBremen/yanic) (today)
 
 #### 🌱 My latest projects
 
 - [GoliathLabs/petlibro-plwf116-esphome](https://github.com/GoliathLabs/petlibro-plwf116-esphome) - ESPHome for the Petlibro PLWF116 cordless water fountain (RTL8721DM / AmebaD)
+- [GoliathLabs/bandwidth-monitor](https://github.com/GoliathLabs/bandwidth-monitor) - Web-Based Live Bandwidth Monitor for your Router - OpenWRT, Linux support
 - [GoliathLabs/pdns](https://github.com/GoliathLabs/pdns) - PowerDNS Authoritative, PowerDNS Recursor, dnsdist
 - [GoliathLabs/esphome-levoit-humidifier](https://github.com/GoliathLabs/esphome-levoit-humidifier) - ESPHome component for local, cloud-free control of Levoit smart humidifiers (Dual 200S) - early development
 - [GoliathLabs/docker-mailserver](https://github.com/GoliathLabs/docker-mailserver) - Production-ready fullstack but simple mail server running inside a container.
@@ -25,33 +26,32 @@
 - [GoliathLabs/libretiny](https://github.com/GoliathLabs/libretiny) - PlatformIO development platform for IoT modules
 - [GoliathLabs/ltchiptool](https://github.com/GoliathLabs/ltchiptool) - Universal, easy-to-use GUI flashing/dumping tool for BK7231, RTL8710B and RTL8720C.
 - [GoliathLabs/terraform-provider-omada](https://github.com/GoliathLabs/terraform-provider-omada) - 
-- [GoliathLabs/lastsignal](https://github.com/GoliathLabs/lastsignal) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
 
 #### 🔭 Latest releases I've contributed to
 
-- [freifunk-gluon/gluon](https://github.com/freifunk-gluon/gluon) ([v2026.1](https://github.com/freifunk-gluon/gluon/releases/tag/v2026.1), today) - a modular framework for creating OpenWrt-based firmwares for wireless mesh nodes
+- [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) ([v0.3.2](https://github.com/freifunkMUC/mastodon-paywall/releases/tag/v0.3.2), today) - 
+- [freifunk-gluon/gluon](https://github.com/freifunk-gluon/gluon) ([v2026.1](https://github.com/freifunk-gluon/gluon/releases/tag/v2026.1), 1 day ago) - a modular framework for creating OpenWrt-based firmwares for wireless mesh nodes
 - [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.3.0](https://github.com/giovantenne/lastsignal/releases/tag/v1.3.0), 1 week ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
 - [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) ([v0.6.13](https://github.com/freifunkMUC/wgkex/releases/tag/v0.6.13), 1 week ago) - Project for easy key exchange between Wireguard Clients and Servers
 - [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3-main6](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3-main6), 1 week ago) - Freifunk München specific Gluon configuration
-- [Nico640/docker-unms](https://github.com/Nico640/docker-unms) ([3.1.73](https://github.com/Nico640/docker-unms/releases/tag/3.1.73), 2 weeks ago) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi).
+- [Nico640/docker-unms](https://github.com/Nico640/docker-unms) ([3.1.73](https://github.com/Nico640/docker-unms/releases/tag/3.1.73), 3 weeks ago) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi).
 - [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.3.1](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.3.1), 3 weeks ago) - Helm Charts for wg-access-server
-- [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) ([v0.3.1](https://github.com/freifunkMUC/mastodon-paywall/releases/tag/v0.3.1), 1 month ago) - 
 - [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) ([v17.0.0](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v17.0.0), 1 month ago) - Production-ready fullstack but simple mail server running inside a container.
 - [awlx/packetyeeter](https://github.com/awlx/packetyeeter) ([v0.2.0](https://github.com/awlx/packetyeeter/releases/tag/v0.2.0), 2 months ago) - PacketYeeter: eBPF-based DDoS protection and traffic filtering for Linux (XDP + TC)
 - [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) ([v0.2.0](https://github.com/freifunkMUC/unified_respondd/releases/tag/v0.2.0), 2 months ago) - 
 
 #### 🔨 My recent Pull Requests
 
-- [Merge upstream v1.3.0](https://github.com/GoliathLabs/lastsignal/pull/32) on [GoliathLabs/lastsignal](https://github.com/GoliathLabs/lastsignal) (today)
-- [Upstream v2026.12.1, release 2026.12.100](https://github.com/freifunkMUC/jitsi-meet-electron/pull/141) on [freifunkMUC/jitsi-meet-electron](https://github.com/freifunkMUC/jitsi-meet-electron) (today)
-- [Bump cryptography to 51.0.1 and idna to 3.22](https://github.com/freifunkMUC/wgkex/pull/354) on [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) (today)
-- [Run the source-built image on Debian 13](https://github.com/freifunkMUC/vernemq-docker/pull/2) on [freifunkMUC/vernemq-docker](https://github.com/freifunkMUC/vernemq-docker) (today)
-- [Test and build on Python 3.15, update ruff](https://github.com/freifunkMUC/unified_respondd/pull/123) on [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) (today)
-- [build(deps): bump commander to 15.1.0](https://github.com/freifunkMUC/protoc-gen-grpc-ts-web/pull/7) on [freifunkMUC/protoc-gen-grpc-ts-web](https://github.com/freifunkMUC/protoc-gen-grpc-ts-web) (today)
-- [Merge upstream, Go 1.27.5](https://github.com/freifunkMUC/conferencemapper/pull/2) on [freifunkMUC/conferencemapper](https://github.com/freifunkMUC/conferencemapper) (today)
-- [Update Node to 26.15.0 and npm dependencies](https://github.com/freifunkMUC/autodiscover-email-settings/pull/105) on [freifunkMUC/autodiscover-email-settings](https://github.com/freifunkMUC/autodiscover-email-settings) (today)
-- [Update Go module dependencies](https://github.com/freifunkMUC/etcd-tools/pull/32) on [freifunkMUC/etcd-tools](https://github.com/freifunkMUC/etcd-tools) (today)
-- [Stricter handling of node replies, fix influx socket](https://github.com/freifunkMUC/polld/pull/7) on [freifunkMUC/polld](https://github.com/freifunkMUC/polld) (today)
+- [build: move the image base to Debian 13 (trixie)](https://github.com/awlx/packetyeeter/pull/158) on [awlx/packetyeeter](https://github.com/awlx/packetyeeter) (today)
+- [ci: pin actions to commit SHAs](https://github.com/awlx/packetyeeter/pull/157) on [awlx/packetyeeter](https://github.com/awlx/packetyeeter) (today)
+- [build: bump Go to 1.27.5 and refresh patch/minor modules](https://github.com/awlx/packetyeeter/pull/156) on [awlx/packetyeeter](https://github.com/awlx/packetyeeter) (today)
+- [ci: pin actions to commit SHAs and let Dependabot update them](https://github.com/awlx/bandwidth-monitor/pull/166) on [awlx/bandwidth-monitor](https://github.com/awlx/bandwidth-monitor) (today)
+- [build: bump Go to 1.27.5 and refresh patch/minor modules](https://github.com/awlx/bandwidth-monitor/pull/165) on [awlx/bandwidth-monitor](https://github.com/awlx/bandwidth-monitor) (today)
+- [unifi: back off after failed logins and skip the legacy path on 403/429](https://github.com/awlx/bandwidth-monitor/pull/164) on [awlx/bandwidth-monitor](https://github.com/awlx/bandwidth-monitor) (today)
+- [docker: accept the busybox version every platform has](https://github.com/freifunkMUC/wg-access-server/pull/1432) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (today)
+- [stacks: freifunk-map-modern, mastodon-paywall 0.3.2](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1748) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [Dockerfile: CMD in exec form](https://github.com/freifunkMUC/proxyguard-docker/pull/69) on [freifunkMUC/proxyguard-docker](https://github.com/freifunkMUC/proxyguard-docker) (today)
+- [fix(network): start without the MSS clamp when the kernel lacks xt_TCPMSS](https://github.com/freifunkMUC/wg-access-server/pull/1431) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (1 day ago)
 
 #### 📓 Gists I wrote
 
@@ -70,7 +70,7 @@
 - [microsoft/playwright](https://github.com/microsoft/playwright) - Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.  (2 months ago)
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (2 months ago)
 - [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) - Helm Charts for wg-access-server (4 months ago)
-- [TheScienceElf/UNIVAC-1219](https://github.com/TheScienceElf/UNIVAC-1219) - An emulator and assembler for the UNIVAC-1219 computer (7 months ago)
+- [TheScienceElf/UNIVAC-1219](https://github.com/TheScienceElf/UNIVAC-1219) - An emulator and assembler for the UNIVAC-1219 computer (8 months ago)
 - [TandoorRecipes/recipes](https://github.com/TandoorRecipes/recipes) - Application for managing recipes, planning meals, building shopping lists and much much more! (8 months ago)
 
 #### 👯 Check out some of my recent followers
