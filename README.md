@@ -5,13 +5,13 @@
 - [freifunkMUC/etcd-tools](https://github.com/freifunkMUC/etcd-tools) -  (today)
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
 - [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (today)
+- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (today)
 - [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) -  (today)
 - [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) - Opt-in offline notifications for Freifunk node operators (today)
 - [freifunkMUC/polld](https://github.com/freifunkMUC/polld) - Adjusted and extended from Freifunk Braunschweig (https://gitli.stratum0.org/ffbs/ffbs-ansible/-/blob/master/python-dev/ffbstools/polld.py) (today)
 - [freifunkMUC/proxyguard-docker](https://github.com/freifunkMUC/proxyguard-docker) - Container images for ProxyGuard (https://codeberg.org/eduVPN/proxyguard) (today)
 - [freifunkMUC/unifi-os-password-reset](https://github.com/freifunkMUC/unifi-os-password-reset) - Self-service password reset for local UniFi OS Server users (mail link) (today)
 - [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) -  (today)
-- [freifunkMUC/yanic-deb](https://github.com/freifunkMUC/yanic-deb) - Builds a simple deb package for yanic (https://github.com/FreifunkBremen/yanic) (today)
 
 #### 🌱 My latest projects
 
@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
+- [rw-vpn: wg-access-server v1.4.0](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1757) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [DNS post: non-commercial instead of charitable](https://github.com/freifunkMUC/freifunkmuc.github.io/pull/650) on [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) (today)
+- [spende.ffmuc.net: no donation receipts, contact hilfe@ffmuc.net](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1756) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [wgkex: current digest of vernemq-docker](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1755) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [stacks: update traefik-crowdsec-bouncer and proxyguard](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1754) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [parker: accept respondd replies on a fixed polld port](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1749) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [Add an optional fixed UDP port for the respondd queries](https://github.com/freifunkMUC/polld/pull/8) on [freifunkMUC/polld](https://github.com/freifunkMUC/polld) (today)
 - [build: move the image base to Debian 13 (trixie)](https://github.com/awlx/packetyeeter/pull/158) on [awlx/packetyeeter](https://github.com/awlx/packetyeeter) (today)
 - [ci: pin actions to commit SHAs](https://github.com/awlx/packetyeeter/pull/157) on [awlx/packetyeeter](https://github.com/awlx/packetyeeter) (today)
 - [build: bump Go to 1.27.5 and refresh patch/minor modules](https://github.com/awlx/packetyeeter/pull/156) on [awlx/packetyeeter](https://github.com/awlx/packetyeeter) (today)
-- [ci: pin actions to commit SHAs and let Dependabot update them](https://github.com/awlx/bandwidth-monitor/pull/166) on [awlx/bandwidth-monitor](https://github.com/awlx/bandwidth-monitor) (today)
-- [build: bump Go to 1.27.5 and refresh patch/minor modules](https://github.com/awlx/bandwidth-monitor/pull/165) on [awlx/bandwidth-monitor](https://github.com/awlx/bandwidth-monitor) (today)
-- [unifi: back off after failed logins and skip the legacy path on 403/429](https://github.com/awlx/bandwidth-monitor/pull/164) on [awlx/bandwidth-monitor](https://github.com/awlx/bandwidth-monitor) (today)
-- [docker: accept the busybox version every platform has](https://github.com/freifunkMUC/wg-access-server/pull/1432) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (today)
-- [stacks: freifunk-map-modern, mastodon-paywall 0.3.2](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1748) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [Dockerfile: CMD in exec form](https://github.com/freifunkMUC/proxyguard-docker/pull/69) on [freifunkMUC/proxyguard-docker](https://github.com/freifunkMUC/proxyguard-docker) (today)
-- [fix(network): start without the MSS clamp when the kernel lacks xt_TCPMSS](https://github.com/freifunkMUC/wg-access-server/pull/1431) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (1 day ago)
 
 #### 📓 Gists I wrote
 
