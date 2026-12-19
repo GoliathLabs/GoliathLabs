@@ -29,29 +29,29 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.5.0](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.5.0), today) - Helm Charts for wg-access-server
 - [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) ([v0.3.2](https://github.com/freifunkMUC/mastodon-paywall/releases/tag/v0.3.2), today) - 
 - [freifunk-gluon/gluon](https://github.com/freifunk-gluon/gluon) ([v2026.1](https://github.com/freifunk-gluon/gluon/releases/tag/v2026.1), 1 day ago) - a modular framework for creating OpenWrt-based firmwares for wireless mesh nodes
 - [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.3.0](https://github.com/giovantenne/lastsignal/releases/tag/v1.3.0), 1 week ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
 - [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) ([v0.6.13](https://github.com/freifunkMUC/wgkex/releases/tag/v0.6.13), 1 week ago) - Project for easy key exchange between Wireguard Clients and Servers
 - [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3-main6](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3-main6), 1 week ago) - Freifunk München specific Gluon configuration
 - [Nico640/docker-unms](https://github.com/Nico640/docker-unms) ([3.1.73](https://github.com/Nico640/docker-unms/releases/tag/3.1.73), 3 weeks ago) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi).
-- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.3.1](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.3.1), 3 weeks ago) - Helm Charts for wg-access-server
 - [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) ([v17.0.0](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v17.0.0), 1 month ago) - Production-ready fullstack but simple mail server running inside a container.
 - [awlx/packetyeeter](https://github.com/awlx/packetyeeter) ([v0.2.0](https://github.com/awlx/packetyeeter/releases/tag/v0.2.0), 2 months ago) - PacketYeeter: eBPF-based DDoS protection and traffic filtering for Linux (XDP + TC)
 - [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) ([v0.2.0](https://github.com/freifunkMUC/unified_respondd/releases/tag/v0.2.0), 2 months ago) - 
 
 #### 🔨 My recent Pull Requests
 
-- [rw-vpn: wg-access-server v1.4.0](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1757) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [DNS post: non-commercial instead of charitable](https://github.com/freifunkMUC/freifunkmuc.github.io/pull/650) on [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) (today)
-- [spende.ffmuc.net: no donation receipts, contact hilfe@ffmuc.net](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1756) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [wgkex: current digest of vernemq-docker](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1755) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [stacks: update traefik-crowdsec-bouncer and proxyguard](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1754) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [parker: accept respondd replies on a fixed polld port](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1749) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [Add an optional fixed UDP port for the respondd queries](https://github.com/freifunkMUC/polld/pull/8) on [freifunkMUC/polld](https://github.com/freifunkMUC/polld) (today)
-- [build: move the image base to Debian 13 (trixie)](https://github.com/awlx/packetyeeter/pull/158) on [awlx/packetyeeter](https://github.com/awlx/packetyeeter) (today)
-- [ci: pin actions to commit SHAs](https://github.com/awlx/packetyeeter/pull/157) on [awlx/packetyeeter](https://github.com/awlx/packetyeeter) (today)
-- [build: bump Go to 1.27.5 and refresh patch/minor modules](https://github.com/awlx/packetyeeter/pull/156) on [awlx/packetyeeter](https://github.com/awlx/packetyeeter) (today)
+- [Update: freifunkMUC.FreifunkMeet to 2026.12.100](https://github.com/microsoft/winget-pkgs/pull/511518) on [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs) (today)
+- [github-downloader: install new FreifunkMeet releases on apt.ffmuc.net daily](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1770) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [icinga2: add fnmuc.net to the DNSSEC check](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1769) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [feat(ui): configurable colours and logo](https://github.com/freifunkMUC/wg-access-server/pull/1435) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (today)
+- [icinga2: check the DNSSEC validation of our signed zones](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1768) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [feat(ui): name the developers and link the source on every page](https://github.com/freifunkMUC/wg-access-server/pull/1434) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (today)
+- [graylog: let OpenSearch reload a renewed certificate after an address change](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1767) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [docs: use system fonts instead of Google Fonts](https://github.com/freifunkMUC/autodiscover-email-settings/pull/106) on [freifunkMUC/autodiscover-email-settings](https://github.com/freifunkMUC/autodiscover-email-settings) (today)
+- [docs: use system fonts instead of Google Fonts](https://github.com/freifunkMUC/wg-access-server/pull/1433) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (today)
+- [map-backend: use the published unified-respondd image](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1764) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 
 #### 📓 Gists I wrote
 
