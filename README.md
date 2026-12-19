@@ -5,13 +5,13 @@
 - [freifunkMUC/etcd-tools](https://github.com/freifunkMUC/etcd-tools) -  (today)
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
 - [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (today)
+- [freifunkMUC/freifunk.net-API](https://github.com/freifunkMUC/freifunk.net-API) - Freifunk.net API JSON File (siehe api.freifunk.net) (today)
 - [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (today)
 - [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) -  (today)
 - [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) - Opt-in offline notifications for Freifunk node operators (today)
 - [freifunkMUC/polld](https://github.com/freifunkMUC/polld) - Adjusted and extended from Freifunk Braunschweig (https://gitli.stratum0.org/ffbs/ffbs-ansible/-/blob/master/python-dev/ffbstools/polld.py) (today)
 - [freifunkMUC/proxyguard-docker](https://github.com/freifunkMUC/proxyguard-docker) - Container images for ProxyGuard (https://codeberg.org/eduVPN/proxyguard) (today)
 - [freifunkMUC/unifi-os-password-reset](https://github.com/freifunkMUC/unifi-os-password-reset) - Self-service password reset for local UniFi OS Server users (mail link) (today)
-- [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) -  (today)
 
 #### 🌱 My latest projects
 
@@ -42,6 +42,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Update Mastodon link, networks and services](https://github.com/freifunkMUC/freifunk.net-API/pull/49) on [freifunkMUC/freifunk.net-API](https://github.com/freifunkMUC/freifunk.net-API) (today)
 - [Update: freifunkMUC.FreifunkMeet to 2026.12.100](https://github.com/microsoft/winget-pkgs/pull/511518) on [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs) (today)
 - [github-downloader: install new FreifunkMeet releases on apt.ffmuc.net daily](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1770) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [icinga2: add fnmuc.net to the DNSSEC check](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1769) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
@@ -51,7 +52,6 @@
 - [graylog: let OpenSearch reload a renewed certificate after an address change](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1767) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [docs: use system fonts instead of Google Fonts](https://github.com/freifunkMUC/autodiscover-email-settings/pull/106) on [freifunkMUC/autodiscover-email-settings](https://github.com/freifunkMUC/autodiscover-email-settings) (today)
 - [docs: use system fonts instead of Google Fonts](https://github.com/freifunkMUC/wg-access-server/pull/1433) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (today)
-- [map-backend: use the published unified-respondd image](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1764) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 
 #### 📓 Gists I wrote
 
