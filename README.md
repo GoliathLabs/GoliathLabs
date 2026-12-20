@@ -16,6 +16,7 @@
 #### 🌱 My latest projects
 
 - [GoliathLabs/petlibro-plwf116-esphome](https://github.com/GoliathLabs/petlibro-plwf116-esphome) - ESPHome for the Petlibro PLWF116 cordless water fountain (RTL8721DM / AmebaD)
+- [GoliathLabs/gluon-feed-packages](https://github.com/GoliathLabs/gluon-feed-packages) - Repository for Gluon specific and updated OpenWrt packages
 - [GoliathLabs/bandwidth-monitor](https://github.com/GoliathLabs/bandwidth-monitor) - Web-Based Live Bandwidth Monitor for your Router - OpenWRT, Linux support
 - [GoliathLabs/pdns](https://github.com/GoliathLabs/pdns) - PowerDNS Authoritative, PowerDNS Recursor, dnsdist
 - [GoliathLabs/esphome-levoit-humidifier](https://github.com/GoliathLabs/esphome-levoit-humidifier) - ESPHome component for local, cloud-free control of Levoit smart humidifiers (Dual 200S) - early development
@@ -25,7 +26,6 @@
 - [GoliathLabs/inventree-mbom](https://github.com/GoliathLabs/inventree-mbom) - Manufacturing BOM for InvenTree – labor/machine cost tracking, process templates, pricing integration
 - [GoliathLabs/libretiny](https://github.com/GoliathLabs/libretiny) - PlatformIO development platform for IoT modules
 - [GoliathLabs/ltchiptool](https://github.com/GoliathLabs/ltchiptool) - Universal, easy-to-use GUI flashing/dumping tool for BK7231, RTL8710B and RTL8720C.
-- [GoliathLabs/terraform-provider-omada](https://github.com/GoliathLabs/terraform-provider-omada) - 
 
 #### 🔭 Latest releases I've contributed to
 
@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
-- [docs(ldap): document sending as a group address with SPOOF_PROTECTION](https://github.com/docker-mailserver/docker-mailserver/pull/4918) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (today)
-- [icinga2: add the newly signed zones to the DNSSEC check](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1792) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [docs(rspamd): document per-user outbound rate limiting](https://github.com/docker-mailserver/docker-mailserver/pull/4917) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (today)
-- [docs: add an OpenMetrics example for Dovecot statistics](https://github.com/docker-mailserver/docker-mailserver/pull/4916) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (today)
-- [icinga2: run check_zpool over SSH on hosts without an agent](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1791) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [mailserver: rspamd rules for mail authenticated for another domain](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1790) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [icinga2: check_zpool also alerts on read/write/checksum and data errors](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1773) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [Update Mastodon link, networks and services](https://github.com/freifunkMUC/freifunk.net-API/pull/49) on [freifunkMUC/freifunk.net-API](https://github.com/freifunkMUC/freifunk.net-API) (1 day ago)
-- [Update: freifunkMUC.FreifunkMeet to 2026.12.100](https://github.com/microsoft/winget-pkgs/pull/511518) on [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs) (1 day ago)
-- [github-downloader: install new FreifunkMeet releases on apt.ffmuc.net daily](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1770) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [cryptpad: 2026.10.2](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1795) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [ffmuc-ebpf-clat: drop ICMPv6 errors with an untranslatable inner packet](https://github.com/freifunkMUC/community-packages/pull/89) on [freifunkMUC/community-packages](https://github.com/freifunkMUC/community-packages) (today)
+- [ffbs-mesh-vpn-parker: ignore NTP servers from DHCP](https://github.com/freifunkMUC/community-packages/pull/88) on [freifunkMUC/community-packages](https://github.com/freifunkMUC/community-packages) (today)
+- [fix(rspamd): sign mail created inside the container, but not mail that is only re-injected](https://github.com/docker-mailserver/docker-mailserver/pull/4931) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (today)
+- [refactor!: rename the vmail user and group from `docker` to `vmail`](https://github.com/docker-mailserver/docker-mailserver/pull/4929) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (today)
+- [fix(dovecot): make the auth-master socket root-owned](https://github.com/docker-mailserver/docker-mailserver/pull/4928) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (today)
+- [feat(dovecot): support quotas with `ACCOUNT_PROVISIONER=LDAP`](https://github.com/docker-mailserver/docker-mailserver/pull/4927) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (today)
+- [feat(rspamd): opt-in DMARC aggregate reports with `RSPAMD_DMARC_REPORTS`](https://github.com/docker-mailserver/docker-mailserver/pull/4926) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (today)
+- [fix(setup): create files with credentials or aliases without access for others](https://github.com/docker-mailserver/docker-mailserver/pull/4925) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (today)
+- [docs: replace dead links with archived or current locations](https://github.com/docker-mailserver/docker-mailserver/pull/4924) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (today)
 
 #### 📓 Gists I wrote
 
