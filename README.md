@@ -4,10 +4,10 @@
 
 - [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) - Production-ready fullstack but simple mail server running inside a container. (today)
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
+- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (today)
 - [freifunkMUC/etcd-tools](https://github.com/freifunkMUC/etcd-tools) -  (1 day ago)
 - [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (1 day ago)
 - [freifunkMUC/freifunk.net-API](https://github.com/freifunkMUC/freifunk.net-API) - Freifunk.net API JSON File (siehe api.freifunk.net) (1 day ago)
-- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (1 day ago)
 - [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) -  (1 day ago)
 - [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) - Opt-in offline notifications for Freifunk node operators (1 day ago)
 - [freifunkMUC/polld](https://github.com/freifunkMUC/polld) - Adjusted and extended from Freifunk Braunschweig (https://gitli.stratum0.org/ffbs/ffbs-ansible/-/blob/master/python-dev/ffbstools/polld.py) (1 day ago)
@@ -42,6 +42,8 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Improve page metadata: single description, JSON-LD, social cards, sitemap](https://github.com/freifunkMUC/freifunkmuc.github.io/pull/651) on [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) (today)
+- [mattermost: 12.2.1](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1796) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [cryptpad: 2026.10.2](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1795) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [ffmuc-ebpf-clat: drop ICMPv6 errors with an untranslatable inner packet](https://github.com/freifunkMUC/community-packages/pull/89) on [freifunkMUC/community-packages](https://github.com/freifunkMUC/community-packages) (today)
 - [ffbs-mesh-vpn-parker: ignore NTP servers from DHCP](https://github.com/freifunkMUC/community-packages/pull/88) on [freifunkMUC/community-packages](https://github.com/freifunkMUC/community-packages) (today)
@@ -50,8 +52,6 @@
 - [fix(dovecot): make the auth-master socket root-owned](https://github.com/docker-mailserver/docker-mailserver/pull/4928) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (today)
 - [feat(dovecot): support quotas with `ACCOUNT_PROVISIONER=LDAP`](https://github.com/docker-mailserver/docker-mailserver/pull/4927) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (today)
 - [feat(rspamd): opt-in DMARC aggregate reports with `RSPAMD_DMARC_REPORTS`](https://github.com/docker-mailserver/docker-mailserver/pull/4926) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (today)
-- [fix(setup): create files with credentials or aliases without access for others](https://github.com/docker-mailserver/docker-mailserver/pull/4925) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (today)
-- [docs: replace dead links with archived or current locations](https://github.com/docker-mailserver/docker-mailserver/pull/4924) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (today)
 
 #### 📓 Gists I wrote
 
