@@ -2,8 +2,9 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) - Production-ready fullstack but simple mail server running inside a container. (today)
+- [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
 - [freifunkMUC/etcd-tools](https://github.com/freifunkMUC/etcd-tools) -  (1 day ago)
-- [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (1 day ago)
 - [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (1 day ago)
 - [freifunkMUC/freifunk.net-API](https://github.com/freifunkMUC/freifunk.net-API) - Freifunk.net API JSON File (siehe api.freifunk.net) (1 day ago)
 - [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (1 day ago)
@@ -11,7 +12,6 @@
 - [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) - Opt-in offline notifications for Freifunk node operators (1 day ago)
 - [freifunkMUC/polld](https://github.com/freifunkMUC/polld) - Adjusted and extended from Freifunk Braunschweig (https://gitli.stratum0.org/ffbs/ffbs-ansible/-/blob/master/python-dev/ffbstools/polld.py) (1 day ago)
 - [freifunkMUC/proxyguard-docker](https://github.com/freifunkMUC/proxyguard-docker) - Container images for ProxyGuard (https://codeberg.org/eduVPN/proxyguard) (1 day ago)
-- [freifunkMUC/unifi-os-password-reset](https://github.com/freifunkMUC/unifi-os-password-reset) - Self-service password reset for local UniFi OS Server users (mail link) (1 day ago)
 
 #### 🌱 My latest projects
 
@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
+- [docs(ldap): document sending as a group address with SPOOF_PROTECTION](https://github.com/docker-mailserver/docker-mailserver/pull/4918) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (today)
+- [icinga2: add the newly signed zones to the DNSSEC check](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1792) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [docs(rspamd): document per-user outbound rate limiting](https://github.com/docker-mailserver/docker-mailserver/pull/4917) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (today)
+- [docs: add an OpenMetrics example for Dovecot statistics](https://github.com/docker-mailserver/docker-mailserver/pull/4916) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (today)
+- [icinga2: run check_zpool over SSH on hosts without an agent](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1791) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [mailserver: rspamd rules for mail authenticated for another domain](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1790) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [icinga2: check_zpool also alerts on read/write/checksum and data errors](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1773) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [Update Mastodon link, networks and services](https://github.com/freifunkMUC/freifunk.net-API/pull/49) on [freifunkMUC/freifunk.net-API](https://github.com/freifunkMUC/freifunk.net-API) (1 day ago)
 - [Update: freifunkMUC.FreifunkMeet to 2026.12.100](https://github.com/microsoft/winget-pkgs/pull/511518) on [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs) (1 day ago)
 - [github-downloader: install new FreifunkMeet releases on apt.ffmuc.net daily](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1770) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [icinga2: add fnmuc.net to the DNSSEC check](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1769) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [feat(ui): configurable colours and logo](https://github.com/freifunkMUC/wg-access-server/pull/1435) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (1 day ago)
-- [icinga2: check the DNSSEC validation of our signed zones](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1768) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [feat(ui): name the developers and link the source on every page](https://github.com/freifunkMUC/wg-access-server/pull/1434) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (1 day ago)
-- [graylog: let OpenSearch reload a renewed certificate after an address change](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1767) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [docs: use system fonts instead of Google Fonts](https://github.com/freifunkMUC/autodiscover-email-settings/pull/106) on [freifunkMUC/autodiscover-email-settings](https://github.com/freifunkMUC/autodiscover-email-settings) (1 day ago)
-- [docs: use system fonts instead of Google Fonts](https://github.com/freifunkMUC/wg-access-server/pull/1433) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (1 day ago)
 
 #### 📓 Gists I wrote
 
