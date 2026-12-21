@@ -29,11 +29,11 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3-main8](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3-main8), today) - Freifunk München specific Gluon configuration
 - [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.5.0](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.5.0), 2 days ago) - Helm Charts for wg-access-server
 - [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) ([v0.3.2](https://github.com/freifunkMUC/mastodon-paywall/releases/tag/v0.3.2), 2 days ago) - 
 - [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.3.0](https://github.com/giovantenne/lastsignal/releases/tag/v1.3.0), 1 week ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
 - [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) ([v0.6.13](https://github.com/freifunkMUC/wgkex/releases/tag/v0.6.13), 2 weeks ago) - Project for easy key exchange between Wireguard Clients and Servers
-- [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3-main6](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3-main6), 2 weeks ago) - Freifunk München specific Gluon configuration
 - [Nico640/docker-unms](https://github.com/Nico640/docker-unms) ([3.1.73](https://github.com/Nico640/docker-unms/releases/tag/3.1.73), 3 weeks ago) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi).
 - [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) ([v17.0.0](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v17.0.0), 1 month ago) - Production-ready fullstack but simple mail server running inside a container.
 - [awlx/packetyeeter](https://github.com/awlx/packetyeeter) ([v0.2.0](https://github.com/awlx/packetyeeter/releases/tag/v0.2.0), 2 months ago) - PacketYeeter: eBPF-based DDoS protection and traffic filtering for Linux (XDP + TC)
@@ -42,6 +42,8 @@
 
 #### 🔨 My recent Pull Requests
 
+- [sso: one wording for the login buttons](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1801) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [clat: drop ICMPv6 errors with an untranslatable inner packet](https://github.com/freifunkMUC/ebpf-clat/pull/4) on [freifunkMUC/ebpf-clat](https://github.com/freifunkMUC/ebpf-clat) (today)
 - [mitglieder.ffmuc.net: membership does not guarantee access to the member services](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1800) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [haproxy: check Vaultwarden on /alive](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1799) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [nginx: redirect fnmuc.net and www.fnmuc.net to the association page](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1798) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
@@ -50,8 +52,6 @@
 - [mattermost: 12.2.1](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1796) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [cryptpad: 2026.10.2](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1795) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [ffmuc-ebpf-clat: drop ICMPv6 errors with an untranslatable inner packet](https://github.com/freifunkMUC/community-packages/pull/89) on [freifunkMUC/community-packages](https://github.com/freifunkMUC/community-packages) (1 day ago)
-- [ffbs-mesh-vpn-parker: ignore NTP servers from DHCP](https://github.com/freifunkMUC/community-packages/pull/88) on [freifunkMUC/community-packages](https://github.com/freifunkMUC/community-packages) (1 day ago)
-- [fix(rspamd): sign mail created inside the container, but not mail that is only re-injected](https://github.com/docker-mailserver/docker-mailserver/pull/4931) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (1 day ago)
 
 #### 📓 Gists I wrote
 
