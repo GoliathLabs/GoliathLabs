@@ -3,7 +3,7 @@
 #### 👷 Check out what I'm currently working on
 
 - [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) - Production-ready fullstack but simple mail server running inside a container. (today)
-- [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (1 day ago)
+- [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
 - [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (1 day ago)
 - [freifunkMUC/etcd-tools](https://github.com/freifunkMUC/etcd-tools) -  (2 days ago)
 - [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (2 days ago)
@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
+- [mitglieder.ffmuc.net: membership does not guarantee access to the member services](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1800) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [haproxy: check Vaultwarden on /alive](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1799) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [nginx: redirect fnmuc.net and www.fnmuc.net to the association page](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1798) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [vaultwarden: 1.38.0](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1797) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [Improve page metadata: single description, JSON-LD, social cards, sitemap](https://github.com/freifunkMUC/freifunkmuc.github.io/pull/651) on [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) (1 day ago)
 - [mattermost: 12.2.1](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1796) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [cryptpad: 2026.10.2](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1795) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [ffmuc-ebpf-clat: drop ICMPv6 errors with an untranslatable inner packet](https://github.com/freifunkMUC/community-packages/pull/89) on [freifunkMUC/community-packages](https://github.com/freifunkMUC/community-packages) (1 day ago)
 - [ffbs-mesh-vpn-parker: ignore NTP servers from DHCP](https://github.com/freifunkMUC/community-packages/pull/88) on [freifunkMUC/community-packages](https://github.com/freifunkMUC/community-packages) (1 day ago)
 - [fix(rspamd): sign mail created inside the container, but not mail that is only re-injected](https://github.com/docker-mailserver/docker-mailserver/pull/4931) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (1 day ago)
-- [refactor!: rename the vmail user and group from `docker` to `vmail`](https://github.com/docker-mailserver/docker-mailserver/pull/4929) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (1 day ago)
-- [fix(dovecot): make the auth-master socket root-owned](https://github.com/docker-mailserver/docker-mailserver/pull/4928) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (1 day ago)
-- [feat(dovecot): support quotas with `ACCOUNT_PROVISIONER=LDAP`](https://github.com/docker-mailserver/docker-mailserver/pull/4927) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (1 day ago)
-- [feat(rspamd): opt-in DMARC aggregate reports with `RSPAMD_DMARC_REPORTS`](https://github.com/docker-mailserver/docker-mailserver/pull/4926) on [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (1 day ago)
 
 #### 📓 Gists I wrote
 
