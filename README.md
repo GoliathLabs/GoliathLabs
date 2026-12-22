@@ -2,7 +2,9 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [awlx/bandwidth-monitor](https://github.com/awlx/bandwidth-monitor) - Web-Based Live Bandwidth Monitor for your Router - OpenWRT, Linux support (today)
 - [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) - Production-ready fullstack but simple mail server running inside a container. (1 day ago)
+- [freifunkMUC/ebpf-clat](https://github.com/freifunkMUC/ebpf-clat) -  (1 day ago)
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (1 day ago)
 - [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (2 days ago)
 - [freifunkMUC/etcd-tools](https://github.com/freifunkMUC/etcd-tools) -  (3 days ago)
@@ -10,8 +12,6 @@
 - [freifunkMUC/freifunk.net-API](https://github.com/freifunkMUC/freifunk.net-API) - Freifunk.net API JSON File (siehe api.freifunk.net) (3 days ago)
 - [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) -  (3 days ago)
 - [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) - Opt-in offline notifications for Freifunk node operators (3 days ago)
-- [freifunkMUC/polld](https://github.com/freifunkMUC/polld) - Adjusted and extended from Freifunk Braunschweig (https://gitli.stratum0.org/ffbs/ffbs-ansible/-/blob/master/python-dev/ffbstools/polld.py) (3 days ago)
-- [freifunkMUC/proxyguard-docker](https://github.com/freifunkMUC/proxyguard-docker) - Container images for ProxyGuard (https://codeberg.org/eduVPN/proxyguard) (3 days ago)
 
 #### 🌱 My latest projects
 
@@ -35,10 +35,10 @@
 - [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.3.0](https://github.com/giovantenne/lastsignal/releases/tag/v1.3.0), 1 week ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
 - [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) ([v0.6.13](https://github.com/freifunkMUC/wgkex/releases/tag/v0.6.13), 2 weeks ago) - Project for easy key exchange between Wireguard Clients and Servers
 - [Nico640/docker-unms](https://github.com/Nico640/docker-unms) ([3.1.73](https://github.com/Nico640/docker-unms/releases/tag/3.1.73), 3 weeks ago) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi).
+- [awlx/bandwidth-monitor](https://github.com/awlx/bandwidth-monitor) ([v0.0.43](https://github.com/awlx/bandwidth-monitor/releases/tag/v0.0.43), 1 month ago) - Web-Based Live Bandwidth Monitor for your Router - OpenWRT, Linux support
 - [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) ([v17.0.0](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v17.0.0), 1 month ago) - Production-ready fullstack but simple mail server running inside a container.
 - [awlx/packetyeeter](https://github.com/awlx/packetyeeter) ([v0.2.0](https://github.com/awlx/packetyeeter/releases/tag/v0.2.0), 2 months ago) - PacketYeeter: eBPF-based DDoS protection and traffic filtering for Linux (XDP + TC)
 - [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) ([v0.2.0](https://github.com/freifunkMUC/unified_respondd/releases/tag/v0.2.0), 2 months ago) - 
-- [stlehmann/Flask-MQTT](https://github.com/stlehmann/Flask-MQTT) ([v1.3.0](https://github.com/stlehmann/Flask-MQTT/releases/tag/v1.3.0), 11 months ago) - Flask Extension for the MQTT protocol
 
 #### 🔨 My recent Pull Requests
 
