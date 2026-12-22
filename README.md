@@ -2,16 +2,16 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) - Production-ready fullstack but simple mail server running inside a container. (today)
-- [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
-- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (1 day ago)
-- [freifunkMUC/etcd-tools](https://github.com/freifunkMUC/etcd-tools) -  (2 days ago)
-- [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (2 days ago)
-- [freifunkMUC/freifunk.net-API](https://github.com/freifunkMUC/freifunk.net-API) - Freifunk.net API JSON File (siehe api.freifunk.net) (2 days ago)
-- [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) -  (2 days ago)
-- [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) - Opt-in offline notifications for Freifunk node operators (2 days ago)
-- [freifunkMUC/polld](https://github.com/freifunkMUC/polld) - Adjusted and extended from Freifunk Braunschweig (https://gitli.stratum0.org/ffbs/ffbs-ansible/-/blob/master/python-dev/ffbstools/polld.py) (2 days ago)
-- [freifunkMUC/proxyguard-docker](https://github.com/freifunkMUC/proxyguard-docker) - Container images for ProxyGuard (https://codeberg.org/eduVPN/proxyguard) (2 days ago)
+- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) - Production-ready fullstack but simple mail server running inside a container. (1 day ago)
+- [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (1 day ago)
+- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (2 days ago)
+- [freifunkMUC/etcd-tools](https://github.com/freifunkMUC/etcd-tools) -  (3 days ago)
+- [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (3 days ago)
+- [freifunkMUC/freifunk.net-API](https://github.com/freifunkMUC/freifunk.net-API) - Freifunk.net API JSON File (siehe api.freifunk.net) (3 days ago)
+- [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) -  (3 days ago)
+- [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) - Opt-in offline notifications for Freifunk node operators (3 days ago)
+- [freifunkMUC/polld](https://github.com/freifunkMUC/polld) - Adjusted and extended from Freifunk Braunschweig (https://gitli.stratum0.org/ffbs/ffbs-ansible/-/blob/master/python-dev/ffbstools/polld.py) (3 days ago)
+- [freifunkMUC/proxyguard-docker](https://github.com/freifunkMUC/proxyguard-docker) - Container images for ProxyGuard (https://codeberg.org/eduVPN/proxyguard) (3 days ago)
 
 #### 🌱 My latest projects
 
@@ -29,9 +29,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3-main8](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3-main8), today) - Freifunk München specific Gluon configuration
-- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.5.0](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.5.0), 2 days ago) - Helm Charts for wg-access-server
-- [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) ([v0.3.2](https://github.com/freifunkMUC/mastodon-paywall/releases/tag/v0.3.2), 2 days ago) - 
+- [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3-main8](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3-main8), 1 day ago) - Freifunk München specific Gluon configuration
+- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.5.0](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.5.0), 3 days ago) - Helm Charts for wg-access-server
+- [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) ([v0.3.2](https://github.com/freifunkMUC/mastodon-paywall/releases/tag/v0.3.2), 3 days ago) - 
 - [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.3.0](https://github.com/giovantenne/lastsignal/releases/tag/v1.3.0), 1 week ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
 - [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) ([v0.6.13](https://github.com/freifunkMUC/wgkex/releases/tag/v0.6.13), 2 weeks ago) - Project for easy key exchange between Wireguard Clients and Servers
 - [Nico640/docker-unms](https://github.com/Nico640/docker-unms) ([3.1.73](https://github.com/Nico640/docker-unms/releases/tag/3.1.73), 3 weeks ago) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi).
@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
-- [sso: one wording for the login buttons](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1801) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [clat: drop ICMPv6 errors with an untranslatable inner packet](https://github.com/freifunkMUC/ebpf-clat/pull/4) on [freifunkMUC/ebpf-clat](https://github.com/freifunkMUC/ebpf-clat) (today)
-- [mitglieder.ffmuc.net: membership does not guarantee access to the member services](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1800) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [haproxy: check Vaultwarden on /alive](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1799) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [nginx: redirect fnmuc.net and www.fnmuc.net to the association page](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1798) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [vaultwarden: 1.38.0](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1797) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [Improve page metadata: single description, JSON-LD, social cards, sitemap](https://github.com/freifunkMUC/freifunkmuc.github.io/pull/651) on [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) (1 day ago)
-- [mattermost: 12.2.1](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1796) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [cryptpad: 2026.10.2](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1795) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [ffmuc-ebpf-clat: drop ICMPv6 errors with an untranslatable inner packet](https://github.com/freifunkMUC/community-packages/pull/89) on [freifunkMUC/community-packages](https://github.com/freifunkMUC/community-packages) (1 day ago)
+- [sso: one wording for the login buttons](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1801) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [clat: drop ICMPv6 errors with an untranslatable inner packet](https://github.com/freifunkMUC/ebpf-clat/pull/4) on [freifunkMUC/ebpf-clat](https://github.com/freifunkMUC/ebpf-clat) (1 day ago)
+- [mitglieder.ffmuc.net: membership does not guarantee access to the member services](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1800) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [haproxy: check Vaultwarden on /alive](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1799) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [nginx: redirect fnmuc.net and www.fnmuc.net to the association page](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1798) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [vaultwarden: 1.38.0](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1797) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [Improve page metadata: single description, JSON-LD, social cards, sitemap](https://github.com/freifunkMUC/freifunkmuc.github.io/pull/651) on [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) (2 days ago)
+- [mattermost: 12.2.1](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1796) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (2 days ago)
+- [cryptpad: 2026.10.2](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1795) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (2 days ago)
+- [ffmuc-ebpf-clat: drop ICMPv6 errors with an untranslatable inner packet](https://github.com/freifunkMUC/community-packages/pull/89) on [freifunkMUC/community-packages](https://github.com/freifunkMUC/community-packages) (2 days ago)
 
 #### 📓 Gists I wrote
 
