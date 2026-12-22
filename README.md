@@ -3,9 +3,9 @@
 #### 👷 Check out what I'm currently working on
 
 - [awlx/bandwidth-monitor](https://github.com/awlx/bandwidth-monitor) - Web-Based Live Bandwidth Monitor for your Router - OpenWRT, Linux support (today)
-- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) - Production-ready fullstack but simple mail server running inside a container. (1 day ago)
+- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) - Production-ready fullstack but simple mail server running inside a container. (today)
+- [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
 - [freifunkMUC/ebpf-clat](https://github.com/freifunkMUC/ebpf-clat) -  (1 day ago)
-- [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (1 day ago)
 - [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (2 days ago)
 - [freifunkMUC/etcd-tools](https://github.com/freifunkMUC/etcd-tools) -  (3 days ago)
 - [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (3 days ago)
@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
+- [synapse-poc: never link logins to accounts by name, report webhook delivery errors](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1818) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [haproxy, synapse-poc: keep Matrix admin paths off the public names](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1816) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [salt: keep pillar values out of the logs from 3008.7 on](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1815) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [iptables: restrict SSH on the Jitsi hosts to the overlays by default](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1814) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [synapse-poc: Matrix test stack with Synapse, MAS, hookshot and Element Web](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1813) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [trivy: remove the databases after each scan](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1812) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [graphql: limit request size and parser tokens](https://github.com/GoliathLabs/server/pull/6) on [GoliathLabs/server](https://github.com/GoliathLabs/server) (today)
 - [sso: one wording for the login buttons](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1801) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [clat: drop ICMPv6 errors with an untranslatable inner packet](https://github.com/freifunkMUC/ebpf-clat/pull/4) on [freifunkMUC/ebpf-clat](https://github.com/freifunkMUC/ebpf-clat) (1 day ago)
 - [mitglieder.ffmuc.net: membership does not guarantee access to the member services](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1800) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [haproxy: check Vaultwarden on /alive](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1799) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [nginx: redirect fnmuc.net and www.fnmuc.net to the association page](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1798) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [vaultwarden: 1.38.0](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1797) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [Improve page metadata: single description, JSON-LD, social cards, sitemap](https://github.com/freifunkMUC/freifunkmuc.github.io/pull/651) on [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) (2 days ago)
-- [mattermost: 12.2.1](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1796) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (2 days ago)
-- [cryptpad: 2026.10.2](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1795) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (2 days ago)
-- [ffmuc-ebpf-clat: drop ICMPv6 errors with an untranslatable inner packet](https://github.com/freifunkMUC/community-packages/pull/89) on [freifunkMUC/community-packages](https://github.com/freifunkMUC/community-packages) (2 days ago)
 
 #### 📓 Gists I wrote
 
