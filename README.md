@@ -2,16 +2,16 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [awlx/bandwidth-monitor](https://github.com/awlx/bandwidth-monitor) - Web-Based Live Bandwidth Monitor for your Router - OpenWRT, Linux support (today)
-- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) - Production-ready fullstack but simple mail server running inside a container. (today)
-- [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
-- [freifunkMUC/ebpf-clat](https://github.com/freifunkMUC/ebpf-clat) -  (1 day ago)
-- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (2 days ago)
-- [freifunkMUC/etcd-tools](https://github.com/freifunkMUC/etcd-tools) -  (3 days ago)
-- [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (3 days ago)
-- [freifunkMUC/freifunk.net-API](https://github.com/freifunkMUC/freifunk.net-API) - Freifunk.net API JSON File (siehe api.freifunk.net) (3 days ago)
-- [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) -  (3 days ago)
-- [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) - Opt-in offline notifications for Freifunk node operators (3 days ago)
+- [awlx/bandwidth-monitor](https://github.com/awlx/bandwidth-monitor) - Web-Based Live Bandwidth Monitor for your Router - OpenWRT, Linux support (1 day ago)
+- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) - Production-ready fullstack but simple mail server running inside a container. (1 day ago)
+- [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (1 day ago)
+- [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) - Freifunk München specific Gluon configuration (1 day ago)
+- [freifunkMUC/ebpf-clat](https://github.com/freifunkMUC/ebpf-clat) -  (2 days ago)
+- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (3 days ago)
+- [freifunkMUC/etcd-tools](https://github.com/freifunkMUC/etcd-tools) -  (4 days ago)
+- [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (4 days ago)
+- [freifunkMUC/freifunk.net-API](https://github.com/freifunkMUC/freifunk.net-API) - Freifunk.net API JSON File (siehe api.freifunk.net) (4 days ago)
+- [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) -  (4 days ago)
 
 #### 🌱 My latest projects
 
@@ -29,9 +29,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3-main8](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3-main8), 1 day ago) - Freifunk München specific Gluon configuration
-- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.5.0](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.5.0), 3 days ago) - Helm Charts for wg-access-server
-- [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) ([v0.3.2](https://github.com/freifunkMUC/mastodon-paywall/releases/tag/v0.3.2), 3 days ago) - 
+- [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3-main8](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3-main8), 2 days ago) - Freifunk München specific Gluon configuration
+- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.5.0](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.5.0), 4 days ago) - Helm Charts for wg-access-server
+- [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) ([v0.3.2](https://github.com/freifunkMUC/mastodon-paywall/releases/tag/v0.3.2), 4 days ago) - 
 - [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.3.0](https://github.com/giovantenne/lastsignal/releases/tag/v1.3.0), 1 week ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
 - [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) ([v0.6.13](https://github.com/freifunkMUC/wgkex/releases/tag/v0.6.13), 2 weeks ago) - Project for easy key exchange between Wireguard Clients and Servers
 - [Nico640/docker-unms](https://github.com/Nico640/docker-unms) ([3.1.73](https://github.com/Nico640/docker-unms/releases/tag/3.1.73), 3 weeks ago) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi).
@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
-- [synapse-poc: never link logins to accounts by name, report webhook delivery errors](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1818) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [haproxy, synapse-poc: keep Matrix admin paths off the public names](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1816) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [salt: keep pillar values out of the logs from 3008.7 on](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1815) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [iptables: restrict SSH on the Jitsi hosts to the overlays by default](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1814) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [synapse-poc: Matrix test stack with Synapse, MAS, hookshot and Element Web](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1813) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [trivy: remove the databases after each scan](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1812) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [graphql: limit request size and parser tokens](https://github.com/GoliathLabs/server/pull/6) on [GoliathLabs/server](https://github.com/GoliathLabs/server) (today)
-- [sso: one wording for the login buttons](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1801) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [clat: drop ICMPv6 errors with an untranslatable inner packet](https://github.com/freifunkMUC/ebpf-clat/pull/4) on [freifunkMUC/ebpf-clat](https://github.com/freifunkMUC/ebpf-clat) (1 day ago)
-- [mitglieder.ffmuc.net: membership does not guarantee access to the member services](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1800) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [TLS: drop static RSA, DHE and SHA-1 on TURN, map proxy and HAProxy](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1821) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [haproxy: remove the retired Matrix test server](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1819) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [synapse-poc: never link logins to accounts by name, report webhook delivery errors](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1818) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [haproxy, synapse-poc: keep Matrix admin paths off the public names](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1816) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [salt: keep pillar values out of the logs from 3008.7 on](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1815) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [iptables: restrict SSH on the Jitsi hosts to the overlays by default](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1814) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [synapse-poc: Matrix test stack with Synapse, MAS, hookshot and Element Web](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1813) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [trivy: remove the databases after each scan](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1812) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [graphql: limit request size and parser tokens](https://github.com/GoliathLabs/server/pull/6) on [GoliathLabs/server](https://github.com/GoliathLabs/server) (1 day ago)
+- [sso: one wording for the login buttons](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1801) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (2 days ago)
 
 #### 📓 Gists I wrote
 
@@ -62,6 +62,7 @@
 
 #### ⭐ Recent Stars
 
+- [openshwprojects/OpenBK7231T_App](https://github.com/openshwprojects/OpenBK7231T_App) - Open source firmware (Tasmota/Esphome replacement) for BK7231T, BK7231N, BL2028N, T34, XR809, W800/W801, W600/W601, BL602, LN882H, Realtek chips and more (1 day ago)
 - [nphil/kibble](https://github.com/nphil/kibble) - Kibble — local Home Assistant integration and Scrypted plugin for KibbleOS Petkit feeders & water fountains. (1 month ago)
 - [aligundogdu/matrixmigrate](https://github.com/aligundogdu/matrixmigrate) - A CLI tool for migrating from Mattermost to Matrix Synapse with multi-step, resumable migration support. (1 month ago)
 - [akvorado/akvorado](https://github.com/akvorado/akvorado) - Flow collector, enricher and visualizer (1 month ago)
@@ -71,7 +72,6 @@
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (2 months ago)
 - [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) - Helm Charts for wg-access-server (4 months ago)
 - [TheScienceElf/UNIVAC-1219](https://github.com/TheScienceElf/UNIVAC-1219) - An emulator and assembler for the UNIVAC-1219 computer (8 months ago)
-- [TandoorRecipes/recipes](https://github.com/TandoorRecipes/recipes) - Application for managing recipes, planning meals, building shopping lists and much much more! (8 months ago)
 
 #### 👯 Check out some of my recent followers
 
