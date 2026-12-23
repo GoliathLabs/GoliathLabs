@@ -2,16 +2,16 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [freifunkMUC/etherpad-jitsi](https://github.com/freifunkMUC/etherpad-jitsi) - Etherpad for the shared document of Jitsi Meet: notice on new pads, removal after the last edit (today)
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
+- [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (today)
 - [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (today)
+- [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) - Opt-in offline notifications for Freifunk node operators (today)
+- [freifunkMUC/polld](https://github.com/freifunkMUC/polld) - Adjusted and extended from Freifunk Braunschweig (https://gitli.stratum0.org/ffbs/ffbs-ansible/-/blob/master/python-dev/ffbstools/polld.py) (today)
+- [freifunkMUC/proxyguard-docker](https://github.com/freifunkMUC/proxyguard-docker) - Container images for ProxyGuard (https://codeberg.org/eduVPN/proxyguard) (today)
 - [freifunkMUC/tools](https://github.com/freifunkMUC/tools) - Tools to find clients etc (today)
+- [freifunkMUC/unifi-os-password-reset](https://github.com/freifunkMUC/unifi-os-password-reset) - Self-service password reset for local UniFi OS Server users (mail link) (today)
 - [awlx/bandwidth-monitor](https://github.com/awlx/bandwidth-monitor) - Web-Based Live Bandwidth Monitor for your Router - OpenWRT, Linux support (1 day ago)
-- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) - Production-ready fullstack but simple mail server running inside a container. (1 day ago)
-- [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) - Freifunk München specific Gluon configuration (1 day ago)
-- [freifunkMUC/ebpf-clat](https://github.com/freifunkMUC/ebpf-clat) -  (2 days ago)
-- [freifunkMUC/etcd-tools](https://github.com/freifunkMUC/etcd-tools) -  (4 days ago)
-- [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (4 days ago)
-- [freifunkMUC/freifunk.net-API](https://github.com/freifunkMUC/freifunk.net-API) - Freifunk.net API JSON File (siehe api.freifunk.net) (4 days ago)
 
 #### 🌱 My latest projects
 
@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
-- [mail01: flag links to archives on public object storage](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1830) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [stacks: InvenTree for the hardware inventory](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1825) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [geofeed: 2001:678:e68:ff00::/64 back to Munich](https://github.com/freifunkMUC/tools/pull/4) on [freifunkMUC/tools](https://github.com/freifunkMUC/tools) (today)
-- [geofeed: 2001:678:e68:ff00::/64 back to Munich](https://github.com/freifunkMUC/freifunkmuc.github.io/pull/652) on [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) (today)
-- [TLS: drop static RSA, DHE and SHA-1 on TURN, map proxy and HAProxy](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1821) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [haproxy: remove the retired Matrix test server](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1819) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [synapse-poc: never link logins to accounts by name, report webhook delivery errors](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1818) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [haproxy, synapse-poc: keep Matrix admin paths off the public names](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1816) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [salt: keep pillar values out of the logs from 3008.7 on](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1815) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [iptables: restrict SSH on the Jitsi hosts to the overlays by default](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1814) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [Read all X-Forwarded-For header lines](https://github.com/freifunkMUC/node-alert/pull/12) on [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) (today)
+- [Define the respondd request when no topics are configured](https://github.com/freifunkMUC/polld/pull/10) on [freifunkMUC/polld](https://github.com/freifunkMUC/polld) (today)
+- [Make clicking a node zoom and open its details reliably](https://github.com/freifunkMUC/freifunk-map-modern/pull/37) on [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) (today)
+- [Refresh dependencies and replace deprecated ones](https://github.com/freifunkMUC/excalidraw-backend/pull/3) on [freifunkMUC/excalidraw-backend](https://github.com/freifunkMUC/excalidraw-backend) (today)
+- [Refresh the toolchain and build image](https://github.com/freifunkMUC/unifi-os-password-reset/pull/9) on [freifunkMUC/unifi-os-password-reset](https://github.com/freifunkMUC/unifi-os-password-reset) (today)
+- [Replace unmaintained dependencies and fix InfluxDB writes](https://github.com/freifunkMUC/polld/pull/9) on [freifunkMUC/polld](https://github.com/freifunkMUC/polld) (today)
+- [Refresh dependencies](https://github.com/freifunkMUC/node-alert/pull/11) on [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) (today)
+- [Verify the signature of the upstream release before building](https://github.com/freifunkMUC/proxyguard-docker/pull/70) on [freifunkMUC/proxyguard-docker](https://github.com/freifunkMUC/proxyguard-docker) (today)
+- [bgpalerter: raise Node heap and container memory limit](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1860) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [highstate: drift report and config checks for the web frontends](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1859) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 
 #### 📓 Gists I wrote
 
