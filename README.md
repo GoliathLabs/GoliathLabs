@@ -3,15 +3,15 @@
 #### 👷 Check out what I'm currently working on
 
 - [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) - Production-ready fullstack but simple mail server running inside a container. (today)
+- [freifunkMUC/dev-container-lab](https://github.com/freifunkMUC/dev-container-lab) - Test environment that simulates a full Freifunk deployment (Gateways, Access Points, ...) using Linux containers (today)
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
+- [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) -  (today)
+- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) - Helm Charts for wg-access-server (today)
 - [freifunkMUC/etherpad-jitsi](https://github.com/freifunkMUC/etherpad-jitsi) - Etherpad for the shared document of Jitsi Meet: notice on new pads, removal after the last edit (1 day ago)
 - [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (1 day ago)
 - [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (1 day ago)
 - [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) - Opt-in offline notifications for Freifunk node operators (1 day ago)
 - [freifunkMUC/polld](https://github.com/freifunkMUC/polld) - Adjusted and extended from Freifunk Braunschweig (https://gitli.stratum0.org/ffbs/ffbs-ansible/-/blob/master/python-dev/ffbstools/polld.py) (1 day ago)
-- [freifunkMUC/proxyguard-docker](https://github.com/freifunkMUC/proxyguard-docker) - Container images for ProxyGuard (https://codeberg.org/eduVPN/proxyguard) (1 day ago)
-- [freifunkMUC/tools](https://github.com/freifunkMUC/tools) - Tools to find clients etc (1 day ago)
-- [freifunkMUC/unifi-os-password-reset](https://github.com/freifunkMUC/unifi-os-password-reset) - Self-service password reset for local UniFi OS Server users (mail link) (1 day ago)
 
 #### 🌱 My latest projects
 
@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
+- [fix(metrics): serve per-device metrics only behind basic auth](https://github.com/freifunkMUC/wg-access-server/pull/1439) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (today)
+- [docker: pin the base images by digest](https://github.com/freifunkMUC/wg-access-server/pull/1438) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (today)
+- [chore: take the development WireGuard key from the environment](https://github.com/freifunkMUC/wg-access-server/pull/1437) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (today)
+- [feat(ui): show the OIDC profile picture as the avatar](https://github.com/freifunkMUC/wg-access-server/pull/1436) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (today)
 - [[ambd] Add RTL8721DM chip model](https://github.com/Bl00d-B0b/libretiny/pull/3) on [Bl00d-B0b/libretiny](https://github.com/Bl00d-B0b/libretiny) (today)
 - [tuwunel: start the container again after a reboot](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1870) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [README: ltchiptool skips the stray NAKs itself](https://github.com/GoliathLabs/petlibro-plwf116-esphome/pull/3) on [GoliathLabs/petlibro-plwf116-esphome](https://github.com/GoliathLabs/petlibro-plwf116-esphome) (1 day ago)
 - [renovate: keep image tags with a suffix in version caps](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1869) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [docker06: MongoDB 8.0.40 for Graylog and Komodo](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1868) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [federated-map: update to 1.0.1](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1866) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [Fix device picture file names](https://github.com/freifunkMUC/freifunk-map-modern/pull/38) on [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) (1 day ago)
-- [dns-auth: drop transitional dnsutils package](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1865) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [federated-map: update to 1.0.0](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1864) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [Read all X-Forwarded-For header lines](https://github.com/freifunkMUC/node-alert/pull/12) on [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) (1 day ago)
 
 #### 📓 Gists I wrote
 
