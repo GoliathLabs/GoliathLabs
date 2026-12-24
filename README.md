@@ -29,7 +29,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) ([v18.0.0](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v18.0.0), today) - Production-ready fullstack but simple mail server running inside a container.
+- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) ([v18.0.1](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v18.0.1), today) - Production-ready fullstack but simple mail server running inside a container.
 - [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.3.2](https://github.com/giovantenne/lastsignal/releases/tag/v1.3.2), today) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
 - [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) ([v1.0.1](https://github.com/freifunkMUC/freifunk-map-modern/releases/tag/v1.0.1), 1 day ago) - A golang Map
 - [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3-main8](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3-main8), 3 days ago) - Freifunk München specific Gluon configuration
@@ -42,7 +42,8 @@
 
 #### 🔨 My recent Pull Requests
 
-- [Upgrade to docker-mailserver 18](https://github.com/docker-mailserver/docker-mailserver-helm/pull/211) on [docker-mailserver/docker-mailserver-helm](https://github.com/docker-mailserver/docker-mailserver-helm) (today)
+- [Upgrade the mail server to docker-mailserver 18](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1877) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [chore: upgrade to docker-mailserver 18](https://github.com/docker-mailserver/docker-mailserver-helm/pull/211) on [docker-mailserver/docker-mailserver-helm](https://github.com/docker-mailserver/docker-mailserver-helm) (today)
 - [fix(metrics): serve per-device metrics only behind basic auth](https://github.com/freifunkMUC/wg-access-server/pull/1439) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (today)
 - [docker: pin the base images by digest](https://github.com/freifunkMUC/wg-access-server/pull/1438) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (today)
 - [chore: take the development WireGuard key from the environment](https://github.com/freifunkMUC/wg-access-server/pull/1437) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (today)
@@ -51,7 +52,6 @@
 - [tuwunel: start the container again after a reboot](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1870) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [README: ltchiptool skips the stray NAKs itself](https://github.com/GoliathLabs/petlibro-plwf116-esphome/pull/3) on [GoliathLabs/petlibro-plwf116-esphome](https://github.com/GoliathLabs/petlibro-plwf116-esphome) (1 day ago)
 - [renovate: keep image tags with a suffix in version caps](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1869) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [docker06: MongoDB 8.0.40 for Graylog and Komodo](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1868) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 
 #### 📓 Gists I wrote
 
