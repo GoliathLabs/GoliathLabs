@@ -2,16 +2,16 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [freifunkMUC/etherpad-jitsi](https://github.com/freifunkMUC/etherpad-jitsi) - Etherpad for the shared document of Jitsi Meet: notice on new pads, removal after the last edit (today)
+- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) - Production-ready fullstack but simple mail server running inside a container. (today)
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
-- [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (today)
-- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (today)
-- [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) - Opt-in offline notifications for Freifunk node operators (today)
-- [freifunkMUC/polld](https://github.com/freifunkMUC/polld) - Adjusted and extended from Freifunk Braunschweig (https://gitli.stratum0.org/ffbs/ffbs-ansible/-/blob/master/python-dev/ffbstools/polld.py) (today)
-- [freifunkMUC/proxyguard-docker](https://github.com/freifunkMUC/proxyguard-docker) - Container images for ProxyGuard (https://codeberg.org/eduVPN/proxyguard) (today)
-- [freifunkMUC/tools](https://github.com/freifunkMUC/tools) - Tools to find clients etc (today)
-- [freifunkMUC/unifi-os-password-reset](https://github.com/freifunkMUC/unifi-os-password-reset) - Self-service password reset for local UniFi OS Server users (mail link) (today)
-- [awlx/bandwidth-monitor](https://github.com/awlx/bandwidth-monitor) - Web-Based Live Bandwidth Monitor for your Router - OpenWRT, Linux support (1 day ago)
+- [freifunkMUC/etherpad-jitsi](https://github.com/freifunkMUC/etherpad-jitsi) - Etherpad for the shared document of Jitsi Meet: notice on new pads, removal after the last edit (1 day ago)
+- [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (1 day ago)
+- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (1 day ago)
+- [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) - Opt-in offline notifications for Freifunk node operators (1 day ago)
+- [freifunkMUC/polld](https://github.com/freifunkMUC/polld) - Adjusted and extended from Freifunk Braunschweig (https://gitli.stratum0.org/ffbs/ffbs-ansible/-/blob/master/python-dev/ffbstools/polld.py) (1 day ago)
+- [freifunkMUC/proxyguard-docker](https://github.com/freifunkMUC/proxyguard-docker) - Container images for ProxyGuard (https://codeberg.org/eduVPN/proxyguard) (1 day ago)
+- [freifunkMUC/tools](https://github.com/freifunkMUC/tools) - Tools to find clients etc (1 day ago)
+- [freifunkMUC/unifi-os-password-reset](https://github.com/freifunkMUC/unifi-os-password-reset) - Self-service password reset for local UniFi OS Server users (mail link) (1 day ago)
 
 #### 🌱 My latest projects
 
@@ -29,29 +29,29 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3-main8](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3-main8), 2 days ago) - Freifunk München specific Gluon configuration
-- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.5.0](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.5.0), 4 days ago) - Helm Charts for wg-access-server
-- [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) ([v0.3.2](https://github.com/freifunkMUC/mastodon-paywall/releases/tag/v0.3.2), 4 days ago) - 
+- [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) ([v1.0.1](https://github.com/freifunkMUC/freifunk-map-modern/releases/tag/v1.0.1), 1 day ago) - A golang Map
+- [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3-main8](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3-main8), 3 days ago) - Freifunk München specific Gluon configuration
+- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.5.0](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.5.0), 5 days ago) - Helm Charts for wg-access-server
+- [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) ([v0.3.2](https://github.com/freifunkMUC/mastodon-paywall/releases/tag/v0.3.2), 5 days ago) - 
 - [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.3.0](https://github.com/giovantenne/lastsignal/releases/tag/v1.3.0), 1 week ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
 - [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) ([v0.6.13](https://github.com/freifunkMUC/wgkex/releases/tag/v0.6.13), 2 weeks ago) - Project for easy key exchange between Wireguard Clients and Servers
 - [Nico640/docker-unms](https://github.com/Nico640/docker-unms) ([3.1.73](https://github.com/Nico640/docker-unms/releases/tag/3.1.73), 3 weeks ago) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi).
 - [awlx/bandwidth-monitor](https://github.com/awlx/bandwidth-monitor) ([v0.0.43](https://github.com/awlx/bandwidth-monitor/releases/tag/v0.0.43), 1 month ago) - Web-Based Live Bandwidth Monitor for your Router - OpenWRT, Linux support
 - [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) ([v17.0.0](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v17.0.0), 1 month ago) - Production-ready fullstack but simple mail server running inside a container.
 - [awlx/packetyeeter](https://github.com/awlx/packetyeeter) ([v0.2.0](https://github.com/awlx/packetyeeter/releases/tag/v0.2.0), 2 months ago) - PacketYeeter: eBPF-based DDoS protection and traffic filtering for Linux (XDP + TC)
-- [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) ([v0.2.0](https://github.com/freifunkMUC/unified_respondd/releases/tag/v0.2.0), 2 months ago) - 
 
 #### 🔨 My recent Pull Requests
 
-- [Read all X-Forwarded-For header lines](https://github.com/freifunkMUC/node-alert/pull/12) on [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) (today)
-- [Define the respondd request when no topics are configured](https://github.com/freifunkMUC/polld/pull/10) on [freifunkMUC/polld](https://github.com/freifunkMUC/polld) (today)
-- [Make clicking a node zoom and open its details reliably](https://github.com/freifunkMUC/freifunk-map-modern/pull/37) on [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) (today)
-- [Refresh dependencies and replace deprecated ones](https://github.com/freifunkMUC/excalidraw-backend/pull/3) on [freifunkMUC/excalidraw-backend](https://github.com/freifunkMUC/excalidraw-backend) (today)
-- [Refresh the toolchain and build image](https://github.com/freifunkMUC/unifi-os-password-reset/pull/9) on [freifunkMUC/unifi-os-password-reset](https://github.com/freifunkMUC/unifi-os-password-reset) (today)
-- [Replace unmaintained dependencies and fix InfluxDB writes](https://github.com/freifunkMUC/polld/pull/9) on [freifunkMUC/polld](https://github.com/freifunkMUC/polld) (today)
-- [Refresh dependencies](https://github.com/freifunkMUC/node-alert/pull/11) on [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) (today)
-- [Verify the signature of the upstream release before building](https://github.com/freifunkMUC/proxyguard-docker/pull/70) on [freifunkMUC/proxyguard-docker](https://github.com/freifunkMUC/proxyguard-docker) (today)
-- [bgpalerter: raise Node heap and container memory limit](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1860) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [highstate: drift report and config checks for the web frontends](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1859) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [[ambd] Add RTL8721DM chip model](https://github.com/Bl00d-B0b/libretiny/pull/3) on [Bl00d-B0b/libretiny](https://github.com/Bl00d-B0b/libretiny) (today)
+- [tuwunel: start the container again after a reboot](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1870) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [README: ltchiptool skips the stray NAKs itself](https://github.com/GoliathLabs/petlibro-plwf116-esphome/pull/3) on [GoliathLabs/petlibro-plwf116-esphome](https://github.com/GoliathLabs/petlibro-plwf116-esphome) (1 day ago)
+- [renovate: keep image tags with a suffix in version caps](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1869) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [docker06: MongoDB 8.0.40 for Graylog and Komodo](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1868) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [federated-map: update to 1.0.1](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1866) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [Fix device picture file names](https://github.com/freifunkMUC/freifunk-map-modern/pull/38) on [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) (1 day ago)
+- [dns-auth: drop transitional dnsutils package](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1865) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [federated-map: update to 1.0.0](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1864) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [Read all X-Forwarded-For header lines](https://github.com/freifunkMUC/node-alert/pull/12) on [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) (1 day ago)
 
 #### 📓 Gists I wrote
 
@@ -62,8 +62,7 @@
 
 #### ⭐ Recent Stars
 
-- [openshwprojects/OpenBK7231T_App](https://github.com/openshwprojects/OpenBK7231T_App) - Open source firmware (Tasmota/Esphome replacement) for BK7231T, BK7231N, BL2028N, T34, XR809, W800/W801, W600/W601, BL602, LN882H, Realtek chips and more (1 day ago)
-- [nphil/kibble](https://github.com/nphil/kibble) - Kibble — local Home Assistant integration and Scrypted plugin for KibbleOS Petkit feeders & water fountains. (1 month ago)
+- [openshwprojects/OpenBK7231T_App](https://github.com/openshwprojects/OpenBK7231T_App) - Open source firmware (Tasmota/Esphome replacement) for BK7231T, BK7231N, BL2028N, T34, XR809, W800/W801, W600/W601, BL602, LN882H, Realtek chips and more (2 days ago)
 - [aligundogdu/matrixmigrate](https://github.com/aligundogdu/matrixmigrate) - A CLI tool for migrating from Mattermost to Matrix Synapse with multi-step, resumable migration support. (1 month ago)
 - [akvorado/akvorado](https://github.com/akvorado/akvorado) - Flow collector, enricher and visualizer (1 month ago)
 - [BigBoot/AutoKuma](https://github.com/BigBoot/AutoKuma) - AutoKuma is a utility that automates the creation of Uptime Kuma monitors based on Docker container labels. With AutoKuma, you can eliminate the need for manual monitor creation in the Uptime Kuma UI. (2 months ago)
@@ -72,6 +71,7 @@
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (2 months ago)
 - [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) - Helm Charts for wg-access-server (4 months ago)
 - [TheScienceElf/UNIVAC-1219](https://github.com/TheScienceElf/UNIVAC-1219) - An emulator and assembler for the UNIVAC-1219 computer (8 months ago)
+- [TandoorRecipes/recipes](https://github.com/TandoorRecipes/recipes) - Application for managing recipes, planning meals, building shopping lists and much much more! (8 months ago)
 
 #### 👯 Check out some of my recent followers
 
