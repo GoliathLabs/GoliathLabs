@@ -29,10 +29,10 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) ([v18.1.0](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v18.1.0), today) - Production-ready fullstack but simple mail server running inside a container.
 - [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.6.0](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.6.0), today) - Helm Charts for wg-access-server
 - [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) ([v1.0.0](https://github.com/freifunkMUC/node-alert/releases/tag/v1.0.0), 1 day ago) - Opt-in offline notifications for Freifunk node operators
 - [docker-mailserver/docker-mailserver-helm](https://github.com/docker-mailserver/docker-mailserver-helm) ([docker-mailserver-8.0.0](https://github.com/docker-mailserver/docker-mailserver-helm/releases/tag/docker-mailserver-8.0.0), 1 day ago) - Kubernetes Helm chart for docker-mailserver
-- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) ([v18.0.1](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v18.0.1), 1 day ago) - Production-ready fullstack but simple mail server running inside a container.
 - [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.3.2](https://github.com/giovantenne/lastsignal/releases/tag/v1.3.2), 1 day ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
 - [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) ([v1.0.1](https://github.com/freifunkMUC/freifunk-map-modern/releases/tag/v1.0.1), 2 days ago) - A golang Map
 - [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3-main8](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3-main8), 4 days ago) - Freifunk München specific Gluon configuration
@@ -42,6 +42,8 @@
 
 #### 🔨 My recent Pull Requests
 
+- [docker06: disk thresholds that fit the log host](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1894) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [haproxy: no access log line for DNS queries](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1893) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [mastodon: set the default locale to German](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1891) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [mastodon: drop the unused S3 placeholders](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1890) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [meet-pad: etherpad-jitsi 3.3.31](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1889) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
@@ -50,8 +52,6 @@
 - [chart 1.6.0: wg-access-server v1.5.0 and the audit fixes](https://github.com/freifunkMUC/wg-access-server-chart/pull/59) on [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) (today)
 - [hostfw: host firewall for the VPN hosts as an own chain](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1885) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [wg-access-server: ship release 1.5.0 on both sites](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1884) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [mailserver: ship the 18.0.1 security release](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1882) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [renovate: no automerge for images without a release timestamp](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1881) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 
 #### 📓 Gists I wrote
 
