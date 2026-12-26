@@ -2,8 +2,8 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [freifunkMUC/etherpad-jitsi](https://github.com/freifunkMUC/etherpad-jitsi) - Etherpad for the shared document of Jitsi Meet: notice on new pads, removal after the last edit (1 day ago)
-- [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (1 day ago)
+- [freifunkMUC/etherpad-jitsi](https://github.com/freifunkMUC/etherpad-jitsi) - Etherpad for the shared document of Jitsi Meet: notice on new pads, removal after the last edit (today)
+- [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
 - [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) - Helm Charts for wg-access-server (1 day ago)
 - [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) - Production-ready fullstack but simple mail server running inside a container. (2 days ago)
 - [docker-mailserver/docker-mailserver-helm](https://github.com/docker-mailserver/docker-mailserver-helm) - Kubernetes Helm chart for docker-mailserver (2 days ago)
@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Update PHP to 8.3.38](https://github.com/Nico640/docker-unms/pull/152) on [Nico640/docker-unms](https://github.com/Nico640/docker-unms) (today)
+- [dokuwiki: 2026-07-14d (Apache security update)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1906) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [wazuh: drop the Base64 intrinsics workaround from the indexer](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1905) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [Rebuild the stylesheet on design tokens and fix dark-mode contrast](https://github.com/freifunkMUC/freifunkmuc.github.io/pull/653) on [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) (today)
+- [etherpad: magenta stays the brand colour in dark mode](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1904) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [etherpad: own skin on both pads, upstream import limits](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1903) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [Build on Etherpad 3.4.0](https://github.com/freifunkMUC/etherpad-jitsi/pull/4) on [freifunkMUC/etherpad-jitsi](https://github.com/freifunkMUC/etherpad-jitsi) (today)
+- [mail01: send DMARC aggregate reports and honour MTA-STS](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1902) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [Ship docker-mailserver 18.1.0](https://github.com/docker-mailserver/docker-mailserver-helm/pull/212) on [docker-mailserver/docker-mailserver-helm](https://github.com/docker-mailserver/docker-mailserver-helm) (today)
 - [docker06: disk thresholds that fit the log host](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1894) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [haproxy: no access log line for DNS queries](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1893) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [mastodon: set the default locale to German](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1891) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [mastodon: drop the unused S3 placeholders](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1890) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [meet-pad: etherpad-jitsi 3.3.31](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1889) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [Bump etherpad to 3.3.31](https://github.com/freifunkMUC/etherpad-jitsi/pull/3) on [freifunkMUC/etherpad-jitsi](https://github.com/freifunkMUC/etherpad-jitsi) (1 day ago)
-- [node-alert: pin the image to release 1.0.0](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1887) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [chart 1.6.0: wg-access-server v1.5.0 and the audit fixes](https://github.com/freifunkMUC/wg-access-server-chart/pull/59) on [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) (1 day ago)
-- [hostfw: host firewall for the VPN hosts as an own chain](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1885) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (2 days ago)
-- [wg-access-server: ship release 1.5.0 on both sites](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1884) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (2 days ago)
 
 #### 📓 Gists I wrote
 
