@@ -29,7 +29,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) ([v18.1.0](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v18.1.0), 1 day ago) - Production-ready fullstack but simple mail server running inside a container.
+- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) ([v18.1.1](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v18.1.1), today) - Production-ready fullstack but simple mail server running inside a container.
 - [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.6.0](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.6.0), 1 day ago) - Helm Charts for wg-access-server
 - [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) ([v1.0.0](https://github.com/freifunkMUC/node-alert/releases/tag/v1.0.0), 2 days ago) - Opt-in offline notifications for Freifunk node operators
 - [docker-mailserver/docker-mailserver-helm](https://github.com/docker-mailserver/docker-mailserver-helm) ([docker-mailserver-8.0.0](https://github.com/docker-mailserver/docker-mailserver-helm/releases/tag/docker-mailserver-8.0.0), 2 days ago) - Kubernetes Helm chart for docker-mailserver
@@ -42,6 +42,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Update UISP to 3.2.10: Nginx instead of OpenResty](https://github.com/Nico640/docker-unms/pull/154) on [Nico640/docker-unms](https://github.com/Nico640/docker-unms) (today)
 - [Update PHP to 8.3.38](https://github.com/Nico640/docker-unms/pull/152) on [Nico640/docker-unms](https://github.com/Nico640/docker-unms) (today)
 - [dokuwiki: 2026-07-14d (Apache security update)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1906) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [wazuh: drop the Base64 intrinsics workaround from the indexer](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1905) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
@@ -51,7 +52,6 @@
 - [Build on Etherpad 3.4.0](https://github.com/freifunkMUC/etherpad-jitsi/pull/4) on [freifunkMUC/etherpad-jitsi](https://github.com/freifunkMUC/etherpad-jitsi) (today)
 - [mail01: send DMARC aggregate reports and honour MTA-STS](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1902) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [Ship docker-mailserver 18.1.0](https://github.com/docker-mailserver/docker-mailserver-helm/pull/212) on [docker-mailserver/docker-mailserver-helm](https://github.com/docker-mailserver/docker-mailserver-helm) (today)
-- [docker06: disk thresholds that fit the log host](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1894) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 
 #### 📓 Gists I wrote
 
