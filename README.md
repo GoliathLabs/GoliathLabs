@@ -2,16 +2,16 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [freifunkMUC/etherpad-jitsi](https://github.com/freifunkMUC/etherpad-jitsi) - Etherpad for the shared document of Jitsi Meet: notice on new pads, removal after the last edit (today)
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
-- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) - Helm Charts for wg-access-server (1 day ago)
-- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) - Production-ready fullstack but simple mail server running inside a container. (2 days ago)
-- [docker-mailserver/docker-mailserver-helm](https://github.com/docker-mailserver/docker-mailserver-helm) - Kubernetes Helm chart for docker-mailserver (2 days ago)
-- [freifunkMUC/dev-container-lab](https://github.com/freifunkMUC/dev-container-lab) - Test environment that simulates a full Freifunk deployment (Gateways, Access Points, ...) using Linux containers (2 days ago)
-- [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) - Opt-in offline notifications for Freifunk node operators (2 days ago)
-- [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) -  (2 days ago)
-- [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (3 days ago)
-- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (3 days ago)
+- [docker-mailserver/docker-mailserver-helm](https://github.com/docker-mailserver/docker-mailserver-helm) - Kubernetes Helm chart for docker-mailserver (1 day ago)
+- [freifunkMUC/etherpad-jitsi](https://github.com/freifunkMUC/etherpad-jitsi) - Etherpad for the shared document of Jitsi Meet: notice on new pads, removal after the last edit (1 day ago)
+- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) - Helm Charts for wg-access-server (2 days ago)
+- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) - Production-ready fullstack but simple mail server running inside a container. (3 days ago)
+- [freifunkMUC/dev-container-lab](https://github.com/freifunkMUC/dev-container-lab) - Test environment that simulates a full Freifunk deployment (Gateways, Access Points, ...) using Linux containers (3 days ago)
+- [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) - Opt-in offline notifications for Freifunk node operators (3 days ago)
+- [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) -  (3 days ago)
+- [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (4 days ago)
+- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (4 days ago)
 
 #### 🌱 My latest projects
 
@@ -29,29 +29,29 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) ([v18.1.1](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v18.1.1), today) - Production-ready fullstack but simple mail server running inside a container.
-- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.6.0](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.6.0), 1 day ago) - Helm Charts for wg-access-server
-- [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) ([v1.0.0](https://github.com/freifunkMUC/node-alert/releases/tag/v1.0.0), 2 days ago) - Opt-in offline notifications for Freifunk node operators
-- [docker-mailserver/docker-mailserver-helm](https://github.com/docker-mailserver/docker-mailserver-helm) ([docker-mailserver-8.0.0](https://github.com/docker-mailserver/docker-mailserver-helm/releases/tag/docker-mailserver-8.0.0), 2 days ago) - Kubernetes Helm chart for docker-mailserver
-- [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.3.2](https://github.com/giovantenne/lastsignal/releases/tag/v1.3.2), 2 days ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
-- [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) ([v1.0.1](https://github.com/freifunkMUC/freifunk-map-modern/releases/tag/v1.0.1), 3 days ago) - A golang Map
-- [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3-main8](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3-main8), 5 days ago) - Freifunk München specific Gluon configuration
+- [docker-mailserver/docker-mailserver-helm](https://github.com/docker-mailserver/docker-mailserver-helm) ([docker-mailserver-8.0.1](https://github.com/docker-mailserver/docker-mailserver-helm/releases/tag/docker-mailserver-8.0.1), 1 day ago) - Kubernetes Helm chart for docker-mailserver
+- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) ([v18.1.1](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v18.1.1), 1 day ago) - Production-ready fullstack but simple mail server running inside a container.
+- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.6.0](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.6.0), 2 days ago) - Helm Charts for wg-access-server
+- [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) ([v1.0.0](https://github.com/freifunkMUC/node-alert/releases/tag/v1.0.0), 3 days ago) - Opt-in offline notifications for Freifunk node operators
+- [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.3.2](https://github.com/giovantenne/lastsignal/releases/tag/v1.3.2), 3 days ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
+- [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) ([v1.0.1](https://github.com/freifunkMUC/freifunk-map-modern/releases/tag/v1.0.1), 4 days ago) - A golang Map
+- [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3-main8](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3-main8), 6 days ago) - Freifunk München specific Gluon configuration
 - [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) ([v0.3.2](https://github.com/freifunkMUC/mastodon-paywall/releases/tag/v0.3.2), 1 week ago) - 
 - [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) ([v0.6.13](https://github.com/freifunkMUC/wgkex/releases/tag/v0.6.13), 2 weeks ago) - Project for easy key exchange between Wireguard Clients and Servers
 - [Nico640/docker-unms](https://github.com/Nico640/docker-unms) ([3.1.73](https://github.com/Nico640/docker-unms/releases/tag/3.1.73), 4 weeks ago) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi).
 
 #### 🔨 My recent Pull Requests
 
-- [Update UISP to 3.2.10: Nginx instead of OpenResty](https://github.com/Nico640/docker-unms/pull/154) on [Nico640/docker-unms](https://github.com/Nico640/docker-unms) (today)
-- [Update PHP to 8.3.38](https://github.com/Nico640/docker-unms/pull/152) on [Nico640/docker-unms](https://github.com/Nico640/docker-unms) (today)
-- [dokuwiki: 2026-07-14d (Apache security update)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1906) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [wazuh: drop the Base64 intrinsics workaround from the indexer](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1905) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [Rebuild the stylesheet on design tokens and fix dark-mode contrast](https://github.com/freifunkMUC/freifunkmuc.github.io/pull/653) on [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) (today)
-- [etherpad: magenta stays the brand colour in dark mode](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1904) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [etherpad: own skin on both pads, upstream import limits](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1903) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [Build on Etherpad 3.4.0](https://github.com/freifunkMUC/etherpad-jitsi/pull/4) on [freifunkMUC/etherpad-jitsi](https://github.com/freifunkMUC/etherpad-jitsi) (today)
-- [mail01: send DMARC aggregate reports and honour MTA-STS](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1902) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [Ship docker-mailserver 18.1.0](https://github.com/docker-mailserver/docker-mailserver-helm/pull/212) on [docker-mailserver/docker-mailserver-helm](https://github.com/docker-mailserver/docker-mailserver-helm) (today)
+- [wg-access-server: reload HAProxy after a certificate renewal](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1909) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [hostfw: open port 80 for the certificate renewal, enforce by default](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1908) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [Update UISP to 3.2.10: Nginx instead of OpenResty](https://github.com/Nico640/docker-unms/pull/154) on [Nico640/docker-unms](https://github.com/Nico640/docker-unms) (1 day ago)
+- [Update PHP to 8.3.38](https://github.com/Nico640/docker-unms/pull/152) on [Nico640/docker-unms](https://github.com/Nico640/docker-unms) (1 day ago)
+- [dokuwiki: 2026-07-14d (Apache security update)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1906) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [wazuh: drop the Base64 intrinsics workaround from the indexer](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1905) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [Rebuild the stylesheet on design tokens and fix dark-mode contrast](https://github.com/freifunkMUC/freifunkmuc.github.io/pull/653) on [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) (1 day ago)
+- [etherpad: magenta stays the brand colour in dark mode](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1904) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [etherpad: own skin on both pads, upstream import limits](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1903) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [Build on Etherpad 3.4.0](https://github.com/freifunkMUC/etherpad-jitsi/pull/4) on [freifunkMUC/etherpad-jitsi](https://github.com/freifunkMUC/etherpad-jitsi) (1 day ago)
 
 #### 📓 Gists I wrote
 
@@ -62,7 +62,7 @@
 
 #### ⭐ Recent Stars
 
-- [openshwprojects/OpenBK7231T_App](https://github.com/openshwprojects/OpenBK7231T_App) - Open source firmware (Tasmota/Esphome replacement) for BK7231T, BK7231N, BL2028N, T34, XR809, W800/W801, W600/W601, BL602, LN882H, Realtek chips and more (4 days ago)
+- [openshwprojects/OpenBK7231T_App](https://github.com/openshwprojects/OpenBK7231T_App) - Open source firmware (Tasmota/Esphome replacement) for BK7231T, BK7231N, BL2028N, T34, XR809, W800/W801, W600/W601, BL602, LN882H, Realtek chips and more (5 days ago)
 - [aligundogdu/matrixmigrate](https://github.com/aligundogdu/matrixmigrate) - A CLI tool for migrating from Mattermost to Matrix Synapse with multi-step, resumable migration support. (1 month ago)
 - [akvorado/akvorado](https://github.com/akvorado/akvorado) - Flow collector, enricher and visualizer (1 month ago)
 - [BigBoot/AutoKuma](https://github.com/BigBoot/AutoKuma) - AutoKuma is a utility that automates the creation of Uptime Kuma monitors based on Docker container labels. With AutoKuma, you can eliminate the need for manual monitor creation in the Uptime Kuma UI. (2 months ago)
