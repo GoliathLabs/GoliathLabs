@@ -3,6 +3,8 @@
 #### 👷 Check out what I'm currently working on
 
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
+- [freifunkMUC/firmware-signer](https://github.com/freifunkMUC/firmware-signer) - Sign Gluon firmware manifests in a local web interface. The private key stays on your device. (today)
+- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (today)
 - [docker-mailserver/docker-mailserver-helm](https://github.com/docker-mailserver/docker-mailserver-helm) - Kubernetes Helm chart for docker-mailserver (1 day ago)
 - [freifunkMUC/etherpad-jitsi](https://github.com/freifunkMUC/etherpad-jitsi) - Etherpad for the shared document of Jitsi Meet: notice on new pads, removal after the last edit (1 day ago)
 - [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) - Helm Charts for wg-access-server (2 days ago)
@@ -10,8 +12,6 @@
 - [freifunkMUC/dev-container-lab](https://github.com/freifunkMUC/dev-container-lab) - Test environment that simulates a full Freifunk deployment (Gateways, Access Points, ...) using Linux containers (3 days ago)
 - [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) - Opt-in offline notifications for Freifunk node operators (3 days ago)
 - [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) -  (3 days ago)
-- [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) - A golang Map (4 days ago)
-- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (4 days ago)
 
 #### 🌱 My latest projects
 
@@ -29,8 +29,8 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) ([v18.1.2](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v18.1.2), today) - Production-ready fullstack but simple mail server running inside a container.
 - [docker-mailserver/docker-mailserver-helm](https://github.com/docker-mailserver/docker-mailserver-helm) ([docker-mailserver-8.0.1](https://github.com/docker-mailserver/docker-mailserver-helm/releases/tag/docker-mailserver-8.0.1), 1 day ago) - Kubernetes Helm chart for docker-mailserver
-- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) ([v18.1.1](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v18.1.1), 1 day ago) - Production-ready fullstack but simple mail server running inside a container.
 - [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.6.0](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.6.0), 2 days ago) - Helm Charts for wg-access-server
 - [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) ([v1.0.0](https://github.com/freifunkMUC/node-alert/releases/tag/v1.0.0), 3 days ago) - Opt-in offline notifications for Freifunk node operators
 - [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.3.2](https://github.com/giovantenne/lastsignal/releases/tag/v1.3.2), 3 days ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
-- [wg-access-server: reload HAProxy after a certificate renewal](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1909) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [hostfw: open port 80 for the certificate renewal, enforce by default](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1908) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [Update UISP to 3.2.10: Nginx instead of OpenResty](https://github.com/Nico640/docker-unms/pull/154) on [Nico640/docker-unms](https://github.com/Nico640/docker-unms) (1 day ago)
-- [Update PHP to 8.3.38](https://github.com/Nico640/docker-unms/pull/152) on [Nico640/docker-unms](https://github.com/Nico640/docker-unms) (1 day ago)
-- [dokuwiki: 2026-07-14d (Apache security update)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1906) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [wazuh: drop the Base64 intrinsics workaround from the indexer](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1905) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [Rebuild the stylesheet on design tokens and fix dark-mode contrast](https://github.com/freifunkMUC/freifunkmuc.github.io/pull/653) on [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) (1 day ago)
-- [etherpad: magenta stays the brand colour in dark mode](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1904) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [etherpad: own skin on both pads, upstream import limits](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1903) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [Build on Etherpad 3.4.0](https://github.com/freifunkMUC/etherpad-jitsi/pull/4) on [freifunkMUC/etherpad-jitsi](https://github.com/freifunkMUC/etherpad-jitsi) (1 day ago)
+- [icinga: firmware-trust looks at more ways to set a make variable](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1915) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [Support Windows and macOS properly](https://github.com/freifunkMUC/firmware-signer/pull/2) on [freifunkMUC/firmware-signer](https://github.com/freifunkMUC/firmware-signer) (today)
+- [Open the browser and add a starter to the application menu](https://github.com/freifunkMUC/firmware-signer/pull/1) on [freifunkMUC/firmware-signer](https://github.com/freifunkMUC/firmware-signer) (today)
+- [icinga2: firmware-trust sees indirect settings in the make files](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1914) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [icinga2: alert when firmware signers or update servers change](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1913) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [github-downloader: web-fetch refuses builds older than the installed one](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1912) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [deploy: runs of other branches do not cancel a deploy](https://github.com/freifunkMUC/freifunkmuc.github.io/pull/655) on [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) (today)
+- [deploy: runs of other branches do not cancel a deploy](https://github.com/freifunkMUC/meshviewer/pull/191) on [freifunkMUC/meshviewer](https://github.com/freifunkMUC/meshviewer) (today)
+- [github-downloader: web frontends fetch the maps and the website](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1911) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [deploy: publish the build as a release instead of pushing it over SSH](https://github.com/freifunkMUC/freifunkmuc.github.io/pull/654) on [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) (today)
 
 #### 📓 Gists I wrote
 
