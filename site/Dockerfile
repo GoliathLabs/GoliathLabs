@@ -14,7 +14,7 @@ FROM scratch AS static
 COPY --from=build /project/public /
 
 # The mainline branch of nginx (odd minor versions): it gets fixes first.
-FROM docker.io/nginx/nginx-unprivileged:1.31.11-alpine-slim@sha256:9a8911e851d2d43483d4972312b9b46da6f05afb5ac5d28e77ddcf0710d829dc
+FROM docker.io/nginx/nginx-unprivileged:1.31.11-alpine-slim@sha256:41186d0f4620ce732fbd36d2119ddc33df5b8e608cebbda849bf46ffbbfa2eaa
 
 # The base only carries ca-certificates-bundle, which still holds roots Mozilla
 # has removed; the ca-certificates package regenerates the store without them.
