@@ -2,16 +2,16 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [awlx/packetyeeter](https://github.com/awlx/packetyeeter) - PacketYeeter: eBPF-based DDoS protection and traffic filtering for Linux (XDP + TC) (today)
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
 - [freifunkMUC/firmware-signer](https://github.com/freifunkMUC/firmware-signer) - Sign Gluon firmware manifests in a local web interface. The private key stays on your device. (today)
 - [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (today)
+- [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) -  (today)
 - [docker-mailserver/docker-mailserver-helm](https://github.com/docker-mailserver/docker-mailserver-helm) - Kubernetes Helm chart for docker-mailserver (1 day ago)
 - [freifunkMUC/etherpad-jitsi](https://github.com/freifunkMUC/etherpad-jitsi) - Etherpad for the shared document of Jitsi Meet: notice on new pads, removal after the last edit (1 day ago)
 - [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) - Helm Charts for wg-access-server (2 days ago)
 - [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) - Production-ready fullstack but simple mail server running inside a container. (3 days ago)
 - [freifunkMUC/dev-container-lab](https://github.com/freifunkMUC/dev-container-lab) - Test environment that simulates a full Freifunk deployment (Gateways, Access Points, ...) using Linux containers (3 days ago)
-- [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) - Opt-in offline notifications for Freifunk node operators (3 days ago)
-- [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) -  (3 days ago)
 
 #### 🌱 My latest projects
 
@@ -29,6 +29,8 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) ([v0.3.0](https://github.com/freifunkMUC/unified_respondd/releases/tag/v0.3.0), today) - 
+- [freifunkMUC/firmware-signer](https://github.com/freifunkMUC/firmware-signer) ([v0.1.1](https://github.com/freifunkMUC/firmware-signer/releases/tag/v0.1.1), today) - Sign Gluon firmware manifests in a local web interface. The private key stays on your device.
 - [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) ([v18.1.2](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v18.1.2), today) - Production-ready fullstack but simple mail server running inside a container.
 - [docker-mailserver/docker-mailserver-helm](https://github.com/docker-mailserver/docker-mailserver-helm) ([docker-mailserver-8.0.1](https://github.com/docker-mailserver/docker-mailserver-helm/releases/tag/docker-mailserver-8.0.1), 1 day ago) - Kubernetes Helm chart for docker-mailserver
 - [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.6.0](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.6.0), 2 days ago) - Helm Charts for wg-access-server
@@ -37,21 +39,19 @@
 - [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) ([v1.0.1](https://github.com/freifunkMUC/freifunk-map-modern/releases/tag/v1.0.1), 4 days ago) - A golang Map
 - [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3-main8](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3-main8), 6 days ago) - Freifunk München specific Gluon configuration
 - [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) ([v0.3.2](https://github.com/freifunkMUC/mastodon-paywall/releases/tag/v0.3.2), 1 week ago) - 
-- [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) ([v0.6.13](https://github.com/freifunkMUC/wgkex/releases/tag/v0.6.13), 2 weeks ago) - Project for easy key exchange between Wireguard Clients and Servers
-- [Nico640/docker-unms](https://github.com/Nico640/docker-unms) ([3.1.73](https://github.com/Nico640/docker-unms/releases/tag/3.1.73), 4 weeks ago) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi).
 
 #### 🔨 My recent Pull Requests
 
-- [icinga: firmware-trust looks at more ways to set a make variable](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1915) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [Support Windows and macOS properly](https://github.com/freifunkMUC/firmware-signer/pull/2) on [freifunkMUC/firmware-signer](https://github.com/freifunkMUC/firmware-signer) (today)
-- [Open the browser and add a starter to the application menu](https://github.com/freifunkMUC/firmware-signer/pull/1) on [freifunkMUC/firmware-signer](https://github.com/freifunkMUC/firmware-signer) (today)
-- [icinga2: firmware-trust sees indirect settings in the make files](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1914) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [icinga2: alert when firmware signers or update servers change](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1913) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [github-downloader: web-fetch refuses builds older than the installed one](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1912) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [deploy: runs of other branches do not cancel a deploy](https://github.com/freifunkMUC/freifunkmuc.github.io/pull/655) on [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) (today)
-- [deploy: runs of other branches do not cancel a deploy](https://github.com/freifunkMUC/meshviewer/pull/191) on [freifunkMUC/meshviewer](https://github.com/freifunkMUC/meshviewer) (today)
-- [github-downloader: web frontends fetch the maps and the website](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1911) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [deploy: publish the build as a release instead of pushing it over SSH](https://github.com/freifunkMUC/freifunkmuc.github.io/pull/654) on [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) (today)
+- [webfrontend: receive signatures for the firmware manifests](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1938) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [map-backend: unified-respondd 0.3.0](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1935) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [Add a checked update](https://github.com/freifunkMUC/firmware-signer/pull/5) on [freifunkMUC/firmware-signer](https://github.com/freifunkMUC/firmware-signer) (today)
+- [Survive failing controllers and report only real values](https://github.com/freifunkMUC/unified_respondd/pull/127) on [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) (today)
+- [communities/ffmuc: list the folders that nodes are sent to](https://github.com/freifunkMUC/firmware-signer/pull/4) on [freifunkMUC/firmware-signer](https://github.com/freifunkMUC/firmware-signer) (today)
+- [Retire tv.ffmuc.net](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1934) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [communities/ffmuc: add the Parker manifests](https://github.com/freifunkMUC/firmware-signer/pull/3) on [freifunkMUC/firmware-signer](https://github.com/freifunkMUC/firmware-signer) (today)
+- [dns-auth: drop a retired notify target](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1933) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [jitsi: drop the config.js that no vhost serves](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1932) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [owncast: run as an unprivileged user](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1931) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 
 #### 📓 Gists I wrote
 
