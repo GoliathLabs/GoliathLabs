@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
+- [icinga2: check that the weekly firmware cleanup ran](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1964) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [haproxy: Grafana datasource resources only for admin networks](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1963) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [icinga2: repeat the restart for a new host certificate until it succeeded](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1962) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [haproxy: allow only the flow filters the dashboards use](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1960) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [Merge upstream master](https://github.com/GoliathLabs/lastsignal/pull/39) on [GoliathLabs/lastsignal](https://github.com/GoliathLabs/lastsignal) (today)
 - [Akvorado: keep the Kafka buffer for six hours](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1959) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [mailserver: lower the score of the shortener rule](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1958) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [fix: resolve sites on controller 6.4 through sites/basic](https://github.com/freifunkMUC/terraform-provider-omada/pull/1) on [freifunkMUC/terraform-provider-omada](https://github.com/freifunkMUC/terraform-provider-omada) (today)
 - [yanic: update the package on the gateway](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1954) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [map-backend: update yanic, add the Parker domains to the sink](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1953) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [github-downloader: remove old firmware releases weekly](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1952) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [icinga2: check the TLSA records of the mail host](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1951) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [mail01: check DANE when sending](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1950) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [nginx: remove rotated logs after 14 days](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1949) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [icinga2: check age, node count and sources of the public map](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1948) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 
 #### 📓 Gists I wrote
 
