@@ -2,16 +2,16 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [OpenMusca/openmusca.github.io](https://github.com/OpenMusca/openmusca.github.io) - Website of the OpenMusca project (MkDocs, built from the project docs) (today)
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
 - [freifunkMUC/gluon-packages](https://github.com/freifunkMUC/gluon-packages) - Custom FFMUC packages feed for gluon (today)
+- [freifunkMUC/unifi-os-password-reset](https://github.com/freifunkMUC/unifi-os-password-reset) - Self-service password reset for local UniFi OS Server users (mail link) (today)
 - [awlx/packetyeeter](https://github.com/awlx/packetyeeter) - PacketYeeter: eBPF-based DDoS protection and traffic filtering for Linux (XDP + TC) (1 day ago)
 - [freifunkMUC/firmware-signer](https://github.com/freifunkMUC/firmware-signer) - Sign Gluon firmware manifests in a local web interface. The private key stays on your device. (1 day ago)
 - [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (1 day ago)
 - [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) -  (1 day ago)
 - [Nico640/docker-unms](https://github.com/Nico640/docker-unms) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi). (2 days ago)
 - [docker-mailserver/docker-mailserver-helm](https://github.com/docker-mailserver/docker-mailserver-helm) - Kubernetes Helm chart for docker-mailserver (2 days ago)
-- [freifunkMUC/etherpad-jitsi](https://github.com/freifunkMUC/etherpad-jitsi) - Etherpad for the shared document of Jitsi Meet: notice on new pads, removal after the last edit (2 days ago)
-- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) - Helm Charts for wg-access-server (3 days ago)
 
 #### 🌱 My latest projects
 
@@ -42,6 +42,9 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Akvorado: keep the Kafka buffer for six hours](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1959) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [mailserver: lower the score of the shortener rule](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1958) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [fix: resolve sites on controller 6.4 through sites/basic](https://github.com/freifunkMUC/terraform-provider-omada/pull/1) on [freifunkMUC/terraform-provider-omada](https://github.com/freifunkMUC/terraform-provider-omada) (today)
 - [yanic: update the package on the gateway](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1954) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [map-backend: update yanic, add the Parker domains to the sink](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1953) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [github-downloader: remove old firmware releases weekly](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1952) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
@@ -49,9 +52,6 @@
 - [mail01: check DANE when sending](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1950) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [nginx: remove rotated logs after 14 days](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1949) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [icinga2: check age, node count and sources of the public map](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1948) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [rustic: optional repository, bucket and key per host (backup.own)](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1947) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [Overview: filter all releases by signer, list every signer](https://github.com/freifunkMUC/firmware-signer/pull/7) on [freifunkMUC/firmware-signer](https://github.com/freifunkMUC/firmware-signer) (1 day ago)
-- [map-backend: unified-respondd 0.3.1](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1945) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 
 #### 📓 Gists I wrote
 
