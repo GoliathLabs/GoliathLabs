@@ -29,7 +29,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.7.0](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.7.0), today) - Helm Charts for wg-access-server
+- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.8.0](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.8.0), today) - Helm Charts for wg-access-server
 - [freifunk/meshviewer](https://github.com/freifunk/meshviewer) ([v14.2.0](https://github.com/freifunk/meshviewer/releases/tag/v14.2.0), 1 day ago) - Visualization for Freifunk open mesh network nodes
 - [freifunkMUC/firmware-signer](https://github.com/freifunkMUC/firmware-signer) ([v0.1.3](https://github.com/freifunkMUC/firmware-signer/releases/tag/v0.1.3), 2 days ago) - Sign Gluon firmware manifests in a local web interface. The private key stays on your device.
 - [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) ([v0.3.1](https://github.com/freifunkMUC/unified_respondd/releases/tag/v0.3.1), 2 days ago) - 
@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
-- [docker07: add parsedmarc for the DMARC and TLS reports](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1977) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [batadv: report gateway servers as connected](https://github.com/fnsh/node-whisperer/pull/33) on [fnsh/node-whisperer](https://github.com/fnsh/node-whisperer) (today)
-- [ffda-node-whisperer: update to latest HEAD](https://github.com/freifunkMUC/community-packages/pull/93) on [freifunkMUC/community-packages](https://github.com/freifunkMUC/community-packages) (today)
-- [wg-access-server: HAProxy 3.5.2 on both sites](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1975) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [haproxy: allow rooflesspainters.com to embed meet.ffmuc.net](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1972) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [image-customization: drop ffmuc-cellular-wan-dns](https://github.com/freifunkMUC/site-ffm/pull/1120) on [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) (today)
-- [ffbs-mesh-vpn-parker: ignore source-specific IPv6 routes for endpoints](https://github.com/freifunkMUC/community-packages/pull/92) on [freifunkMUC/community-packages](https://github.com/freifunkMUC/community-packages) (today)
-- [fix: translate the column heads of the chart table](https://github.com/freifunk/meshviewer/pull/624) on [freifunk/meshviewer](https://github.com/freifunk/meshviewer) (today)
-- [fix: correct grammatical case of the uptime in German](https://github.com/freifunk/meshviewer/pull/623) on [freifunk/meshviewer](https://github.com/freifunk/meshviewer) (today)
-- [fix: process the data after the language file is loaded](https://github.com/freifunk/meshviewer/pull/622) on [freifunk/meshviewer](https://github.com/freifunk/meshviewer) (today)
+- [Chart 1.8.0 with wg-access-server v1.8.0](https://github.com/freifunkMUC/wg-access-server-chart/pull/61) on [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) (today)
+- [Update pg-events to 0.7.0](https://github.com/freifunkMUC/wg-access-server/pull/1450) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (today)
+- [wg-access-server: ship release 1.8.0 on both sites](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1981) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [Website: API client with protobuf-es and connect-web](https://github.com/freifunkMUC/wg-access-server/pull/1449) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (today)
+- [wg-access-server: ship release 1.7.0 on both sites](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1980) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [Website: replace unmaintained dependencies](https://github.com/freifunkMUC/wg-access-server/pull/1448) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (today)
+- [Build the docs with Zensical](https://github.com/freifunkMUC/wg-access-server/pull/1447) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (today)
+- [CI: supported database versions and Go 1.27](https://github.com/freifunkMUC/wg-access-server/pull/1446) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (today)
+- [Security and robustness fixes for v1.7.0](https://github.com/freifunkMUC/wg-access-server/pull/1445) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (today)
+- [Attach without blocking, and let versions share a database](https://github.com/freifunkMUC/pg-events/pull/51) on [freifunkMUC/pg-events](https://github.com/freifunkMUC/pg-events) (today)
 
 #### 📓 Gists I wrote
 
@@ -62,6 +62,7 @@
 
 #### ⭐ Recent Stars
 
+- [libretiny-eu/libretiny](https://github.com/libretiny-eu/libretiny) - PlatformIO development platform for IoT modules (today)
 - [freifunkMUC/firmware-signer](https://github.com/freifunkMUC/firmware-signer) - Sign Gluon firmware manifests in a local web interface. The private key stays on your device. (2 days ago)
 - [openshwprojects/OpenBK7231T_App](https://github.com/openshwprojects/OpenBK7231T_App) - Open source firmware (Tasmota/Esphome replacement) for BK7231T, BK7231N, BL2028N, T34, XR809, W800/W801, W600/W601, BL602, LN882H, Realtek chips and more (1 week ago)
 - [aligundogdu/matrixmigrate](https://github.com/aligundogdu/matrixmigrate) - A CLI tool for migrating from Mattermost to Matrix Synapse with multi-step, resumable migration support. (1 month ago)
@@ -71,7 +72,6 @@
 - [microsoft/playwright](https://github.com/microsoft/playwright) - Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.  (2 months ago)
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (3 months ago)
 - [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) - Helm Charts for wg-access-server (4 months ago)
-- [TheScienceElf/UNIVAC-1219](https://github.com/TheScienceElf/UNIVAC-1219) - An emulator and assembler for the UNIVAC-1219 computer (8 months ago)
 
 #### 👯 Check out some of my recent followers
 
