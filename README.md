@@ -2,16 +2,16 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [OpenMusca/openmusca.github.io](https://github.com/OpenMusca/openmusca.github.io) - Website of the OpenMusca project (MkDocs, built from the project docs) (today)
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
-- [freifunkMUC/gluon-packages](https://github.com/freifunkMUC/gluon-packages) - Custom FFMUC packages feed for gluon (today)
-- [freifunkMUC/unifi-os-password-reset](https://github.com/freifunkMUC/unifi-os-password-reset) - Self-service password reset for local UniFi OS Server users (mail link) (today)
-- [awlx/packetyeeter](https://github.com/awlx/packetyeeter) - PacketYeeter: eBPF-based DDoS protection and traffic filtering for Linux (XDP + TC) (1 day ago)
-- [freifunkMUC/firmware-signer](https://github.com/freifunkMUC/firmware-signer) - Sign Gluon firmware manifests in a local web interface. The private key stays on your device. (1 day ago)
-- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (1 day ago)
-- [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) -  (1 day ago)
-- [Nico640/docker-unms](https://github.com/Nico640/docker-unms) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi). (2 days ago)
-- [docker-mailserver/docker-mailserver-helm](https://github.com/docker-mailserver/docker-mailserver-helm) - Kubernetes Helm chart for docker-mailserver (2 days ago)
+- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) - Helm Charts for wg-access-server (today)
+- [OpenMusca/openmusca.github.io](https://github.com/OpenMusca/openmusca.github.io) - Website of the OpenMusca project (MkDocs, built from the project docs) (1 day ago)
+- [freifunkMUC/gluon-packages](https://github.com/freifunkMUC/gluon-packages) - Custom FFMUC packages feed for gluon (1 day ago)
+- [freifunkMUC/unifi-os-password-reset](https://github.com/freifunkMUC/unifi-os-password-reset) - Self-service password reset for local UniFi OS Server users (mail link) (1 day ago)
+- [awlx/packetyeeter](https://github.com/awlx/packetyeeter) - PacketYeeter: eBPF-based DDoS protection and traffic filtering for Linux (XDP + TC) (2 days ago)
+- [freifunkMUC/firmware-signer](https://github.com/freifunkMUC/firmware-signer) - Sign Gluon firmware manifests in a local web interface. The private key stays on your device. (2 days ago)
+- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (2 days ago)
+- [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) -  (2 days ago)
+- [Nico640/docker-unms](https://github.com/Nico640/docker-unms) - All-in-one docker image for Ubiquiti UISP (formerly UNMS). Supports x86_64 and ARM (Raspberry Pi). (3 days ago)
 
 #### 🌱 My latest projects
 
@@ -29,29 +29,29 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [freifunkMUC/firmware-signer](https://github.com/freifunkMUC/firmware-signer) ([v0.1.3](https://github.com/freifunkMUC/firmware-signer/releases/tag/v0.1.3), 1 day ago) - Sign Gluon firmware manifests in a local web interface. The private key stays on your device.
-- [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) ([v0.3.1](https://github.com/freifunkMUC/unified_respondd/releases/tag/v0.3.1), 1 day ago) - 
-- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) ([v18.1.2](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v18.1.2), 1 day ago) - Production-ready fullstack but simple mail server running inside a container.
-- [docker-mailserver/docker-mailserver-helm](https://github.com/docker-mailserver/docker-mailserver-helm) ([docker-mailserver-8.0.1](https://github.com/docker-mailserver/docker-mailserver-helm/releases/tag/docker-mailserver-8.0.1), 2 days ago) - Kubernetes Helm chart for docker-mailserver
-- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.6.0](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.6.0), 3 days ago) - Helm Charts for wg-access-server
-- [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) ([v1.0.0](https://github.com/freifunkMUC/node-alert/releases/tag/v1.0.0), 4 days ago) - Opt-in offline notifications for Freifunk node operators
-- [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.3.2](https://github.com/giovantenne/lastsignal/releases/tag/v1.3.2), 4 days ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
-- [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) ([v1.0.1](https://github.com/freifunkMUC/freifunk-map-modern/releases/tag/v1.0.1), 5 days ago) - A golang Map
+- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.7.0](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.7.0), today) - Helm Charts for wg-access-server
+- [freifunkMUC/firmware-signer](https://github.com/freifunkMUC/firmware-signer) ([v0.1.3](https://github.com/freifunkMUC/firmware-signer/releases/tag/v0.1.3), 2 days ago) - Sign Gluon firmware manifests in a local web interface. The private key stays on your device.
+- [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) ([v0.3.1](https://github.com/freifunkMUC/unified_respondd/releases/tag/v0.3.1), 2 days ago) - 
+- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) ([v18.1.2](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v18.1.2), 2 days ago) - Production-ready fullstack but simple mail server running inside a container.
+- [docker-mailserver/docker-mailserver-helm](https://github.com/docker-mailserver/docker-mailserver-helm) ([docker-mailserver-8.0.1](https://github.com/docker-mailserver/docker-mailserver-helm/releases/tag/docker-mailserver-8.0.1), 3 days ago) - Kubernetes Helm chart for docker-mailserver
+- [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) ([v1.0.0](https://github.com/freifunkMUC/node-alert/releases/tag/v1.0.0), 5 days ago) - Opt-in offline notifications for Freifunk node operators
+- [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.3.2](https://github.com/giovantenne/lastsignal/releases/tag/v1.3.2), 5 days ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
+- [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) ([v1.0.1](https://github.com/freifunkMUC/freifunk-map-modern/releases/tag/v1.0.1), 6 days ago) - A golang Map
 - [freifunkMUC/site-ffm](https://github.com/freifunkMUC/site-ffm) ([v2026.11.3-main8](https://github.com/freifunkMUC/site-ffm/releases/tag/v2026.11.3-main8), 1 week ago) - Freifunk München specific Gluon configuration
 - [freifunkMUC/mastodon-paywall](https://github.com/freifunkMUC/mastodon-paywall) ([v0.3.2](https://github.com/freifunkMUC/mastodon-paywall/releases/tag/v0.3.2), 1 week ago) - 
 
 #### 🔨 My recent Pull Requests
 
-- [icinga2: check that the weekly firmware cleanup ran](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1964) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [haproxy: Grafana datasource resources only for admin networks](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1963) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [icinga2: repeat the restart for a new host certificate until it succeeded](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1962) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [haproxy: allow only the flow filters the dashboards use](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1960) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [Merge upstream master](https://github.com/GoliathLabs/lastsignal/pull/39) on [GoliathLabs/lastsignal](https://github.com/GoliathLabs/lastsignal) (today)
-- [Akvorado: keep the Kafka buffer for six hours](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1959) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [mailserver: lower the score of the shortener rule](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1958) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [fix: resolve sites on controller 6.4 through sites/basic](https://github.com/freifunkMUC/terraform-provider-omada/pull/1) on [freifunkMUC/terraform-provider-omada](https://github.com/freifunkMUC/terraform-provider-omada) (today)
-- [yanic: update the package on the gateway](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1954) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [map-backend: update yanic, add the Parker domains to the sink](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1953) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [feat: deleting members is for the board](https://github.com/StarkStrom-Infrastructure/applica/pull/6) on [StarkStrom-Infrastructure/applica](https://github.com/StarkStrom-Infrastructure/applica) (today)
+- [wg-access-server: ship release 1.6.0 on both sites](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1971) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [feat: passwords and mailboxes are for the board](https://github.com/StarkStrom-Infrastructure/applica/pull/5) on [StarkStrom-Infrastructure/applica](https://github.com/StarkStrom-Infrastructure/applica) (today)
+- [deps: pg-events 0.6.2, wg-embed 0.12.4, pgx 5.14.1, website and Node updates](https://github.com/freifunkMUC/wg-access-server/pull/1444) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (today)
+- [chore: release 0.4.1](https://github.com/freifunkMUC/protoc-gen-grpc-ts-web/pull/8) on [freifunkMUC/protoc-gen-grpc-ts-web](https://github.com/freifunkMUC/protoc-gen-grpc-ts-web) (1 day ago)
+- [build(deps): update pgx to 5.14.1](https://github.com/freifunkMUC/pg-events/pull/50) on [freifunkMUC/pg-events](https://github.com/freifunkMUC/pg-events) (1 day ago)
+- [build(deps): update x/crypto, x/time and yaml](https://github.com/freifunkMUC/wg-embed/pull/66) on [freifunkMUC/wg-embed](https://github.com/freifunkMUC/wg-embed) (1 day ago)
+- [chart 1.7.0: values schema, init container security context, CI render test](https://github.com/freifunkMUC/wg-access-server-chart/pull/60) on [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) (1 day ago)
+- [fix(auth): start even when the OIDC provider does not answer](https://github.com/freifunkMUC/wg-access-server/pull/1443) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (1 day ago)
+- [feat(health): liveness check at /health/live that leaves storage out](https://github.com/freifunkMUC/wg-access-server/pull/1442) on [freifunkMUC/wg-access-server](https://github.com/freifunkMUC/wg-access-server) (1 day ago)
 
 #### 📓 Gists I wrote
 
@@ -62,8 +62,8 @@
 
 #### ⭐ Recent Stars
 
-- [freifunkMUC/firmware-signer](https://github.com/freifunkMUC/firmware-signer) - Sign Gluon firmware manifests in a local web interface. The private key stays on your device. (1 day ago)
-- [openshwprojects/OpenBK7231T_App](https://github.com/openshwprojects/OpenBK7231T_App) - Open source firmware (Tasmota/Esphome replacement) for BK7231T, BK7231N, BL2028N, T34, XR809, W800/W801, W600/W601, BL602, LN882H, Realtek chips and more (6 days ago)
+- [freifunkMUC/firmware-signer](https://github.com/freifunkMUC/firmware-signer) - Sign Gluon firmware manifests in a local web interface. The private key stays on your device. (2 days ago)
+- [openshwprojects/OpenBK7231T_App](https://github.com/openshwprojects/OpenBK7231T_App) - Open source firmware (Tasmota/Esphome replacement) for BK7231T, BK7231N, BL2028N, T34, XR809, W800/W801, W600/W601, BL602, LN882H, Realtek chips and more (1 week ago)
 - [aligundogdu/matrixmigrate](https://github.com/aligundogdu/matrixmigrate) - A CLI tool for migrating from Mattermost to Matrix Synapse with multi-step, resumable migration support. (1 month ago)
 - [akvorado/akvorado](https://github.com/akvorado/akvorado) - Flow collector, enricher and visualizer (1 month ago)
 - [BigBoot/AutoKuma](https://github.com/BigBoot/AutoKuma) - AutoKuma is a utility that automates the creation of Uptime Kuma monitors based on Docker container labels. With AutoKuma, you can eliminate the need for manual monitor creation in the Uptime Kuma UI. (2 months ago)
