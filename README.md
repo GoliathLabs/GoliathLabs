@@ -29,29 +29,29 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) ([v18.1.3](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v18.1.3), today) - Production-ready fullstack but simple mail server running inside a container.
 - [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.3.3](https://github.com/giovantenne/lastsignal/releases/tag/v1.3.3), today) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
 - [awlx/packetyeeter](https://github.com/awlx/packetyeeter) ([v0.3.0](https://github.com/awlx/packetyeeter/releases/tag/v0.3.0), today) - PacketYeeter: eBPF-based DDoS protection and traffic filtering for Linux (XDP + TC)
 - [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.8.0](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.8.0), 1 day ago) - Helm Charts for wg-access-server
 - [freifunk/meshviewer](https://github.com/freifunk/meshviewer) ([v14.2.0](https://github.com/freifunk/meshviewer/releases/tag/v14.2.0), 2 days ago) - Visualization for Freifunk open mesh network nodes
 - [freifunkMUC/firmware-signer](https://github.com/freifunkMUC/firmware-signer) ([v0.1.3](https://github.com/freifunkMUC/firmware-signer/releases/tag/v0.1.3), 3 days ago) - Sign Gluon firmware manifests in a local web interface. The private key stays on your device.
 - [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) ([v0.3.1](https://github.com/freifunkMUC/unified_respondd/releases/tag/v0.3.1), 3 days ago) - 
-- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) ([v18.1.2](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v18.1.2), 3 days ago) - Production-ready fullstack but simple mail server running inside a container.
 - [docker-mailserver/docker-mailserver-helm](https://github.com/docker-mailserver/docker-mailserver-helm) ([docker-mailserver-8.0.1](https://github.com/docker-mailserver/docker-mailserver-helm/releases/tag/docker-mailserver-8.0.1), 4 days ago) - Kubernetes Helm chart for docker-mailserver
 - [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) ([v1.0.0](https://github.com/freifunkMUC/node-alert/releases/tag/v1.0.0), 6 days ago) - Opt-in offline notifications for Freifunk node operators
 - [freifunkMUC/freifunk-map-modern](https://github.com/freifunkMUC/freifunk-map-modern) ([v1.0.1](https://github.com/freifunkMUC/freifunk-map-modern/releases/tag/v1.0.1), 1 week ago) - A golang Map
 
 #### 🔨 My recent Pull Requests
 
+- [nebula: default to the current CA and both certificate versions](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2000) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [dhcp-server: load the ISO only once in the PXE install](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1994) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [renovate: track the Ubuntu ISO of the PXE install](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1993) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [icinga2: support a second master behind a per-host switch](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1992) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [nginx: allow the map vhosts to query the map backend directly](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1991) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [login: standby backend for Keycloak and Vaultwarden, off by default](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1990) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [dns-auth: seed the delegated zones with a name server at each site](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1989) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [icinga2: check the rustic backup of the master too](https://github.com/freifunkMUC/ffmuc-salt-public/pull/1988) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [fix(repeat): keep `repeat_after` and `repeat_mode` for older clients](https://github.com/kentonium3/vikunja/pull/67) on [kentonium3/vikunja](https://github.com/kentonium3/vikunja) (today)
 - [feat(i18n): add the German texts of the repeat editor](https://github.com/kentonium3/vikunja/pull/66) on [kentonium3/vikunja](https://github.com/kentonium3/vikunja) (today)
-- [fix(repeat): tighten the limits for rule evaluation](https://github.com/kentonium3/vikunja/pull/65) on [kentonium3/vikunja](https://github.com/kentonium3/vikunja) (today)
-- [fix(repeat): correct offsets and wording when repeating from completion](https://github.com/kentonium3/vikunja/pull/64) on [kentonium3/vikunja](https://github.com/kentonium3/vikunja) (today)
-- [fix(repeat): keep the rule in partial updates and close the editor cleanly](https://github.com/kentonium3/vikunja/pull/63) on [kentonium3/vikunja](https://github.com/kentonium3/vikunja) (today)
-- [fix(tasks): send detail saves that overlap another save](https://github.com/kentonium3/vikunja/pull/62) on [kentonium3/vikunja](https://github.com/kentonium3/vikunja) (today)
-- [fix(repeat): take over advanced reminders when a move completes a task](https://github.com/kentonium3/vikunja/pull/61) on [kentonium3/vikunja](https://github.com/kentonium3/vikunja) (1 day ago)
-- [fix(repeat): count skipped overdue occurrences against COUNT](https://github.com/kentonium3/vikunja/pull/60) on [kentonium3/vikunja](https://github.com/kentonium3/vikunja) (1 day ago)
-- [Recurrence fixes, legacy repeat fields and fork image](https://github.com/GoliathLabs/vikunja/pull/1) on [GoliathLabs/vikunja](https://github.com/GoliathLabs/vikunja) (1 day ago)
 
 #### 📓 Gists I wrote
 
