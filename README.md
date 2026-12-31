@@ -3,6 +3,7 @@
 #### 👷 Check out what I'm currently working on
 
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
+- [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) - Opt-in offline notifications for Freifunk node operators (today)
 - [freifunk/meshviewer](https://github.com/freifunk/meshviewer) - Visualization for Freifunk open mesh network nodes (2 days ago)
 - [freifunkMUC/ebpf-clat](https://github.com/freifunkMUC/ebpf-clat) -  (2 days ago)
 - [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) - Helm Charts for wg-access-server (2 days ago)
@@ -11,7 +12,6 @@
 - [freifunkMUC/unifi-os-password-reset](https://github.com/freifunkMUC/unifi-os-password-reset) - Self-service password reset for local UniFi OS Server users (mail link) (3 days ago)
 - [freifunkMUC/firmware-signer](https://github.com/freifunkMUC/firmware-signer) - Sign Gluon firmware manifests in a local web interface. The private key stays on your device. (4 days ago)
 - [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (4 days ago)
-- [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) -  (4 days ago)
 
 #### 🌱 My latest projects
 
@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
+- [grafana: optional public organisation with its own databases](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2020) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [web: answer Matrix subscriptions before the room is opened](https://github.com/freifunkMUC/node-alert/pull/13) on [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) (today)
+- [haproxy: one backend for the chat, remove the old stack](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2019) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [docs: build the documentation with Zensical](https://github.com/StarkStrom-Infrastructure/applica/pull/7) on [StarkStrom-Infrastructure/applica](https://github.com/StarkStrom-Infrastructure/applica) (today)
+- [mail01: switch POP3 off](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2018) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [routinator: RPKI validators on docker04 and docker07](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2017) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [kvm: scheduled NVMe self-tests on the vm-hosts](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2016) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [hedgedoc: switch off the e-mail login form](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2015) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [nginx: keep the Etherpad admin pages internal](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2014) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 - [nextcloud: keep the audit log for 90 days](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2013) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [haproxy: count connections and requests per source](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2012) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [grafana: canvas map instead of the weathermap plugin](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2011) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [grafana: signed Akvorado plugin, drop the pie chart plugin](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2010) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [grafana: log in through Keycloak](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2009) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [haproxy: longer server timeout for the cloud](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2008) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [nextcloud: follow the upstream samples and keep the settings in one file](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2007) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [Build the docs with Zensical](https://github.com/freifunkMUC/autodiscover-email-settings/pull/109) on [freifunkMUC/autodiscover-email-settings](https://github.com/freifunkMUC/autodiscover-email-settings) (1 day ago)
 
 #### 📓 Gists I wrote
 
