@@ -42,16 +42,16 @@
 
 #### 🔨 My recent Pull Requests
 
+- [speedtest: serve from the web frontends over HTTP/1.1](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2116) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [Publish the image from releases](https://github.com/freifunkMUC/Speed-Test/pull/1) on [freifunkMUC/Speed-Test](https://github.com/freifunkMUC/Speed-Test) (today)
+- [telegraf: collect Grafana's notification counters](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2115) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [wazuh: level 0 for the monitoring's sudo calls and one AppArmor denial](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2114) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [icinga2: add web, MQTT, Icinga DB and host checks](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2113) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [icinga2: check the containers on the Docker hosts](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2112) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [haproxy: limit SHOW statements in anonymous dashboard queries](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2111) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [hostfw: enforce by default on all host profiles](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2110) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [icinga2: check Collabora under the cloud name](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2109) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
 - [haproxy: count the openers of a Meet room per address family](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2108) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [homepage: new photo of the old town roofs](https://github.com/freifunkMUC/freifunkmuc.github.io/pull/662) on [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) (today)
-- [certs: reload nginx after the internal certificate is renewed](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2105) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [haproxy: do not count own pages as Meet rooms](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2104) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [broker: keep nodes on a gateway that is offline only briefly](https://github.com/freifunkMUC/wgkex/pull/364) on [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) (1 day ago)
-- [certs: manage the DNS hook of the internal wildcard certificate](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2103) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [dns: resolve OpenNIC names with a local validating recursor](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2101) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [Limit SSH over IPv6 on Jitsi hosts and TURN relays to the management subnets](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2100) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [icinga2: watch the end dates of the NetBox API tokens](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2099) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
-- [wazuh: post vulnerability findings to the chat once a day](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2098) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 
 #### 📓 Gists I wrote
 
