@@ -2,16 +2,16 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [freifunkMUC/etherpad-jitsi](https://github.com/freifunkMUC/etherpad-jitsi) - Etherpad for the shared document of Jitsi Meet: notice on new pads, removal after the last edit (today)
+- [freifunkMUC/etcd-tools](https://github.com/freifunkMUC/etcd-tools) -  (today)
 - [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) - Freifunk München Salt-Stack states (today)
-- [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) - Project for easy key exchange between Wireguard Clients and Servers (today)
-- [awlx/bandwidth-monitor](https://github.com/awlx/bandwidth-monitor) - Web-Based Live Bandwidth Monitor for your Router - OpenWRT, Linux support (1 day ago)
-- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (1 day ago)
-- [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) - Opt-in offline notifications for Freifunk node operators (1 day ago)
-- [freifunkMUC/openldap-docker](https://github.com/freifunkMUC/openldap-docker) - Container image of OpenLDAP (slapd) as Debian ships it, without startup scripts (1 day ago)
-- [freifunkMUC/unifi-os-password-reset](https://github.com/freifunkMUC/unifi-os-password-reset) - Self-service password reset for local UniFi OS Server users (mail link) (1 day ago)
-- [freifunk/meshviewer](https://github.com/freifunk/meshviewer) - Visualization for Freifunk open mesh network nodes (3 days ago)
-- [freifunkMUC/ebpf-clat](https://github.com/freifunkMUC/ebpf-clat) -  (3 days ago)
+- [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) - Website von Freifunk Muenchen (today)
+- [freifunkMUC/unifi-os-password-reset](https://github.com/freifunkMUC/unifi-os-password-reset) - Self-service password reset for local UniFi OS Server users (mail link) (today)
+- [freifunkMUC/etherpad-jitsi](https://github.com/freifunkMUC/etherpad-jitsi) - Etherpad for the shared document of Jitsi Meet: notice on new pads, removal after the last edit (1 day ago)
+- [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) - Project for easy key exchange between Wireguard Clients and Servers (1 day ago)
+- [awlx/bandwidth-monitor](https://github.com/awlx/bandwidth-monitor) - Web-Based Live Bandwidth Monitor for your Router - OpenWRT, Linux support (2 days ago)
+- [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) - Opt-in offline notifications for Freifunk node operators (2 days ago)
+- [freifunkMUC/openldap-docker](https://github.com/freifunkMUC/openldap-docker) - Container image of OpenLDAP (slapd) as Debian ships it, without startup scripts (2 days ago)
+- [freifunk/meshviewer](https://github.com/freifunk/meshviewer) - Visualization for Freifunk open mesh network nodes (4 days ago)
 
 #### 🌱 My latest projects
 
@@ -29,29 +29,29 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) ([v0.6.14](https://github.com/freifunkMUC/wgkex/releases/tag/v0.6.14), today) - Project for easy key exchange between Wireguard Clients and Servers
-- [docker-mailserver/docker-mailserver-helm](https://github.com/docker-mailserver/docker-mailserver-helm) ([docker-mailserver-8.0.2](https://github.com/docker-mailserver/docker-mailserver-helm/releases/tag/docker-mailserver-8.0.2), 2 days ago) - Kubernetes Helm chart for docker-mailserver
-- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) ([v18.1.3](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v18.1.3), 2 days ago) - Production-ready fullstack but simple mail server running inside a container.
-- [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.3.3](https://github.com/giovantenne/lastsignal/releases/tag/v1.3.3), 2 days ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
-- [awlx/packetyeeter](https://github.com/awlx/packetyeeter) ([v0.3.0](https://github.com/awlx/packetyeeter/releases/tag/v0.3.0), 2 days ago) - PacketYeeter: eBPF-based DDoS protection and traffic filtering for Linux (XDP + TC)
-- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.8.0](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.8.0), 3 days ago) - Helm Charts for wg-access-server
-- [freifunk/meshviewer](https://github.com/freifunk/meshviewer) ([v14.2.0](https://github.com/freifunk/meshviewer/releases/tag/v14.2.0), 4 days ago) - Visualization for Freifunk open mesh network nodes
-- [freifunkMUC/firmware-signer](https://github.com/freifunkMUC/firmware-signer) ([v0.1.3](https://github.com/freifunkMUC/firmware-signer/releases/tag/v0.1.3), 5 days ago) - Sign Gluon firmware manifests in a local web interface. The private key stays on your device.
-- [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) ([v0.3.1](https://github.com/freifunkMUC/unified_respondd/releases/tag/v0.3.1), 5 days ago) - 
+- [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) ([v0.6.14](https://github.com/freifunkMUC/wgkex/releases/tag/v0.6.14), 1 day ago) - Project for easy key exchange between Wireguard Clients and Servers
+- [docker-mailserver/docker-mailserver-helm](https://github.com/docker-mailserver/docker-mailserver-helm) ([docker-mailserver-8.0.2](https://github.com/docker-mailserver/docker-mailserver-helm/releases/tag/docker-mailserver-8.0.2), 3 days ago) - Kubernetes Helm chart for docker-mailserver
+- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) ([v18.1.3](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v18.1.3), 3 days ago) - Production-ready fullstack but simple mail server running inside a container.
+- [giovantenne/lastsignal](https://github.com/giovantenne/lastsignal) ([v1.3.3](https://github.com/giovantenne/lastsignal/releases/tag/v1.3.3), 3 days ago) - A self-hosted dead man's switch for delivering encrypted messages (E2EE) to your loved ones — when you're gone or unresponsive.
+- [awlx/packetyeeter](https://github.com/awlx/packetyeeter) ([v0.3.0](https://github.com/awlx/packetyeeter/releases/tag/v0.3.0), 3 days ago) - PacketYeeter: eBPF-based DDoS protection and traffic filtering for Linux (XDP + TC)
+- [freifunkMUC/wg-access-server-chart](https://github.com/freifunkMUC/wg-access-server-chart) ([wg-access-server-1.8.0](https://github.com/freifunkMUC/wg-access-server-chart/releases/tag/wg-access-server-1.8.0), 4 days ago) - Helm Charts for wg-access-server
+- [freifunk/meshviewer](https://github.com/freifunk/meshviewer) ([v14.2.0](https://github.com/freifunk/meshviewer/releases/tag/v14.2.0), 5 days ago) - Visualization for Freifunk open mesh network nodes
+- [freifunkMUC/firmware-signer](https://github.com/freifunkMUC/firmware-signer) ([v0.1.3](https://github.com/freifunkMUC/firmware-signer/releases/tag/v0.1.3), 6 days ago) - Sign Gluon firmware manifests in a local web interface. The private key stays on your device.
+- [freifunkMUC/unified_respondd](https://github.com/freifunkMUC/unified_respondd) ([v0.3.1](https://github.com/freifunkMUC/unified_respondd/releases/tag/v0.3.1), 6 days ago) - 
 - [freifunkMUC/node-alert](https://github.com/freifunkMUC/node-alert) ([v1.0.0](https://github.com/freifunkMUC/node-alert/releases/tag/v1.0.0), 1 week ago) - Opt-in offline notifications for Freifunk node operators
 
 #### 🔨 My recent Pull Requests
 
-- [haproxy: keep the node maps out of search engines](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2093) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [hostfw: rule set for Docker, UniFi OS and mail hosts, log only by default](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2092) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [nginx: drop the unused NetFlow forward](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2091) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [iptables: accept BGP and sFlow on guardians from the uplink router only](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2090) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [iptables: refuse new connections to internal ports on web frontends](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2089) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [web: tidy up error pages and public paths](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2088) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [haproxy: Grafana alert state and annotations only for admin networks](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2087) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [haproxy: count login attempts per source](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2086) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [haproxy: refine Meet room rules and add a monitoring check](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2085) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
-- [icinga2: watch the certificates of the Meet backends](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2084) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [haproxy: count the openers of a Meet room per address family](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2108) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [homepage: new photo of the old town roofs](https://github.com/freifunkMUC/freifunkmuc.github.io/pull/662) on [freifunkMUC/freifunkmuc.github.io](https://github.com/freifunkMUC/freifunkmuc.github.io) (today)
+- [certs: reload nginx after the internal certificate is renewed](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2105) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (today)
+- [haproxy: do not count own pages as Meet rooms](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2104) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [broker: keep nodes on a gateway that is offline only briefly](https://github.com/freifunkMUC/wgkex/pull/364) on [freifunkMUC/wgkex](https://github.com/freifunkMUC/wgkex) (1 day ago)
+- [certs: manage the DNS hook of the internal wildcard certificate](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2103) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [dns: resolve OpenNIC names with a local validating recursor](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2101) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [Limit SSH over IPv6 on Jitsi hosts and TURN relays to the management subnets](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2100) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [icinga2: watch the end dates of the NetBox API tokens](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2099) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
+- [wazuh: post vulnerability findings to the chat once a day](https://github.com/freifunkMUC/ffmuc-salt-public/pull/2098) on [freifunkMUC/ffmuc-salt-public](https://github.com/freifunkMUC/ffmuc-salt-public) (1 day ago)
 
 #### 📓 Gists I wrote
 
@@ -62,9 +62,9 @@
 
 #### ⭐ Recent Stars
 
-- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes. (1 day ago)
-- [libretiny-eu/libretiny](https://github.com/libretiny-eu/libretiny) - PlatformIO development platform for IoT modules (3 days ago)
-- [freifunkMUC/firmware-signer](https://github.com/freifunkMUC/firmware-signer) - Sign Gluon firmware manifests in a local web interface. The private key stays on your device. (5 days ago)
+- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes. (2 days ago)
+- [libretiny-eu/libretiny](https://github.com/libretiny-eu/libretiny) - PlatformIO development platform for IoT modules (4 days ago)
+- [freifunkMUC/firmware-signer](https://github.com/freifunkMUC/firmware-signer) - Sign Gluon firmware manifests in a local web interface. The private key stays on your device. (6 days ago)
 - [openshwprojects/OpenBK7231T_App](https://github.com/openshwprojects/OpenBK7231T_App) - Open source firmware (Tasmota/Esphome replacement) for BK7231T, BK7231N, BL2028N, T34, XR809, W800/W801, W600/W601, BL602, LN882H, Realtek chips and more (1 week ago)
 - [aligundogdu/matrixmigrate](https://github.com/aligundogdu/matrixmigrate) - A CLI tool for migrating from Mattermost to Matrix Synapse with multi-step, resumable migration support. (1 month ago)
 - [akvorado/akvorado](https://github.com/akvorado/akvorado) - Flow collector, enricher and visualizer (1 month ago)
